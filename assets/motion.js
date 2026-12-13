@@ -1,6 +1,8 @@
 /* NavoPrep home page motion: intro curtain, hero line reveal, scroll reveals,
    counters, running strip, card light, custom cursor and smooth scrolling.
    Text stays in the HTML, so search engines see the same page as before. */
+/* header menu and accounts */
+(function(){if(window.__navoSite)return;var s=document.createElement("script");s.src="/assets/site.js?v=1";document.head.appendChild(s);})();
 (function () {
   "use strict";
   window.NavoMotion = true;
@@ -81,7 +83,7 @@
 
   var china = document.getElementById("china");
   if (china) {
-    var words = ["SAT", "IELTS", "<em>CSCA</em>", "HSK", "Desmos built in", "<em>AI Writing check</em>", "Speaking feedback", "<em>Free</em>", "No sign-up"];
+    var words = ["SAT", "IELTS", "<em>CSCA</em>", "HSK", "Desmos built in", "<em>AI Writing check</em>", "Speaking feedback", "<em>Free</em>", "Your progress saved"];
     var row = words.map(function (w) { return w + "<i></i>"; }).join("");
     var strip = el("div", "mo-marquee", '<div class="mo-track"><span>' + row + "</span><span>" + row + "</span></div>");
     strip.setAttribute("aria-hidden", "true");
@@ -206,7 +208,7 @@
     s.async = true;
     s.onload = function () {
       if (!window.Lenis) return;
-      var lenis = new window.Lenis({ duration: 1.15, easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); } });
+      var lenis = window.__lenis = new window.Lenis({ duration: 1.15, easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); } });
       (function raf(t) { lenis.raf(t); requestAnimationFrame(raf); })(performance.now());
       $$('a[href^="#"]').forEach(function (a) {
         a.addEventListener("click", function (e) {
