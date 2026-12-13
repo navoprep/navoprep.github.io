@@ -137,7 +137,7 @@
     $("acc-in").hidden = !u;
     busy(false);
     if (u) {
-      $("acc-hello").textContent = t("hello") + (u.displayName ? ", " + u.displayName.split(" ")[0] : "") + "!";
+      $("acc-hello").textContent = t("hello") + (u.displayName ? ", " + u.displayName.split(" ")[0] : "");
       $("acc-email-shown").textContent = u.email || "";
       render();
       if (next && !first) { location.href = next; return; }
