@@ -526,7 +526,7 @@
     return {
       pageSize: "A4", pageMargins: [40, 64, 40, 48],
       info: { title: "SAT practice score report: " + name, author: "NavoPrep", subject: testName() },
-      header: function () { return { columns: [{ text: [{ text: "Navo", bold: true, color: INK }, { text: "Prep", bold: true, color: GOLD }], fontSize: 15 }, { text: "navoprep.github.io", alignment: "right", fontSize: 9, color: MUTED, margin: [0, 4, 0, 0] }], margin: [40, 26, 40, 0] }; },
+      header: function () { return { columns: [{ text: [{ text: "Navo", bold: true, color: INK }, { text: "Prep", bold: true, color: GOLD }], fontSize: 15 }, { text: "navoprep.academy", alignment: "right", fontSize: 9, color: MUTED, margin: [0, 4, 0, 0] }], margin: [40, 26, 40, 0] }; },
       footer: function (cur, count) { return { columns: [{ text: "NavoPrep · SAT practice score report · " + name, fontSize: 8, color: MUTED }, { text: "Page " + cur + " of " + count, alignment: "right", fontSize: 8, color: MUTED }], margin: [40, 16, 40, 0] }; },
       content: content,
       defaultStyle: { font: "Roboto", fontSize: 10, color: INK, lineHeight: 1.15 }

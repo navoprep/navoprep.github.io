@@ -16,7 +16,7 @@
  * Nothing is stored: the essay or recording is marked and then forgotten.
  */
 
-const SITE_ORIGINS = ["https://navoprep.github.io"];
+const SITE_ORIGINS = ["https://navoprep.academy"];
 const DEV_ORIGIN = /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
 
 const WHISPER_MODEL = "@cf/openai/whisper-large-v3-turbo";
