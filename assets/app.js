@@ -2,6 +2,9 @@
 (function () {
   "use strict";
 
+  /* header menu, accounts and the test sign-in gate */
+  if (!window.__navoSite) { var sj = document.createElement("script"); sj.src = "/assets/site.js?v=1"; document.head.appendChild(sj); }
+
   /* Dark browser bar on phones, to match the dark theme */
   var themeMeta = document.querySelector('meta[name="theme-color"]');
   if (themeMeta) themeMeta.setAttribute("content", "#040406");
@@ -240,4 +243,5 @@
     var y = document.getElementById("year");
     if (y) y.textContent = new Date().getFullYear();
   });
+  window.addEventListener("navo-sync", showBestScores);
 })();
