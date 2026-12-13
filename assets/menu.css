@@ -21,3 +21,43 @@ html.nv-gated main{filter:blur(6px);pointer-events:none;user-select:none}
   .site-header .wrap { position: relative; }
   .site-header .nv-acc { position: absolute; top: 10px; right: 12px; margin: 0; }
 }
+
+/* Theme switch: two tabs, dark and light */
+.nv-theme { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid rgba(128,128,140,0.45); border-radius: 9999px; margin-left: 12px; flex: 0 0 auto; }
+.nv-theme button { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 24px; border: 0; border-radius: 9999px; background: none; color: inherit; opacity: 0.55; cursor: pointer; padding: 0; }
+.nv-theme button:hover { opacity: 0.9; }
+.nv-theme button[aria-pressed="true"] { background: rgba(128,128,140,0.28); opacity: 1; }
+.nv-theme svg { width: 15px; height: 15px; }
+@media (max-width: 760px) {
+  .site-header .nv-theme { position: absolute; top: 14px; right: 56px; margin: 0; }
+}
+
+/* Light theme: pages built on style.css */
+html.light {
+  --bg: #f6f5f1; --surface: #ffffff; --surface-2: #efeee9; --ink: #16171c; --muted: #5c5f6b; --line: #dcdbd4;
+  --accent: #16171c; --accent-ink: #ffffff; --accent-soft: #ecebe5; --hi: #8a6d2f;
+  --good: #2f7a4c; --good-soft: #e2f1e7; --bad: #b2412f; --bad-soft: #f8e3df;
+  color-scheme: light;
+}
+html.light .site-header { background: rgba(246,245,241,0.85); }
+html.light .nav a { color: #5c5f6b; }
+html.light .nav a:hover, html.light .nav a[aria-current] { color: #16171c; }
+html.light .btn { background: #16171c; color: #ffffff; }
+html.light .btn:hover { background: #3a3c44; }
+html.light .btn.secondary { background: transparent; color: #16171c; border-color: #c9c8c1; }
+html.light .btn.secondary:hover { border-color: #16171c; }
+html.light .card, html.light .steps li, html.light .test-head { background: #ffffff; border-color: #e3e2dc; box-shadow: 0 1px 2px rgba(20,20,30,0.05); }
+html.light .tag { color: #9a5d2e; border-color: rgba(154,93,46,0.4); }
+html.light .steps li::before { background: #16171c; color: #ffffff; }
+html.light .result .score, html.light .score-split b { background: linear-gradient(103deg, #7a5c1e, #b08a3e 45%, #7a5c1e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+html.light .site-footer { border-top-color: #e3e2dc; color: #6b6e79; }
+html.light .site-footer a { color: #5c5f6b; }
+html.light .site-footer a:hover { color: #16171c; }
+
+/* Light theme on the home page, whose colours are written inline:
+   the page is inverted and the hues turned back, so gold stays warm. */
+html.light, html.light body { background: #fbfbf9; }
+html.light body > div[style*="min-width: 340px"] { filter: invert(1) hue-rotate(180deg); }
+html.light .mo-pre { background: #fbfbf9; color: #16171c; }
+html.light body > div[style*="min-width: 340px"] .nv-ini { filter: invert(1) hue-rotate(180deg); }
+.nv-acc, .nv-acc:hover { text-decoration: none; }
