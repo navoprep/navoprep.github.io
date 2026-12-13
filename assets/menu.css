@@ -17,10 +17,6 @@ html.nv-gated main{filter:blur(6px);pointer-events:none;user-select:none}
 .nv-gate-btn{display:inline-block;padding:12px 22px;border-radius:8px;background:var(--accent,#0a7c84);color:var(--accent-ink,#fff);font-weight:500;text-decoration:none}
 .nv-gate-btn:hover{background:color-mix(in srgb,var(--accent,#0a7c84) 86%,#000)}
 
-@media (max-width: 760px) {
-  .site-header .wrap { position: relative; }
-  .site-header .nv-acc { position: absolute; top: 10px; right: 12px; margin: 0; }
-}
 
 /* Theme switch: two tabs, dark and light */
 .nv-theme { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid color-mix(in srgb, currentColor 22%, transparent); border-radius: 8px; margin-left: 12px; flex: 0 0 auto; }
@@ -28,8 +24,15 @@ html.nv-gated main{filter:blur(6px);pointer-events:none;user-select:none}
 .nv-theme button:hover { opacity: 0.9; }
 .nv-theme button[aria-pressed="true"] { background: color-mix(in srgb, currentColor 14%, transparent); opacity: 1; }
 .nv-theme svg { width: 15px; height: 15px; }
-@media (max-width: 760px) {
-  .site-header .nv-theme { position: absolute; top: 14px; right: 56px; margin: 0; }
-}
 
 .nv-acc, .nv-acc:hover { text-decoration: none; }
+
+/* Narrow screens: logo and controls on one row, the links below in one scrolling row */
+@media (max-width: 960px) {
+  .site-header .wrap { flex-wrap: wrap; gap: 4px 12px; padding-top: 10px; padding-bottom: 0; }
+  .site-header .logo { margin-right: auto; }
+  .site-header .nav { order: 3; flex: 1 1 100%; flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 -8px; padding-bottom: 6px; }
+  .site-header .nav::-webkit-scrollbar { display: none; }
+  .site-header .nav a { flex: none; }
+  .site-header .nv-theme, .site-header .nv-acc { margin: 0; }
+}
