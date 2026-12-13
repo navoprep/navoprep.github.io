@@ -11,10 +11,10 @@
 
   var css = document.createElement("style");
   css.textContent =
-    ".nv-cert{margin:22px auto 0;max-width:520px;padding:18px 20px;border:1px solid rgba(174,147,87,.55);border-radius:12px;text-align:center}" +
+    ".nv-cert{margin:22px auto 0;max-width:520px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;text-align:center}" +
     ".nv-cert p{margin:0 0 12px}.nv-cert label{display:block;font-size:14px;margin:0 0 6px;opacity:.8}" +
-    ".nv-cert input{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:8px;border:1px solid var(--line,#2e3038);background:var(--bg,#040406);color:var(--ink,#fff);font:inherit;margin-bottom:12px}" +
-    ".nv-cert .nv-cert-err{color:#e49a8c;font-size:14px;margin:10px 0 0}";
+    ".nv-cert input{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:8px;border:1px solid var(--line,#dbe4e4);background:var(--bg,#fff);color:var(--ink,#0b1c1f);font:inherit;margin-bottom:12px}" +
+    ".nv-cert .nv-cert-err{color:var(--bad,#b4433a);font-size:14px;margin:10px 0 0}";
   document.head.appendChild(css);
 
   function result() {
