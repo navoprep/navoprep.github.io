@@ -37,13 +37,13 @@
   if (window.NavoAuth && window.NavoAuth.user !== undefined) show(window.NavoAuth.user);
 })();
 
-/* Theme switch: dark (default) or light, remembered on this device */
+/* Theme switch: light (default) or dark, remembered on this device */
 (function () {
   "use strict";
   var KEY = "navoprep:theme", root = document.documentElement;
   var names = { en: ["Dark theme", "Light theme"], ru: ["Тёмная тема", "Светлая тема"], uz: ["Qorong‘i mavzu", "Yorug‘ mavzu"] }[(root.lang || "en").slice(0, 2)] || ["Dark theme", "Light theme"];
-  function get() { try { return localStorage.getItem(KEY) === "light" ? "light" : "dark"; } catch (e) { return "dark"; } }
-  function apply(t) { root.classList.toggle("light", t === "light"); }
+  function get() { try { return localStorage.getItem(KEY) === "dark" ? "dark" : "light"; } catch (e) { return "light"; } }
+  function apply(t) { root.classList.toggle("dark", t === "dark"); root.classList.remove("light"); var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", t === "dark" ? "#081315" : "#ffffff"); }
   apply(get());
   var header = document.querySelector("header");
   if (!header) return;
@@ -53,8 +53,8 @@
   box.className = "nv-theme";
   box.setAttribute("role", "group");
   box.setAttribute("aria-label", names[0] + " / " + names[1]);
-  box.innerHTML = '<button type="button" data-t="dark" title="' + names[0] + '" aria-label="' + names[0] + '">' + moon + '</button>' +
-    '<button type="button" data-t="light" title="' + names[1] + '" aria-label="' + names[1] + '">' + sun + "</button>";
+  box.innerHTML = '<button type="button" data-t="light" title="' + names[1] + '" aria-label="' + names[1] + '">' + sun + '</button>' +
+    '<button type="button" data-t="dark" title="' + names[0] + '" aria-label="' + names[0] + '">' + moon + "</button>";
   function mark() { var t = get(); box.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-t") === t)); }); }
   box.addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (!b) return;
