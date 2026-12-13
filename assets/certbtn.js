@@ -43,10 +43,24 @@
         var n = d.querySelector(".hint"), v = d.querySelector("b");
         if (n && v) parts.push({ name: n.textContent.trim().slice(0, 40), value: v.textContent.trim().slice(0, 20) });
       });
+      var score = String(r.last), sub = info.sub;
+      var ix = document.querySelector(".result.show .ix-bands");
+      if (ix) {
+        parts = [];
+        Array.prototype.forEach.call(ix.children, function (d) {
+          var n = d.querySelector(".hint"), v = d.querySelector("b");
+          if (n && v && !/overall/i.test(n.textContent)) parts.push({ name: n.textContent.trim(), value: v.textContent.trim() });
+        });
+        var wb = document.getElementById("ix-wband"), sb = document.getElementById("ix-sband"), ov = document.getElementById("ix-overall");
+        parts.push({ name: "Writing", value: wb && wb.value ? wb.value : "" });
+        parts.push({ name: "Speaking", value: sb && sb.value ? sb.value : "" });
+        if (ov && ov.textContent.trim()) score = ov.textContent.trim();
+        sub = wb && wb.value && sb && sb.value ? "Listening, Reading, Writing and Speaking" : "Listening and Reading";
+      }
       btn.disabled = true; err.hidden = true;
       window.NavoAuth.issueCert({
-        name: nm.slice(0, 60), testId: file, title: info.title, sub: info.sub, label: info.label,
-        score: String(r.last), max: max, parts: parts.slice(0, 6), date: new Date().toISOString().slice(0, 10)
+        name: nm.slice(0, 60), testId: file, title: info.title, sub: sub, label: info.label,
+        score: score, max: max, parts: parts.slice(0, 6), date: new Date().toISOString().slice(0, 10)
       }).then(function (id) { location.href = "/certificate.html?id=" + encodeURIComponent(id); },
         function (e) { console.warn(e); btn.disabled = false; err.hidden = false; err.textContent = "Could not create the certificate. Check your connection and try again."; });
     });

@@ -82,6 +82,43 @@
 .hk .qr{width:13cqw;height:13cqw;background:#fff;padding:.6cqw;margin:0 auto .6cqw}
 .hk .qr svg{width:100%;height:100%;display:block}
 .hk .note{position:absolute;left:6cqw;right:6cqw;bottom:4.8cqw;text-align:center;font-size:1.25cqw;color:#8b877d;line-height:1.4}
+
+/* IELTS-style layout: portrait test report with band boxes */
+.ie-scale{max-width:720px;margin:0 auto}
+.ie{position:relative;aspect-ratio:210/297;width:100%;background:#fff;color:#1b2430;font-family:Inter,Arial,sans-serif;box-shadow:0 30px 80px rgba(0,0,0,.45);container-type:inline-size;overflow:hidden}
+.ie .band{background:#14233c;color:#fff;padding:5cqw 7cqw 4.4cqw;position:relative}
+.ie .band:after{content:"";position:absolute;left:0;right:0;bottom:-1cqw;height:1cqw;background:linear-gradient(90deg,#b8963e,#e8cf8a 50%,#b8963e)}
+.ie .brand{display:flex;justify-content:space-between;align-items:flex-start}
+.ie .brand b{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;font-size:5cqw;line-height:1}
+.ie .brand b span{color:#e8cf8a}
+.ie .brand small{display:block;font-size:1.6cqw;letter-spacing:.25em;text-transform:uppercase;color:#c9d3e3;margin-top:1cqw}
+.ie .brand .tag2{font-size:1.6cqw;letter-spacing:.2em;text-transform:uppercase;border:.15cqw solid rgba(232,207,138,.7);color:#e8cf8a;padding:1cqw 1.8cqw;border-radius:.6cqw}
+.ie h1{margin:4cqw 0 0;font-family:"Bodoni Moda",Georgia,serif;font-weight:400;font-size:6cqw;line-height:1.05}
+.ie .lvl{margin-top:1.2cqw;font-size:2cqw;color:#c9d3e3}
+.ie .body{padding:5.5cqw 7cqw 0}
+.ie .lab{font-size:1.5cqw;letter-spacing:.22em;text-transform:uppercase;color:#6b7686;margin:0 0 1.4cqw}
+.ie table.det{width:100%;border-collapse:collapse;font-size:2.1cqw}
+.ie table.det td{padding:1.5cqw 0;border-bottom:.12cqw solid #dfe4ec}
+.ie table.det td.k{color:#6b7686;width:36%}
+.ie table.det td.v{font-weight:600}
+.ie .bands{display:grid;grid-template-columns:repeat(4,1fr) 1.35fr;gap:1.6cqw;margin-top:1.4cqw}
+.ie .bx{border:.15cqw solid #cfd6e2;border-radius:1cqw;padding:2.2cqw 1cqw;text-align:center}
+.ie .bx span{display:block;font-size:1.6cqw;color:#6b7686}
+.ie .bx b{display:block;font-size:6cqw;line-height:1.1;margin-top:1cqw;color:#14233c;font-weight:600}
+.ie .bx b.na{font-size:2.2cqw;line-height:1.6;color:#9aa3b1;font-weight:500;margin-top:3cqw}
+.ie .bx.ov{background:#14233c;border-color:#14233c}
+.ie .bx.ov span{color:#c9d3e3}
+.ie .bx.ov b{color:#e8cf8a;font-size:8cqw;margin-top:.4cqw}
+.ie .cefr{margin-top:2.4cqw;font-size:1.9cqw;color:#3b4656;line-height:1.5}
+.ie .cefr b{color:#14233c}
+.ie .foot{position:absolute;left:7cqw;right:7cqw;bottom:9cqw;display:flex;justify-content:space-between;align-items:flex-end}
+.ie .sig{font-size:1.6cqw;color:#55606f;line-height:1.5}
+.ie .sig span{display:inline-block;font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:3cqw;color:#1b2430;border-bottom:.12cqw solid #1b2430;padding-bottom:.4cqw;margin-bottom:.8cqw;min-width:30cqw}
+.ie .seal{width:15cqw;height:15cqw}
+.ie .qrb{text-align:center;font-size:1.4cqw;color:#55606f}
+.ie .qr{width:12cqw;height:12cqw;background:#fff;margin:0 auto .6cqw}
+.ie .qr svg{width:100%;height:100%;display:block}
+.ie .note{position:absolute;left:7cqw;right:7cqw;bottom:3.6cqw;padding-top:1.6cqw;border-top:.12cqw solid #dfe4ec;font-size:1.25cqw;color:#7b8594;line-height:1.45;text-align:center}
 .cert-msg{max-width:640px;margin:60px auto;text-align:center}
 @page{size:A4 landscape;margin:0}
 @media print{
@@ -89,6 +126,7 @@
   .site-header,.site-footer,.cert-tools,.nv-theme,.nv-acc{display:none!important}
   .cert-page{padding:0}.cert-scale{max-width:none}
   .cert{width:297mm;height:210mm;aspect-ratio:auto;box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .ie-scale{max-width:none}.ie{width:210mm;height:297mm;aspect-ratio:auto;box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .hk-scale{max-width:none}.hk{width:210mm;height:297mm;aspect-ratio:auto;box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
@@ -103,6 +141,39 @@
 <div id="cert-box" hidden>
   <div class="cert-tools"><p>This certificate is saved on NavoPrep. Anyone can check it with the QR code or the link.</p>
     <div class="btn-row"><button class="btn" type="button" id="cert-print">Download PDF</button><button class="btn secondary" type="button" id="cert-copy">Copy link</button></div></div>
+  <div class="ie-scale" id="ie-scale" hidden><div class="ie">
+    <div class="band">
+      <div class="brand"><div><b>Navo<span>Prep</span></b><small>Academic English practice</small></div><div class="tag2">Practice test</div></div>
+      <h1>Practice Test Report</h1>
+      <div class="lvl" id="i-level"></div>
+    </div>
+    <div class="body">
+      <p class="lab">Candidate details</p>
+      <table class="det">
+        <tr><td class="k">Name</td><td class="v" id="i-name"></td></tr>
+        <tr><td class="k">Test date</td><td class="v" id="i-date"></td></tr>
+        <tr><td class="k">Report number</td><td class="v" id="i-id"></td></tr>
+        <tr><td class="k">Test</td><td class="v" id="i-test"></td></tr>
+      </table>
+      <p class="lab" style="margin-top:4.5cqw">Band scores</p>
+      <div class="bands" id="i-bands"></div>
+      <p class="cefr" id="i-cefr"></p>
+    </div>
+    <div class="foot">
+      <div class="sig"><span>Yigitalibek Abdulakhatov</span><br>Founder, NavoPrep<br>Navoiy, Uzbekistan</div>
+      <svg class="seal" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="iec" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"></path></defs>
+        <circle cx="100" cy="100" r="95" fill="#14233c"></circle>
+        <circle cx="100" cy="100" r="87" fill="none" stroke="#e8cf8a" stroke-width="2"></circle>
+        <circle cx="100" cy="100" r="56" fill="none" stroke="#e8cf8a" stroke-width="1.5"></circle>
+        <text fill="#e8cf8a" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="4"><textPath href="#iec">NAVOPREP · PRACTICE REPORT · NAVOIY ·</textPath></text>
+        <text x="100" y="98" text-anchor="middle" fill="#fff" font-family="Bodoni Moda,Georgia,serif" font-size="32">NP</text>
+        <text x="100" y="122" text-anchor="middle" fill="#e8cf8a" font-family="Inter,Arial,sans-serif" font-size="11" letter-spacing="3">2026</text>
+      </svg>
+      <div class="qrb"><div class="qr" id="i-qr"></div>Scan to check this report</div>
+    </div>
+    <div class="note">This report shows a result on a NavoPrep practice test written in the IELTS Academic format. It is not an official IELTS Test Report Form and is not issued by the IELTS partners. Writing and Speaking bands are entered by the student.</div>
+  </div></div>
   <div class="hk-scale" id="hk-scale" hidden><div class="hk">
     <div class="pat"></div>
     <div class="in">
@@ -175,6 +246,31 @@
     var d = new Date(s + "T12:00:00");
     return isNaN(d) ? s : d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   }
+  function b1(x) { var n = parseFloat(x); return isNaN(n) ? "" : n.toFixed(1); }
+  function cefr(b) { b = parseFloat(b); if (isNaN(b)) return ""; return b >= 8.5 ? "C2" : b >= 7 ? "C1" : b >= 5.5 ? "B2" : b >= 4 ? "B1" : "A2 or below"; }
+  function showIelts(c) {
+    $("cert-scale").hidden = true; $("ie-scale").hidden = false;
+    var st = document.createElement("style"); st.textContent = "@page{size:A4 portrait;margin:0}"; document.head.appendChild(st);
+    var e = function (x) { return String(x).replace(/[&<>"]/g, function (ch) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]; }); };
+    $("i-level").textContent = c.sub || "";
+    $("i-name").textContent = c.name || "";
+    $("i-date").textContent = fmtDate(c.date || "");
+    $("i-id").textContent = id.slice(0, 10).toUpperCase();
+    $("i-test").textContent = c.title || "";
+    var want = ["Listening", "Reading", "Writing", "Speaking"], parts = c.parts || [], h = "";
+    want.forEach(function (w) {
+      var p = parts.filter(function (x) { return String(x.name).toLowerCase() === w.toLowerCase(); })[0];
+      var v = p && p.value ? b1(p.value) : "";
+      h += '<div class="bx"><span>' + w + "</span>" + (v ? "<b>" + e(v) + "</b>" : '<b class="na">not<br>assessed</b>') + "</div>";
+    });
+    h += '<div class="bx ov"><span>Overall band</span><b>' + e(b1(c.score) || c.score || "") + "</b></div>";
+    $("i-bands").innerHTML = h;
+    var lv = cefr(c.score);
+    $("i-cefr").innerHTML = lv ? "Estimated CEFR level: <b>" + lv + "</b>. " + (/Writing/.test(c.sub || "") ? "The overall band is the average of the four skills, rounded as in IELTS." : "The overall band here is based on Listening and Reading only.") : "";
+    if (window.qrcode) { var q = qrcode(0, "M"); q.addData(url); q.make(); $("i-qr").innerHTML = q.createSvgTag({ margin: 0, scalable: true }); }
+    document.title = "NavoPrep report: " + (c.name || "") + ", " + (c.title || "");
+    $("cert-msg").hidden = true; $("cert-box").hidden = false;
+  }
   function showHsk(c) {
     $("cert-scale").hidden = true; $("hk-scale").hidden = false;
     var st = document.createElement("style"); st.textContent = "@page{size:A4 portrait;margin:0}"; document.head.appendChild(st);
@@ -199,6 +295,7 @@
   function show(c) {
     if (!c) { msg("No certificate with this number was found on NavoPrep."); return; }
     if (/^hsk/.test(c.testId || "")) return showHsk(c);
+    if (/^ielts/.test(c.testId || "")) return showIelts(c);
     $("c-name").textContent = c.name || "";
     $("c-title").textContent = c.title || "";
     $("c-sub").textContent = c.sub || "";
