@@ -6,7 +6,7 @@
   if (window.__navoSite) return;
   window.__navoSite = true;
   var d = document, html = d.documentElement;
-  var V = "1";
+  var V = "2";
   var lang = (html.lang || "en").slice(0, 2);
   var isTest = /\/tests\//.test(location.pathname);
 

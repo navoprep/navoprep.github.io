@@ -57,3 +57,6 @@ html.nv-gated main{filter:blur(6px);pointer-events:none;user-select:none}
 .nv-gate-card .nv-gate-wait{margin:0;color:rgba(255,255,255,.7)}
 .nv-gate-btn{display:inline-block;padding:13px 22px;border-radius:999px;background:#ae9357;color:#0b0b0b;font-weight:700;text-decoration:none}
 .nv-gate-btn:hover{filter:brightness(1.08)}
+
+/* no MENU word, only the two-line icon */
+.nv-btn .nv-word { display: none; }
