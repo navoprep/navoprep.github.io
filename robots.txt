@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /ai-worker/
 
-Sitemap: https://navoprep.github.io/sitemap.xml
+Sitemap: https://navoprep.academy/sitemap.xml
