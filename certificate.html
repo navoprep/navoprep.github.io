@@ -45,6 +45,43 @@
 .cert .qr{width:8cqw;height:8cqw;background:#fff;padding:.4cqw}
 .cert .qr svg,.cert .qr img{width:100%;height:100%;display:block}
 .cert .note{position:absolute;left:0;right:0;bottom:3.3cqw;text-align:center;font-size:.85cqw;color:#8b877d}
+
+/* HSK-style layout: portrait, bilingual, score table */
+.hk-scale{max-width:720px;margin:0 auto}
+.hk{position:relative;aspect-ratio:210/297;width:100%;background:#fffdf7;color:#222;font-family:Inter,"Noto Sans SC","PingFang SC","Microsoft YaHei",Arial,sans-serif;box-shadow:0 30px 80px rgba(0,0,0,.45);container-type:inline-size;overflow:hidden}
+.hk:before{content:"";position:absolute;inset:3cqw;border:.35cqw solid #9b2c22}
+.hk:after{content:"";position:absolute;inset:4cqw;border:.12cqw solid #c9a45c}
+.hk .pat{position:absolute;inset:4.6cqw;background:repeating-linear-gradient(45deg,rgba(155,44,34,.025) 0 .6cqw,transparent .6cqw 1.8cqw);pointer-events:none}
+.hk .in{position:absolute;inset:8cqw 9cqw 10cqw;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hk .top{display:flex;align-items:center;gap:2cqw}
+.hk .logo{width:9cqw;height:9cqw}
+.hk .org{text-align:left}
+.hk .org b{display:block;font-family:"Bodoni Moda",Georgia,serif;font-weight:400;font-size:4.2cqw;line-height:1}
+.hk .org b span{color:#9b2c22}
+.hk .org small{display:block;font-size:1.7cqw;color:#6b665c;letter-spacing:.15em;margin-top:.6cqw}
+.hk h1{margin:5cqw 0 0;font-size:7.4cqw;font-weight:600;letter-spacing:.5em;padding-left:.5em;color:#9b2c22}
+.hk .en{font-family:"Bodoni Moda",Georgia,serif;font-size:3.4cqw;letter-spacing:.12em;margin-top:1cqw;color:#333}
+.hk .lvl{margin-top:2.4cqw;font-size:2.2cqw;color:#55524b}
+.hk table{width:100%;border-collapse:collapse;margin-top:4cqw;font-size:2.2cqw}
+.hk td{border:.15cqw solid #c9b48a;padding:1.6cqw 2cqw;text-align:left}
+.hk td.k{width:34%;background:rgba(201,164,92,.12);color:#55524b}
+.hk .sc td i{display:block;font-style:normal;font-size:1.5cqw;font-weight:400}
+.hk td.k i{display:block;font-style:normal;font-size:1.6cqw;color:#8b877d}
+.hk td.v{font-weight:600;color:#1d1c19}
+.hk .sc{margin-top:3.6cqw}
+.hk .sc td{text-align:center}
+.hk .sc tr:first-child td{background:#9b2c22;color:#fff;font-weight:600;border-color:#9b2c22}
+.hk .sc tr:first-child td i{color:#f3d9d2}
+.hk .sc td b{font-size:3.6cqw;color:#9b2c22}
+.hk .sc td.tot b{color:#1d1c19}
+.hk .foot{margin-top:auto;width:100%;display:flex;justify-content:space-between;align-items:flex-end}
+.hk .sig{text-align:left;font-size:1.7cqw;color:#55524b}
+.hk .sig span{display:inline-block;font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:3cqw;color:#1d1c19;border-bottom:.12cqw solid #1d1c19;padding-bottom:.4cqw;margin-bottom:.8cqw;min-width:30cqw}
+.hk .seal{position:absolute;right:30cqw;bottom:15cqw;width:17cqw;height:17cqw;opacity:.88;transform:rotate(-12deg)}
+.hk .qrb{text-align:center;font-size:1.4cqw;color:#55524b}
+.hk .qr{width:13cqw;height:13cqw;background:#fff;padding:.6cqw;margin:0 auto .6cqw}
+.hk .qr svg{width:100%;height:100%;display:block}
+.hk .note{position:absolute;left:6cqw;right:6cqw;bottom:4.8cqw;text-align:center;font-size:1.25cqw;color:#8b877d;line-height:1.4}
 .cert-msg{max-width:640px;margin:60px auto;text-align:center}
 @page{size:A4 landscape;margin:0}
 @media print{
@@ -52,6 +89,7 @@
   .site-header,.site-footer,.cert-tools,.nv-theme,.nv-acc{display:none!important}
   .cert-page{padding:0}.cert-scale{max-width:none}
   .cert{width:297mm;height:210mm;aspect-ratio:auto;box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .hk-scale{max-width:none}.hk{width:210mm;height:297mm;aspect-ratio:auto;box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
 </head>
@@ -65,7 +103,36 @@
 <div id="cert-box" hidden>
   <div class="cert-tools"><p>This certificate is saved on NavoPrep. Anyone can check it with the QR code or the link.</p>
     <div class="btn-row"><button class="btn" type="button" id="cert-print">Download PDF</button><button class="btn secondary" type="button" id="cert-copy">Copy link</button></div></div>
-  <div class="cert-scale"><div class="cert" id="cert">
+  <div class="hk-scale" id="hk-scale" hidden><div class="hk">
+    <div class="pat"></div>
+    <div class="in">
+      <div class="top">
+        <svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="none" stroke="#9b2c22" stroke-width="4"></circle><circle cx="50" cy="50" r="39" fill="none" stroke="#c9a45c" stroke-width="2"></circle><text x="50" y="60" text-anchor="middle" font-family="Bodoni Moda,Georgia,serif" font-size="30" fill="#9b2c22">NP</text></svg>
+        <div class="org"><b>Navo<span>Prep</span></b><small>中文模拟考试 · CHINESE PRACTICE TEST</small></div>
+      </div>
+      <h1>成绩证书</h1>
+      <div class="en">Certificate of Results</div>
+      <div class="lvl" id="h-level"></div>
+      <table>
+        <tr><td class="k">姓名<i>Name</i></td><td class="v" id="h-name"></td></tr>
+        <tr><td class="k">考试日期<i>Test date</i></td><td class="v" id="h-date"></td></tr>
+        <tr><td class="k">证书编号<i>Certificate No.</i></td><td class="v" id="h-id"></td></tr>
+      </table>
+      <table class="sc" id="h-scores"></table>
+      <div class="foot">
+        <div class="sig"><span>Yigitalibek Abdulakhatov</span><br>创办人 Founder, NavoPrep<br>Navoiy, Uzbekistan</div>
+        <div class="qrb"><div class="qr" id="h-qr"></div>扫码查询 Scan to check</div>
+      </div>
+    </div>
+    <svg class="seal" viewBox="0 0 200 200" aria-hidden="true">
+      <defs><path id="hkc" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"></path></defs>
+      <circle cx="100" cy="100" r="94" fill="none" stroke="#c0392b" stroke-width="6"></circle>
+      <text fill="#c0392b" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4"><textPath href="#hkc">NAVOPREP · PRACTICE TEST · NAVOIY ·</textPath></text>
+      <path d="M100 62 l9 27 h28 l-23 17 9 27 -23 -17 -23 17 9 -27 -23 -17 h28z" fill="#c0392b"></path>
+    </svg>
+    <div class="note">本证书为NavoPrep模拟考试成绩，不是官方HSK成绩。<br>This certificate shows a result on a NavoPrep practice test. It is not an official HSK score.</div>
+  </div></div>
+  <div class="cert-scale" id="cert-scale"><div class="cert" id="cert">
     <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
     <div class="wm" aria-hidden="true">NavoPrep</div>
     <div class="in">
@@ -108,8 +175,30 @@
     var d = new Date(s + "T12:00:00");
     return isNaN(d) ? s : d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   }
+  function showHsk(c) {
+    $("cert-scale").hidden = true; $("hk-scale").hidden = false;
+    var st = document.createElement("style"); st.textContent = "@page{size:A4 portrait;margin:0}"; document.head.appendChild(st);
+    $("h-level").textContent = (c.title || "") + (c.sub ? " · " + c.sub : "");
+    $("h-name").textContent = c.name || "";
+    $("h-date").textContent = fmtDate(c.date || "");
+    $("h-id").textContent = id.slice(0, 10).toUpperCase();
+    var parts = (c.parts || []).slice(0, 5), head = "", row = "";
+    function esc(x) { return String(x).replace(/[&<>"]/g, function (ch) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]; }); }
+    parts.forEach(function (p) {
+      var m = String(p.name).match(/^(.*?)\s*([一-鿿]+)$/);
+      head += "<td>" + (m ? esc(m[2]) + "<i>" + esc(m[1]) + "</i>" : esc(p.name)) + "</td>";
+      row += "<td><b>" + esc(String(p.value).split("/")[0].trim()) + "</b><br>/ " + esc((String(p.value).split("/")[1] || "").trim()) + "</td>";
+    });
+    head += "<td>总分<i>Total</i></td>";
+    row += '<td class="tot"><b>' + esc(c.score || "") + "</b><br>/ " + esc(c.max || "") + "</td>";
+    $("h-scores").innerHTML = "<tr>" + head + "</tr><tr>" + row + "</tr>";
+    if (window.qrcode) { var q = qrcode(0, "M"); q.addData(url); q.make(); $("h-qr").innerHTML = q.createSvgTag({ margin: 0, scalable: true }); }
+    document.title = "NavoPrep certificate: " + (c.name || "") + ", " + (c.title || "");
+    $("cert-msg").hidden = true; $("cert-box").hidden = false;
+  }
   function show(c) {
     if (!c) { msg("No certificate with this number was found on NavoPrep."); return; }
+    if (/^hsk/.test(c.testId || "")) return showHsk(c);
     $("c-name").textContent = c.name || "";
     $("c-title").textContent = c.title || "";
     $("c-sub").textContent = c.sub || "";

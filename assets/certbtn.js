@@ -38,10 +38,15 @@
       if (!nm) { err.hidden = false; err.textContent = "Type the name to print on the certificate."; return; }
       if (!r || !window.NavoAuth || !window.NavoAuth.issueCert) { err.hidden = false; err.textContent = "Sign in first, then try again."; return; }
       var max = info.max || (r.max ? String(r.max) : (r.total ? String(r.total) : null));
+      var parts = [];
+      Array.prototype.forEach.call(document.querySelectorAll(".result.show .score-split > div"), function (d) {
+        var n = d.querySelector(".hint"), v = d.querySelector("b");
+        if (n && v) parts.push({ name: n.textContent.trim().slice(0, 40), value: v.textContent.trim().slice(0, 20) });
+      });
       btn.disabled = true; err.hidden = true;
       window.NavoAuth.issueCert({
         name: nm.slice(0, 60), testId: file, title: info.title, sub: info.sub, label: info.label,
-        score: String(r.last), max: max, date: new Date().toISOString().slice(0, 10)
+        score: String(r.last), max: max, parts: parts.slice(0, 6), date: new Date().toISOString().slice(0, 10)
       }).then(function (id) { location.href = "/certificate.html?id=" + encodeURIComponent(id); },
         function (e) { console.warn(e); btn.disabled = false; err.hidden = false; err.textContent = "Could not create the certificate. Check your connection and try again."; });
     });
