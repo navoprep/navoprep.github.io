@@ -389,7 +389,7 @@
       return '<p class="hint" style="margin:14px 0 6px">' + esc(sec.name) + "</p>" + skills.filter(function (k) { return k.section === sec.name; }).map(function (k) {
         var pct = Math.round(100 * k.c / k.t);
         return '<div style="display:flex;align-items:center;gap:12px;margin:6px 0;text-align:left"><span style="flex:0 0 46%">' + esc(k.name) + '</span>' +
-          '<span style="flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.1);overflow:hidden"><span style="display:block;height:100%;width:' + pct + '%;background:var(--hi,#ae9357)"></span></span>' +
+          '<span style="flex:1;height:8px;border-radius:4px;background:var(--surface-2);overflow:hidden"><span style="display:block;height:100%;width:' + pct + '%;background:var(--accent,#0a7c84)"></span></span>' +
           '<span class="hint" style="flex:0 0 auto;min-width:64px;text-align:right">' + k.c + " of " + k.t + "</span></div>";
       }).join("");
     }).join("") : "";
@@ -434,7 +434,7 @@
     var st = {};
     try { st = JSON.parse(localStorage.getItem(STUDENT_KEY)) || {}; } catch (e) {}
     function f(id, label, val, ac) {
-      return '<label style="display:flex;flex-direction:column;gap:4px;flex:1 1 180px;text-align:left"><span class="hint">' + label + '</span><input type="text" id="' + id + '" value="' + esc(val || "") + '" autocomplete="' + ac + '" style="width:100%;box-sizing:border-box;padding:10px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);color:inherit;font:inherit"></label>';
+      return '<label style="display:flex;flex-direction:column;gap:4px;flex:1 1 180px;text-align:left"><span class="hint">' + label + '</span><input type="text" id="' + id + '" value="' + esc(val || "") + '" autocomplete="' + ac + '" style="width:100%;box-sizing:border-box;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit"></label>';
     }
     return '<div class="report-box" style="margin:28px 0 8px;padding:20px;border:1px solid var(--line,#333);border-radius:14px;text-align:left">' +
       "<h3 style=\"margin-top:0\">Score report (PDF)</h3>" +
@@ -471,7 +471,7 @@
   function testName() { var h = document.querySelector("main h1"); return h ? h.textContent.trim() : "SAT practice test"; }
   function mmss(s) { if (s == null) return "–"; var m = Math.floor(s / 60), r = s % 60; return m + ":" + (r < 10 ? "0" : "") + r; }
   function reportDoc(st, name) {
-    var R = lastReport, GOLD = "#ae9357", INK = "#14141a", MUTED = "#6b6b75", LINE = "#d9d9de";
+    var R = lastReport, GOLD = "#0a7c84", INK = "#14141a", MUTED = "#6b6b75", LINE = "#d9d9de";
     var when = R.finished.toLocaleString("en-GB", { day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit" });
     var d = R.finished, pad = function (n) { return (n < 10 ? "0" : "") + n; };
     var reportId = "NP-" + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + "-" + pad(d.getHours()) + pad(d.getMinutes()) + "-" + (test.id || "sat").replace(/\D/g, "");
