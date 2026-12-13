@@ -7,7 +7,7 @@ import {
   setPersistence, browserLocalPersistence
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import {
-  getFirestore, doc, getDoc, setDoc, serverTimestamp
+  getFirestore, doc, getDoc, setDoc, addDoc, collection, serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 const app = initializeApp({
@@ -92,7 +92,18 @@ Object.assign(NavoAuth, {
   reset: email => sendPasswordResetEmail(auth, email),
   signOut: () => signOut(auth).then(() => {
     try { localStorage.removeItem(RES); localStorage.removeItem(HIST); } catch (e) {} if (/\/tests\//.test(location.pathname)) location.href = "/account.html"; }),
-  sync: () => push()
+  sync: () => push(),
+  /* certificates: public, read-only once issued */
+  async issueCert(data) {
+    const u = auth.currentUser;
+    if (!u) throw Object.assign(new Error("not signed in"), { code: "auth/no-user" });
+    const ref = await addDoc(collection(db, "certs"), Object.assign({}, data, { uid: u.uid, created: serverTimestamp() }));
+    return ref.id;
+  },
+  async getCert(id) {
+    const s = await getDoc(doc(db, "certs", id));
+    return s.exists() ? s.data() : null;
+  }
 });
 
 function emit(user) {

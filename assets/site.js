@@ -7,7 +7,7 @@
   window.__navoSite = true;
   var d = document, html = d.documentElement;
   try { if (localStorage.getItem("navoprep:theme") === "light") html.classList.add("light"); } catch (e) {}
-  var V = "3";
+  var V = "4";
   var lang = (html.lang || "en").slice(0, 2);
   var isTest = /\/tests\//.test(location.pathname);
 
@@ -47,6 +47,7 @@
   } catch (e) { /* storage blocked */ }
 
   if (!isTest) return;
+  js("/assets/certbtn.js?v=" + V);
 
   /* tests need an account */
   var T = {
