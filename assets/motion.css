@@ -1,0 +1,96 @@
+/* NavoPrep motion layer for the home page. Everything here only runs when
+   motion.js adds .mo to <html>, so without JavaScript the page looks as before. */
+
+:root { --mo-ease: cubic-bezier(0.22, 0.8, 0.2, 1); --mo-ease-out: cubic-bezier(0.16, 1, 0.3, 1); --mo-gold: #cc9166; }
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+/* Intro curtain, shown once per visit */
+.mo-pre { position: fixed; inset: 0; z-index: 100; background: #040406; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.mo-pre span { font-family: 'Bodoni Moda', Georgia, serif; font-size: clamp(36px, 6vw, 64px); color: #fff; letter-spacing: 0.01em; overflow: hidden; display: inline-block; }
+.mo-pre span i { display: inline-block; font-style: normal; transform: translateY(110%); animation: mo-up 0.7s var(--mo-ease) 0.05s forwards; }
+.mo-pre span i b { font-weight: 400; color: var(--mo-gold); font-style: italic; }
+.mo-pre.out { animation: mo-curtain 0.8s cubic-bezier(0.76, 0, 0.24, 1) forwards; }
+@keyframes mo-up { to { transform: none; } }
+@keyframes mo-curtain { to { transform: translateY(-100%); } }
+
+/* Hero: lines rise out of a mask, then the rest follows */
+.mo .mo-line { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.mo .mo-line > span { display: inline-block; transform: translateY(105%); }
+.mo.mo-go .mo-line > span { transform: none; transition: transform 1.1s var(--mo-ease); transition-delay: calc(var(--i, 0) * 80ms + 150ms); }
+.mo .mo-rise { opacity: 0; transform: translateY(26px); }
+.mo.mo-go .mo-rise { opacity: 1; transform: none; transition: opacity 1s var(--mo-ease), transform 1.1s var(--mo-ease); transition-delay: calc(var(--d, 0) * 1ms); }
+
+/* Slow drift of the hero light (Ken Burns style) */
+.mo .mo-kb { animation: mo-kb 14s ease-in-out infinite alternate; transform-origin: 70% 60%; }
+@keyframes mo-kb { from { transform: scale(1) translate3d(0, 0, 0); } to { transform: scale(1.12) translate3d(-3%, 2%, 0); } }
+
+/* Floating result card */
+.mo .mo-float { animation: mo-float 7s ease-in-out infinite; }
+@keyframes mo-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -12px; } }
+
+/* Scroll reveal */
+.mo [data-reveal] { opacity: 0; transform: translateY(44px); transition: opacity 0.9s var(--mo-ease), transform 1.1s var(--mo-ease); transition-delay: calc(var(--d, 0) * 1ms); }
+.mo [data-reveal="fade"] { transform: none; }
+.mo [data-reveal="scale"] { transform: translateY(30px) scale(0.96); }
+.mo [data-reveal].in { opacity: 1; transform: none; }
+
+/* Section labels: "01 —— TESTS" */
+.mo-eyebrow { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 0 0 22px; font-size: 12px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: #9194a1; }
+.mo-eyebrow.left { justify-content: flex-start; }
+.mo-eyebrow b { font-family: 'Bodoni Moda', Georgia, serif; font-weight: 400; font-size: 15px; letter-spacing: 0.04em; color: var(--mo-gold); }
+.mo-eyebrow i { display: block; width: 44px; height: 1px; background: linear-gradient(90deg, var(--mo-gold), rgba(204,145,102,0)); transform-origin: left; }
+.mo .mo-eyebrow i { transform: scaleX(0); transition: transform 1.2s var(--mo-ease) 0.2s; }
+.mo .mo-eyebrow.in i { transform: none; }
+
+/* Running strip */
+.mo-marquee { overflow: hidden; border-top: 1px solid #1c1d22; border-bottom: 1px solid #1c1d22; padding: 26px 0; margin-top: 140px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.mo-marquee .mo-track { display: flex; width: max-content; animation: mo-marquee 38s linear infinite; }
+.mo-marquee:hover .mo-track { animation-play-state: paused; }
+.mo-marquee span { display: inline-flex; align-items: center; gap: 40px; padding-right: 40px; font-family: 'Bodoni Moda', Georgia, serif; font-size: clamp(28px, 4vw, 52px); line-height: 1.1; color: #e2e3e9; white-space: nowrap; }
+.mo-marquee span em { color: transparent; -webkit-text-stroke: 1px #5e616e; }
+.mo-marquee span i { width: 10px; height: 10px; border-radius: 50%; background: var(--mo-gold); box-shadow: 0 0 18px rgba(204,145,102,0.7); font-style: normal; }
+@keyframes mo-marquee { to { transform: translateX(-50%); } }
+
+/* Pulsing dot on the result card */
+.mo-ping { position: relative; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: #8fc9a3; vertical-align: middle; }
+.mo-ping::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: #8fc9a3; animation: mo-ping 2.2s cubic-bezier(0, 0, 0.2, 1) infinite; }
+@keyframes mo-ping { 0% { opacity: 0.7; transform: scale(1); } 80%, 100% { opacity: 0; transform: scale(3.4); } }
+
+/* Cards: lift and a light that follows the pointer */
+.mo .mo-card { transition: transform 0.6s var(--mo-ease-out), box-shadow 0.6s var(--mo-ease-out); will-change: transform; }
+.mo .mo-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity 0.4s ease; background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(255,240,204,0.09), transparent 60%); }
+.mo .mo-card:hover { transform: translateY(-8px); box-shadow: 0 40px 80px rgba(0,0,0,0.55); }
+.mo .mo-card:hover::after { opacity: 1; }
+
+/* Buttons: soft shine on hover */
+.mo .mo-btn { position: relative; overflow: hidden; transition: transform 0.35s var(--mo-ease-out), box-shadow 0.35s ease; }
+.mo .mo-btn::before { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255,255,255,0.35), transparent); transform: skewX(-20deg); transition: left 0.7s var(--mo-ease); pointer-events: none; }
+.mo .mo-btn:hover { transform: translateY(-2px); }
+.mo .mo-btn:hover::before { left: 120%; }
+
+/* FAQ answer slides open */
+.mo details p { animation: mo-faq 0.5s var(--mo-ease); }
+@keyframes mo-faq { from { opacity: 0; transform: translateY(-6px); } }
+.mo details summary svg { transition: transform 0.4s var(--mo-ease); }
+
+/* Custom cursor (mouse only) */
+.mo-cursor, .mo-cursor-dot { position: fixed; left: 0; top: 0; z-index: 90; pointer-events: none; border-radius: 50%; translate: -50% -50%; }
+.mo-cursor { width: 36px; height: 36px; border: 1px solid rgba(204,145,102,0.6); transition: width 0.35s var(--mo-ease-out), height 0.35s var(--mo-ease-out), background 0.35s ease, border-color 0.35s ease, opacity 0.3s ease; }
+.mo-cursor-dot { width: 5px; height: 5px; background: var(--mo-gold); }
+.mo-cursor.hot { width: 64px; height: 64px; background: rgba(204,145,102,0.12); border-color: rgba(204,145,102,0.9); }
+.mo-cursor.hide, .mo-cursor-dot.hide { opacity: 0; }
+
+/* Scroll progress line under the header */
+.mo-progress { position: fixed; left: 0; top: 0; z-index: 20; height: 2px; width: 100%; background: linear-gradient(90deg, #ae9357, #fff0cc, #cc9166); transform-origin: left; transform: scaleX(0); }
+
+@media (prefers-reduced-motion: reduce) {
+  .mo-pre, .mo-cursor, .mo-cursor-dot { display: none !important; }
+  .mo *, .mo *::before, .mo *::after { animation: none !important; transition: none !important; }
+  .mo .mo-line > span, .mo .mo-rise, .mo [data-reveal], .mo .mo-eyebrow i { opacity: 1 !important; transform: none !important; }
+}
+
+.mo-pre { display: none; }
+.mo-intro .mo-pre { display: flex; }
