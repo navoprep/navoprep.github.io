@@ -29,8 +29,8 @@
     ".ix-write textarea{width:100%;min-height:340px;font:inherit;line-height:1.6;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);box-sizing:border-box}" +
     ".ix-chart{background:#fff;border-radius:10px;padding:10px;margin:10px 0}.ix-chart svg{width:100%;height:auto;display:block}" +
     ".ix-table{border-collapse:collapse;width:100%;margin:10px 0}.ix-table th,.ix-table td{border:1px solid var(--line);padding:6px 8px;text-align:left}" +
-    ".ix-key{border-collapse:collapse;width:100%;font-size:15px}.ix-key td,.ix-key th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}.ix-ok{color:#3fb950}.ix-no{color:#f85149}" +
-    ".ix-field{display:flex;flex-direction:column;gap:4px;flex:1 1 180px}.ix-field input,.ix-field select{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);color:inherit;font:inherit}" +
+    ".ix-key{border-collapse:collapse;width:100%;font-size:15px}.ix-key td,.ix-key th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}.ix-ok{color:var(--good)}.ix-no{color:var(--bad)}" +
+    ".ix-field{display:flex;flex-direction:column;gap:4px;flex:1 1 180px}.ix-field input,.ix-field select{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit}" +
     ".ix-box{margin:24px 0;padding:20px;border:1px solid var(--line);border-radius:14px}.ix-bands{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0}.ix-bands>div{flex:1 1 130px;background:var(--surface-2);border-radius:12px;padding:12px 14px}.ix-bands b{display:block;font-size:30px}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
@@ -396,7 +396,7 @@
     var bandOpts = '<option value="">Not known</option>' + [9, 8.5, 8, 7.5, 7, 6.5, 6, 5.5, 5, 4.5, 4, 3.5, 3].map(function (b) { return '<option value="' + b + '">' + b1(b) + "</option>"; }).join("");
     function typeRows(s) {
       return Object.keys(s.types).map(function (k) { var x = s.types[k], pct = Math.round(100 * x.c / x.t);
-        return '<div style="display:flex;align-items:center;gap:12px;margin:6px 0"><span style="flex:0 0 46%">' + esc(k) + '</span><span style="flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.1);overflow:hidden"><span style="display:block;height:100%;width:' + pct + '%;background:var(--hi,#ae9357)"></span></span><span class="hint" style="min-width:64px;text-align:right">' + x.c + " of " + x.t + "</span></div>"; }).join("");
+        return '<div style="display:flex;align-items:center;gap:12px;margin:6px 0"><span style="flex:0 0 46%">' + esc(k) + '</span><span style="flex:1;height:8px;border-radius:4px;background:var(--surface-2);overflow:hidden"><span style="display:block;height:100%;width:' + pct + '%;background:var(--accent,#0a7c84)"></span></span><span class="hint" style="min-width:64px;text-align:right">' + x.c + " of " + x.t + "</span></div>"; }).join("");
     }
     function keyTable(s) {
       return '<table class="ix-key"><tr><th>#</th><th>Correct answer</th><th>Your answer</th><th></th></tr>' + s.rows.map(function (r) {
@@ -480,7 +480,7 @@
     });
   }
   function reportDoc(stu, name) {
-    var GOLD = "#ae9357", INK = "#14141a", MUTED = "#6b6b75", LINE = "#d9d9de";
+    var GOLD = "#0a7c84", INK = "#14141a", MUTED = "#6b6b75", LINE = "#d9d9de";
     var L = R.secs.filter(function (s) { return s.kind === "listening"; })[0], Rd = R.secs.filter(function (s) { return s.kind === "reading"; })[0], Wr = R.secs.filter(function (s) { return s.kind === "writing"; })[0];
     var d = R.finished, pad = function (n) { return (n < 10 ? "0" : "") + n; };
     var when = d.toLocaleString("en-GB", { day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit" });
