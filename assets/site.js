@@ -6,7 +6,8 @@
   if (window.__navoSite) return;
   window.__navoSite = true;
   var d = document, html = d.documentElement;
-  var V = "2";
+  try { if (localStorage.getItem("navoprep:theme") === "light") html.classList.add("light"); } catch (e) {}
+  var V = "3";
   var lang = (html.lang || "en").slice(0, 2);
   var isTest = /\/tests\//.test(location.pathname);
 
