@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NavoPrep certificate</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#040406">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+.cert-page{padding:28px 16px 60px}
+.cert-tools{max-width:1000px;margin:0 auto 18px;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.cert-tools p{margin:0;color:var(--muted);font-size:15px}
+.cert-scale{max-width:1000px;margin:0 auto}
+.cert{position:relative;aspect-ratio:297/210;width:100%;background:#fbf8f1;color:#1d1c19;font-family:Inter,Arial,sans-serif;box-shadow:0 30px 80px rgba(0,0,0,.45);container-type:inline-size;overflow:hidden}
+.cert:before{content:"";position:absolute;inset:2.2cqw;border:.25cqw solid #a8843f}
+.cert:after{content:"";position:absolute;inset:2.9cqw;border:.08cqw solid #a8843f}
+.cert .corner{position:absolute;width:6cqw;height:6cqw;border-color:#a8843f;border-style:solid;border-width:0}
+.cert .c1{top:3.6cqw;left:3.6cqw;border-top-width:.5cqw;border-left-width:.5cqw}
+.cert .c2{top:3.6cqw;right:3.6cqw;border-top-width:.5cqw;border-right-width:.5cqw}
+.cert .c3{bottom:3.6cqw;left:3.6cqw;border-bottom-width:.5cqw;border-left-width:.5cqw}
+.cert .c4{bottom:3.6cqw;right:3.6cqw;border-bottom-width:.5cqw;border-right-width:.5cqw}
+.cert .wm{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);font-family:"Bodoni Moda",Georgia,serif;font-size:19cqw;color:rgba(168,132,63,.06);white-space:nowrap;pointer-events:none}
+.cert .in{position:absolute;inset:6cqw 8cqw 5.5cqw;display:flex;flex-direction:column;align-items:center;text-align:center}
+.cert .brand{font-family:"Bodoni Moda",Georgia,serif;font-size:3.1cqw;letter-spacing:.02em}
+.cert .brand span{color:#a8843f}
+.cert .kind{margin-top:1.4cqw;font-size:1.15cqw;letter-spacing:.42em;text-transform:uppercase;color:#6d6a62}
+.cert h1{margin:1.6cqw 0 0;font-family:"Bodoni Moda",Georgia,serif;font-weight:400;font-size:4.6cqw;line-height:1.05;color:#1d1c19}
+.cert .lead{margin-top:2cqw;font-size:1.35cqw;color:#55524b}
+.cert .name{margin-top:1cqw;font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:5.2cqw;line-height:1.1;padding:0 4cqw .5cqw;border-bottom:.12cqw solid #a8843f;min-width:45%}
+.cert .what{margin-top:1.8cqw;font-size:1.35cqw;line-height:1.5;color:#55524b;max-width:70%}
+.cert .what b{color:#1d1c19;font-weight:600}
+.cert .score{margin-top:1.6cqw;display:flex;align-items:baseline;gap:1cqw}
+.cert .score b{font-family:"Bodoni Moda",Georgia,serif;font-weight:600;font-size:6cqw;line-height:1;color:#8a6a2c}
+.cert .score span{font-size:1.4cqw;color:#6d6a62}
+.cert .score small{display:block;font-size:1.05cqw;letter-spacing:.3em;text-transform:uppercase;color:#6d6a62;margin-top:.4cqw}
+.cert .foot{margin-top:auto;width:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:3cqw}
+.cert .sig{text-align:left;font-size:1.1cqw;color:#55524b}
+.cert .sig .line{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:2.2cqw;color:#1d1c19;border-bottom:.1cqw solid #1d1c19;padding-bottom:.3cqw;margin-bottom:.6cqw;display:inline-block;min-width:80%}
+.cert .seal{width:11cqw;height:11cqw}
+.cert .ver{display:flex;justify-content:flex-end;align-items:flex-end;gap:1.2cqw;text-align:right;font-size:1cqw;color:#55524b;line-height:1.5}
+.cert .qr{width:8cqw;height:8cqw;background:#fff;padding:.4cqw}
+.cert .qr svg,.cert .qr img{width:100%;height:100%;display:block}
+.cert .note{position:absolute;left:0;right:0;bottom:3.3cqw;text-align:center;font-size:.85cqw;color:#8b877d}
+.cert-msg{max-width:640px;margin:60px auto;text-align:center}
+@page{size:A4 landscape;margin:0}
+@media print{
+  body{background:#fff!important}
+  .site-header,.site-footer,.cert-tools,.nv-theme,.nv-acc{display:none!important}
+  .cert-page{padding:0}.cert-scale{max-width:none}
+  .cert{width:297mm;height:210mm;aspect-ratio:auto;box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="/">Navo<span>Prep</span></a>
+<nav class="nav" aria-label="Main"><a href="/">Home</a><a href="/sat-practice-tests.html">SAT</a><a href="/ielts-practice-tests.html">IELTS</a><a href="/ielts-writing-practice.html">Writing</a><a href="/ielts-speaking-practice.html">Speaking</a><a href="/csca-practice-tests.html">CSCA</a><a href="/hsk-practice-tests.html">HSK</a><a href="/about.html">About</a></nav>
+</div></header>
+<main class="cert-page">
+<div id="cert-msg" class="cert-msg"><p>Loading the certificate...</p></div>
+<div id="cert-box" hidden>
+  <div class="cert-tools"><p>This certificate is saved on NavoPrep. Anyone can check it with the QR code or the link.</p>
+    <div class="btn-row"><button class="btn" type="button" id="cert-print">Download PDF</button><button class="btn secondary" type="button" id="cert-copy">Copy link</button></div></div>
+  <div class="cert-scale"><div class="cert" id="cert">
+    <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+    <div class="wm" aria-hidden="true">NavoPrep</div>
+    <div class="in">
+      <div class="brand">Navo<span>Prep</span></div>
+      <div class="kind">Practice test certificate</div>
+      <h1>Certificate of Achievement</h1>
+      <div class="lead">This is to certify that</div>
+      <div class="name" id="c-name"></div>
+      <div class="what">completed <b id="c-title"></b><br><span id="c-sub"></span>, on <span id="c-date"></span>, with the result</div>
+      <div class="score"><div><b id="c-score"></b> <span id="c-max"></span><small id="c-label"></small></div></div>
+      <div class="foot">
+        <div class="sig"><span class="line">Yigitalibek Abdulakhatov</span><br>Founder, NavoPrep · Navoiy, Uzbekistan</div>
+        <svg class="seal" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="sealc" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"></path></defs>
+          <circle cx="100" cy="100" r="96" fill="#a8843f"></circle>
+          <circle cx="100" cy="100" r="88" fill="none" stroke="#f4e7c8" stroke-width="2"></circle>
+          <circle cx="100" cy="100" r="58" fill="none" stroke="#f4e7c8" stroke-width="1.5"></circle>
+          <text fill="#fbf8f1" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="5"><textPath href="#sealc">NAVOPREP · PRACTICE · NAVOIY ·</textPath></text>
+          <text x="100" y="96" text-anchor="middle" fill="#fbf8f1" font-family="Bodoni Moda,Georgia,serif" font-size="34">NP</text>
+          <text x="100" y="122" text-anchor="middle" fill="#fbf8f1" font-family="Inter,Arial,sans-serif" font-size="12" letter-spacing="3">2026</text>
+        </svg>
+        <div class="ver"><div>Certificate No.<br><b id="c-id"></b><br>navoprep.academy/certificate.html</div><div class="qr" id="c-qr"></div></div>
+      </div>
+    </div>
+    <div class="note">This certificate shows a result on a NavoPrep practice test. It is not an official SAT, IELTS, HSK or CSCA score.</div>
+  </div></div>
+</div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script src="/assets/site.js?v=4" defer></script>
+<script>
+(function () {
+  "use strict";
+  var id = new URLSearchParams(location.search).get("id") || "";
+  var $ = function (x) { return document.getElementById(x); };
+  function msg(t) { $("cert-msg").innerHTML = "<p>" + t + "</p>"; }
+  if (!/^[A-Za-z0-9]{10,40}$/.test(id)) { msg("This certificate link is not complete. Check the link and try again."); return; }
+  var url = "https://navoprep.academy/certificate.html?id=" + id;
+  function fmtDate(s) {
+    var d = new Date(s + "T12:00:00");
+    return isNaN(d) ? s : d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  }
+  function show(c) {
+    if (!c) { msg("No certificate with this number was found on NavoPrep."); return; }
+    $("c-name").textContent = c.name || "";
+    $("c-title").textContent = c.title || "";
+    $("c-sub").textContent = c.sub || "";
+    $("c-date").textContent = fmtDate(c.date || "");
+    $("c-score").textContent = c.score || "";
+    $("c-max").textContent = c.max ? "/ " + c.max : "";
+    $("c-label").textContent = c.label || "";
+    $("c-id").textContent = id.slice(0, 10).toUpperCase();
+    if (window.qrcode) { var q = qrcode(0, "M"); q.addData(url); q.make(); $("c-qr").innerHTML = q.createSvgTag({ margin: 0, scalable: true }); }
+    document.title = "NavoPrep certificate: " + (c.name || "") + ", " + (c.title || "");
+    $("cert-msg").hidden = true; $("cert-box").hidden = false;
+  }
+  function load() {
+    window.NavoAuth.getCert(id).then(show, function (e) { console.warn(e); msg("Could not load the certificate. Check your connection and reload the page."); });
+  }
+  (function wait(n) {
+    if (window.NavoAuth && window.NavoAuth.getCert) return load();
+    if (n > 150) return msg("Could not load the certificate. Check your connection and reload the page.");
+    setTimeout(function () { wait(n + 1); }, 100);
+  })(0);
+  $("cert-print").addEventListener("click", function () { window.print(); });
+  $("cert-copy").addEventListener("click", function () {
+    var b = this;
+    (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () { b.textContent = "Link copied"; }, function () { prompt("Copy this link:", url); });
+  });
+})();
+</script>
+</body>
+</html>
