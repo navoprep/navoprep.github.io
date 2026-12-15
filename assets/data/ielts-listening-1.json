@@ -1,0 +1,148 @@
+{
+"name": "Listening",
+"kind": "listening",
+"minutes": 40,
+"note": "Four parts, 40 questions. Each recording plays once.",
+"parts": [
+{
+"title": "Part 1",
+"intro": "You will hear a man phoning a community garden about renting a plot.",
+"names": {"F1": "Coordinator", "M1": "Caller"},
+"script": [
+["F1", "Good morning, Hillcrest Community Garden, Sarah speaking."],
+["M1", "Oh, hello. I saw your notice in the library and I wanted to ask about renting one of the garden plots. Are there any still available?"],
+["F1", "There are, yes. We had a few people move away over the winter, so we have some free at the moment. Have you rented an allotment or a garden plot before?"],
+["M1", "No, never. That's partly why I'm calling. I'm not sure how big they are or what they cost."],
+["F1", "Well, a full plot is ten metres by five metres, which is quite a lot of work for a beginner. Most new members start with a half plot."],
+["M1", "A half plot sounds more realistic. What's the annual fee for that?"],
+["F1", "A full plot is sixty pounds a year, and a half plot is forty-five. If you're a student or over sixty-five, there's a reduced rate of thirty pounds, but that's only for half plots."],
+["M1", "I'm neither, unfortunately, so forty-five it is. Does that include anything, or is it just the land?"],
+["F1", "It includes use of all the shared tools in the shed, so you don't need to buy a spade or a wheelbarrow, and it also includes water. There are taps all around the site. The only extra is compost, which you can buy from us at the weekend if you need it."],
+["M1", "That's good to know. And where exactly are the free plots? I know the main entrance is on Hill Road."],
+["F1", "That's right, but the free ones are all at the other end of the site, near the back gate on Fenwick Lane. That's F, E, N, W, I, C, K."],
+["M1", "Fenwick Lane. Yes, I know it. That's actually closer to my flat, so that's fine."],
+["F1", "Great. Shall I take some details and put your name down?"],
+["M1", "Yes, please."],
+["F1", "What's your name?"],
+["M1", "Daniel Okafor. That's O, K, A, F, O, R."],
+["F1", "Thank you, Daniel. And your address?"],
+["M1", "Flat 3, 18 Brook Street. The postcode is H, L, 4, 2, R, T."],
+["F1", "H L 4, 2 R T. And what's the best way to contact you? Is a mobile all right?"],
+["M1", "Yes, but I'm at work all day and I can't really answer during the day, so it's best to call after six. Well, I sometimes finish at five, but after six is safer."],
+["F1", "After six p.m. I'll make a note. Now, we like to know a little about new members' experience. Have you done any gardening at all?"],
+["M1", "Not much. I've grown tomatoes on my balcony for the last two summers, and they did quite well. I tried strawberries once, but the birds ate all of them."],
+["F1", "That happens a lot here too, I'm afraid! And what are you hoping to grow on the plot?"],
+["M1", "Mainly vegetables, things like beans and potatoes. And herbs, because I cook a lot and they're so expensive in the shops. I did think about flowers, but maybe next year."],
+["F1", "Vegetables and herbs, lovely. Now, before you get the keys, all new members have to come to a short introduction session. We show you round, explain the rules and talk about safety with the tools."],
+["M1", "When is that?"],
+["F1", "The next one is on Saturday the fourteenth of March, at ten o'clock. There was one on the seventh, but that one's full now."],
+["M1", "The fourteenth is fine. Do I need to bring anything?"],
+["F1", "Just some proof that you live in the area, because priority goes to local residents. A copy of a bill is best, something like a gas or electricity bill with your name and address on it. A bank letter isn't accepted, I'm afraid."],
+["M1", "No problem, I'll bring my electricity bill. Thank you very much for your help."],
+["F1", "You're welcome, Daniel. See you on the fourteenth."]
+],
+"groups": [
+{"type": "gap", "label": "Form completion", "head": "Questions 1–10", "instr": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"html": "<h4>Hillcrest Community Garden: plot application</h4><p><i>Example: size of a full plot: 10 metres by 5 metres</i></p><p>Annual fee for a half plot: £{{1}}</p><p>Fee includes use of tools and {{2}}</p><p>Free plots are near the back gate on {{3}} Lane</p><h4>Applicant</h4><p>Name: Daniel {{4}}</p><p>Address: Flat 3, 18 Brook Street</p><p>Postcode: {{5}}</p><p>Best time to call: after {{6}} p.m.</p><p>Experience: has grown {{7}} on a balcony</p><p>Wants to grow: vegetables and {{8}}</p><h4>Next steps</h4><p>Introduction session: Saturday {{9}} March, 10 a.m.</p><p>Bring a copy of a {{10}} as proof of address</p>",
+"answers": {"1": ["45", "45.00"], "2": ["water"], "3": ["Fenwick"], "4": ["Okafor"], "5": ["HL4 2RT", "HL42RT"], "6": ["6", "six", "6.00", "6:00"], "7": ["tomatoes", "tomato"], "8": ["herbs"], "9": ["14", "14th", "fourteenth"], "10": ["bill"]}}
+]
+},
+{
+"title": "Part 2",
+"intro": "You will hear a guide talking to visitors at the reopened Kingsford Maritime Museum.",
+"names": {"F2": "Guide"},
+"script": [
+["F2", "Good morning, everyone, and welcome to the Kingsford Maritime Museum. My name's Helen and I'll be giving you a short introduction before you explore on your own. As some of you may know, the museum has been closed for the last two years, and you're among the first visitors since we reopened."],
+["F2", "A lot of people assume we closed in order to build new galleries, and we have added one small room, but that wasn't the reason. The main problem was the roof. It had been leaking for years, and after a very wet winter the water started to damage the building itself, so it had to be completely replaced. While that work was going on, our conservation team took the opportunity to clean many of the objects, but the collection stayed here in the building the whole time."],
+["F2", "Now, a few practical things. You'll notice that our tickets have changed. Entry used to be free for local residents, and we did think about bringing back an online discount, but in the end we decided on something simpler. Your ticket today is now valid for a whole year, so you can come back as often as you like until next December. Just show it at the desk."],
+["F2", "If you have children with you, I'd suggest you don't go straight to the ship models, even though they're very popular. Start with the short film about the harbour, which is shown every twenty minutes in the room behind me. It's only eight minutes long and it gives children a picture of the port two hundred years ago, so everything else makes more sense afterwards. The top floor is mostly documents and letters, so it's better for older visitors."],
+["F2", "We're often asked about photography. You're welcome to take photos anywhere in the museum, and you can use flash as well, with one exception. In the map room the old sea charts are very sensitive to light, so no photography of any kind is allowed in there."],
+["F2", "And finally, the café. It's open until five, the same as the museum, and as well as sandwiches and cakes there's always a hot soup of the day. Most people go there for the view, though, because it looks right out over the harbour."],
+["F2", "Right, let's look at the plan of the ground floor, which you'll find on the back of your ticket. We're standing at the main entrance, at the bottom of the plan. The reception desk is straight in front of you. Immediately on your left as you come in is the shop, which is the first room on that side, so you can't miss it on your way out."],
+["F2", "If you continue along the left-hand side, past the shop, the next room you come to is the children's area, with dressing-up clothes and a model boat they can climb into. The room beyond that, in the far corner on the left, is used for temporary exhibitions. At the moment it has paintings of local fishing families."],
+["F2", "In the middle of the building is the main staircase. If you need the lift, walk past the stairs and you'll find it right in the centre of the back wall, between the two corner rooms. Then in the far corner on the right is the map room, which I mentioned earlier."],
+["F2", "Coming back down the right-hand side, the middle room is the toilets, and the room in the bottom right corner is the office, which isn't open to the public. And there's one more place you'll need: the cloakroom. If you have large bags or coats, you can leave them there. It's the small room just to the right of the reception desk, between the desk and the office. OK, any questions before we start?"]
+],
+"groups": [
+{"type": "mc", "label": "Multiple choice", "head": "Questions 11–15", "instr": "Choose the correct letter, A, B or C.", "items": [
+{"n": 11, "stem": "Why was the museum closed for two years?", "options": ["The roof needed to be replaced.", "The collection was moved to another building.", "New galleries were being built."], "a": 0},
+{"n": 12, "stem": "What is new about the tickets?", "options": ["Local residents can enter free.", "They can be used for a year.", "They are cheaper if booked online."], "a": 1},
+{"n": 13, "stem": "The guide suggests that visitors with children should start with", "options": ["the ship models.", "the top floor.", "the film about the harbour."], "a": 2},
+{"n": 14, "stem": "What does the guide say about photography?", "options": ["Flash is not allowed anywhere.", "Photos are not allowed in one room.", "Photos are allowed only on the ground floor."], "a": 1},
+{"n": 15, "stem": "What does the guide say about the café?", "options": ["It closes before the museum.", "It only serves cold food.", "It has a view of the harbour."], "a": 2}
+]},
+{"type": "match", "label": "Plan labelling", "head": "Questions 16–20", "instr": "Label the plan below. Write the correct letter, A–H, next to Questions 16–20.<div class='ix-chart'><svg viewBox='0 0 400 290' xmlns='http://www.w3.org/2000/svg' font-family='Arial' font-size='13'><rect x='2' y='2' width='396' height='256' fill='#fff' stroke='#333' stroke-width='2'/><g fill='#f2f4f5' stroke='#333'><rect x='10' y='190' width='100' height='60'/><rect x='10' y='100' width='100' height='80'/><rect x='10' y='10' width='100' height='80'/><rect x='150' y='10' width='100' height='50'/><rect x='290' y='10' width='100' height='80'/><rect x='290' y='100' width='100' height='80'/><rect x='290' y='190' width='100' height='60'/><rect x='240' y='190' width='42' height='60'/></g><g font-weight='bold' font-size='18' text-anchor='middle'><text x='60' y='226'>A</text><text x='60' y='146'>B</text><text x='60' y='56'>C</text><text x='200' y='41'>D</text><text x='340' y='56'>E</text><text x='340' y='146'>F</text><text x='340' y='226'>G</text><text x='261' y='226'>H</text></g><rect x='165' y='105' width='70' height='55' fill='#ddd' stroke='#333'/><text x='200' y='137' text-anchor='middle'>Stairs</text><rect x='165' y='190' width='70' height='30' fill='#ddd' stroke='#333'/><text x='200' y='210' text-anchor='middle'>Reception</text><path d='M185 258 L215 258' stroke='#fff' stroke-width='4'/><text x='200' y='282' text-anchor='middle'>Main entrance</text></svg></div>",
+"options": [["A", ""], ["B", ""], ["C", ""], ["D", ""], ["E", ""], ["F", ""], ["G", ""], ["H", ""]],
+"items": [{"n": 16, "stem": "Shop", "a": "A"}, {"n": 17, "stem": "Children's area", "a": "B"}, {"n": 18, "stem": "Lift", "a": "D"}, {"n": 19, "stem": "Map room", "a": "E"}, {"n": 20, "stem": "Cloakroom", "a": "H"}]}
+]
+},
+{
+"title": "Part 3",
+"intro": "You will hear two students, Lena and Omar, discussing their presentation on recycling clothes.",
+"names": {"F1": "Lena", "M1": "Omar"},
+"script": [
+["M1", "So, Lena, we've got two weeks until the presentation. Shall we go through what we have so far?"],
+["F1", "Yes. I was thinking we should say at the start why we chose the topic. For me it was the year I spent volunteering in a charity shop. We received so many bags of clothes every day, and we could only sell a fraction of them."],
+["M1", "That's a good way in. I'd only really thought about it after reading that article about clothes being burned, but your experience is much more personal. Let's open with that."],
+["F1", "OK. Then the survey. Did anything in the results surprise you?"],
+["M1", "Well, I knew people buy new clothes very often, so that wasn't a shock, and we'd both read the figures about landfill before we started."],
+["F1", "True. For me the surprising thing was the question about repairs. Hardly anyone said they ever mend their clothes. Most people didn't even know how to sew a button back on."],
+["M1", "Yes, that's what struck me too. Only four people out of sixty had repaired anything in the last year. We should definitely include that."],
+["F1", "Then we move on to recycling itself. I think the key point is that most clothes are made of blends, like cotton mixed with polyester, and it's really difficult to separate the fibres."],
+["M1", "I agree, that's the central problem. People say there aren't enough collection points, but actually there are bins in every supermarket car park round here. And the cost of recycled fabric is coming down."],
+["F1", "So we focus on mixed fibres. What about the factory visit? You said you'd write that section."],
+["M1", "Yes. I'll be honest, I went there thinking that textile recycling was mostly a marketing idea, something companies say to look green. But seeing the machines and talking to the staff completely changed my mind. They're doing serious work."],
+["F1", "That would be good to say in the presentation. And how should we show what recycled material is actually like? I thought about a demonstration."],
+["M1", "We wouldn't have the equipment. A video would be easy, but everyone uses videos."],
+["F1", "What if we pass round some samples? The factory gave you some pieces of recycled fabric, didn't they?"],
+["M1", "They did. People could feel the difference between the new and the recycled material. Let's do that."],
+["F1", "Great. The last section is about solutions. I've made a list and written what I think about each one. Can I run through them?"],
+["M1", "Go ahead."],
+["F1", "First, clothing rental, where you pay a monthly fee and borrow clothes. I like the idea, but setting up the cleaning and delivery is so expensive that I can't see small companies doing it."],
+["M1", "Fair point. What about repair cafés?"],
+["F1", "I'm much more positive about those. You just need a room, some sewing machines and a few volunteers, so a town could start one within a month or two."],
+["M1", "And the idea of a tax on new clothes?"],
+["F1", "I'm against it. People with less money buy cheaper clothes, so they'd end up paying more than anyone else, which doesn't seem right."],
+["M1", "Hmm. Labels showing exactly what fibres are in each garment?"],
+["F1", "That would help recycling plants a lot. But companies won't do it on their own. It would only happen if the law required it."],
+["M1", "And finally, shops taking back old clothes."],
+["F1", "Several big chains have done that already, and the clothes mostly ended up being shipped abroad or thrown away. So it hasn't really worked so far."],
+["M1", "OK. That gives us a good structure. Let's each write our parts and meet again on Thursday."]
+],
+"groups": [
+{"type": "mc", "label": "Multiple choice", "head": "Questions 21–25", "instr": "Choose the correct letter, A, B or C.", "items": [
+{"n": 21, "stem": "Why did Lena become interested in the topic?", "options": ["She worked in a charity shop.", "She read an article about burning clothes.", "Her tutor suggested it."], "a": 0},
+{"n": 22, "stem": "What surprised both students in their survey?", "options": ["how few people repair their clothes", "how often people buy new clothes", "how many clothes go to landfill"], "a": 0},
+{"n": 23, "stem": "The students agree that the main difficulty with recycling clothes is that", "options": ["mixed fibres are hard to separate.", "there are too few collection points.", "recycled fabric is too expensive."], "a": 0},
+{"n": 24, "stem": "What does Omar say about the factory visit?", "options": ["It was shorter than he expected.", "The manager gave him a lot of data.", "It changed his opinion of textile recycling."], "a": 2},
+{"n": 25, "stem": "How will the students show what recycled material is like?", "options": ["by doing a demonstration", "by showing a video", "by passing round samples"], "a": 2}
+]},
+{"type": "match", "label": "Matching", "head": "Questions 26–30", "instr": "What does Lena think about each solution? Choose FIVE answers from the box and write the correct letter, A–F, next to Questions 26–30.",
+"options": [["A", "It is already very popular."], ["B", "It would be too expensive to set up."], ["C", "It would need a change in the law."], ["D", "It would be unfair to some people."], ["E", "It could be started quickly."], ["F", "It has been tried without much success."]],
+"items": [{"n": 26, "stem": "clothing rental", "a": "B"}, {"n": 27, "stem": "repair cafés", "a": "E"}, {"n": 28, "stem": "a tax on new clothes", "a": "D"}, {"n": 29, "stem": "labels showing fibre content", "a": "C"}, {"n": 30, "stem": "shops taking back old clothes", "a": "F"}]}
+]
+},
+{
+"title": "Part 4",
+"intro": "You will hear part of a lecture about the history of lighthouses.",
+"names": {"M2": "Lecturer"},
+"script": [
+["M2", "Good afternoon. Today we're looking at a building that most people pass without a second thought, but which saved thousands of lives: the lighthouse. I'll trace its history from the ancient world to the present day."],
+["M2", "The most famous early lighthouse was the Pharos of Alexandria, built around two hundred and eighty BC. It was well over a hundred metres tall, and at the top a fire burned through the night. Ancient writers describe large mirrors, probably made of polished bronze, which reflected the light out to sea, so that ships could see it from a great distance."],
+["M2", "After the Roman period, very few new lighthouses were built for centuries. In medieval Europe, lights along the coast were often kept by monks, who saw caring for sailors as part of their religious duty. These were usually just a fire or a few candles in a church tower, so they weren't very bright."],
+["M2", "The real challenge came when engineers tried to build towers on rocks out at sea, where many ships were wrecked. The best example is the Eddystone rocks off the south coast of England. The first tower there, made of wood, was completed in sixteen ninety-eight, but in seventeen oh three it was completely destroyed by a storm, and its builder died with it."],
+["M2", "The breakthrough came with John Smeaton in the seventeen fifties. He studied the shape of an oak tree, which is wide at the base and narrow at the top, and copied it. He also cut the stone into blocks that locked into each other, like a puzzle, and he used granite, which was much harder than the stone used before. His tower stood for over a century."],
+["M2", "Now let's turn to the light itself. For a long time lighthouses used candles, and then oil lamps. The oil was usually whale oil, which was expensive and became harder to get, and in the second half of the nineteenth century it was largely replaced by kerosene, which was cheaper and burned more brightly."],
+["M2", "An even bigger change was the lens invented by the French engineer Augustin Fresnel in the eighteen twenties. Instead of one thick piece of glass, it used rings of glass arranged around the lamp. This concentrated the light into a powerful beam, and because so much less light was wasted, lighthouses needed much less fuel to produce the same brightness."],
+["M2", "As more lighthouses were built, sailors needed a way to tell them apart at night. So each lighthouse was given its own sequence of flashes, for example two short flashes followed by a long gap. Sailors could look this up in a book and know exactly where they were."],
+["M2", "I want to say something about the keepers too. Their life was hard and often very lonely, especially on rock towers, where men stayed for weeks at a time without their families. On the coast it was different: families sometimes lived together on small islands, and children grew up learning to look after the lamp. Keepers had many duties apart from the light. For example, they recorded the weather every few hours in a log, and these records are still used by scientists who study the climate today."],
+["M2", "Finally, what about lighthouses now? Satellite navigation means that ships rely on them much less, and almost all lights are now automatic, so there are no keepers left in Britain. But the buildings haven't disappeared. Many have found a new purpose in tourism: people pay to climb the towers, and some old keepers' cottages are now rented out as holiday homes."]
+],
+"groups": [
+{"type": "gap", "label": "Note completion", "head": "Questions 31–40", "instr": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+"html": "<h4>The history of lighthouses</h4><p><b>Early lights</b></p><ul><li>Pharos of Alexandria: mirrors probably made of {{31}} reflected the fire</li><li>medieval Europe: coastal lights were often kept by {{32}}</li></ul><p><b>Towers at sea</b></p><ul><li>Eddystone: the first wooden tower was destroyed by a {{33}} in 1703</li><li>Smeaton copied the shape of an oak tree and used blocks of {{34}}</li></ul><p><b>The light</b></p><ul><li>whale oil was later replaced by {{35}}</li><li>the Fresnel lens meant lighthouses needed less {{36}}</li><li>each lighthouse had its own {{37}} of flashes</li></ul><p><b>Keepers</b></p><ul><li>families sometimes lived together on {{38}}</li><li>the weather was recorded in a {{39}}, still used by scientists</li></ul><p><b>Today</b></p><ul><li>lights are automatic; many buildings are now used for {{40}}</li></ul>",
+"answers": {"31": ["bronze"], "32": ["monks"], "33": ["storm"], "34": ["granite"], "35": ["kerosene"], "36": ["fuel"], "37": ["sequence"], "38": ["islands", "island"], "39": ["log"], "40": ["tourism"]}}
+]
+}
+]
+}
