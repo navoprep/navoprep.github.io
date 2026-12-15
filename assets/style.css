@@ -362,3 +362,5 @@ h3, .group-title { font-family: var(--font-body); font-weight: 500; letter-spaci
 .site-footer a { color: var(--muted); }
 .site-footer a:hover { color: var(--ink); }
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* Writing and Speaking live on the IELTS page, not in the top menu */
+.nav a[href$="ielts-writing-practice.html"], .nav a[href$="ielts-speaking-practice.html"] { display: none; }
