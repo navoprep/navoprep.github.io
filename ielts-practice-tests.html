@@ -40,17 +40,50 @@
 <div class="card featured"><span class="tag">Full IELTS</span><h3>IELTS Academic practice test 10</h3><p>A group booking, a national park and ocean tides; passages on the Panama Canal, age and language learning, and zoos; a population table.</p><div class="meta">80 questions + 2 writing tasks &middot; about 2 hours 40 minutes</div><div class="best" data-best="ielts-full-10"></div><a class="btn" href="tests/ielts-full-10.html">Start test 10</a></div>
 </div>
 </section>
-<section>
-<h2>Short practice</h2>
+<section id="sections">
+<h2>Practise by section</h2>
+<p class="hint">Pick a skill to see its tests.</p>
+<style>
+.sk-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0 18px}
+.sk-tab{font:inherit;text-align:left;cursor:pointer;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.sk-tab b{display:block;font-size:20px}.sk-tab span{color:var(--muted);font-size:14px}
+.sk-tab:hover{border-color:var(--accent)}.sk-tab[aria-expanded="true"]{border:2px solid var(--accent);background:var(--accent-soft)}
+</style>
+<div class="sk-tabs" role="group" aria-label="IELTS sections">
+<button class="sk-tab" type="button" data-sk="listening" aria-controls="sk-listening" aria-expanded="false"><b>Listening</b><span>Coming soon</span></button>
+<button class="sk-tab" type="button" data-sk="reading" aria-controls="sk-reading" aria-expanded="false"><b>Reading</b><span>1 test</span></button>
+<button class="sk-tab" type="button" data-sk="writing" aria-controls="sk-writing" aria-expanded="false"><b>Writing</b><span>Task 2 with AI check</span></button>
+<button class="sk-tab" type="button" data-sk="speaking" aria-controls="sk-speaking" aria-expanded="false"><b>Speaking</b><span>Parts 1, 2 and 3 with AI check</span></button>
+</div>
+<div id="sk-listening" class="sk-panel" hidden>
+<p class="hint">Separate Listening tests are on the way. Until then, every full test above starts with a complete 40-question Listening section.</p>
+</div>
+<div id="sk-reading" class="sk-panel" hidden>
 <div class="grid"><div class="card"><span class="tag">IELTS Reading</span><h3>Rooftop bees</h3><p>One passage, 13 questions: True/False/Not Given, multiple choice, sentence completion.</p><div class="meta">13 questions &middot; 20 minutes</div><div class="best" data-best="ielts-reading-1"></div><a class="btn" href="tests/ielts-reading-1.html">Start test</a></div>
-</div></section>
-<section id="writing-speaking">
-<h2>IELTS Writing and Speaking practice</h2>
-<p class="hint">Practise the two productive skills on their own and get an AI check with an estimated band.</p>
-<div class="grid">
-<div class="card"><span class="tag">IELTS Writing</span><h3>Writing Task 2 practice</h3><p>Essay questions, a 40-minute timer and an AI check with an estimated band and comments for each criterion.</p><a class="btn" href="ielts-writing-practice.html">Start writing</a></div>
-<div class="card"><span class="tag">IELTS Speaking</span><h3>Speaking practice with AI check</h3><p>Record your answer to a Part 1, 2 or 3 question. The AI check gives an estimated band for fluency, vocabulary and grammar and shows what to fix.</p><a class="btn" href="ielts-speaking-practice.html">Start speaking</a></div>
-</div></section>
+</div></div>
+<div id="sk-writing" class="sk-panel" hidden>
+<div class="grid"><div class="card"><span class="tag">IELTS Writing</span><h3>Writing Task 2 practice</h3><p>Essay questions, a 40-minute timer and an AI check with an estimated band and comments for each criterion.</p><a class="btn" href="ielts-writing-practice.html">Start writing</a></div>
+</div></div>
+<div id="sk-speaking" class="sk-panel" hidden>
+<div class="grid"><div class="card"><span class="tag">IELTS Speaking</span><h3>Speaking practice with AI check</h3><p>Record your answer to a Part 1, 2 or 3 question. The AI check gives an estimated band for fluency, vocabulary and grammar and shows what to fix.</p><a class="btn" href="ielts-speaking-practice.html">Start speaking</a></div>
+</div></div>
+<script>
+(function () {
+  var tabs = document.querySelectorAll(".sk-tab");
+  function open(name, scroll) {
+    tabs.forEach(function (t) {
+      var on = t.getAttribute("data-sk") === name && t.getAttribute("aria-expanded") !== "true";
+      t.setAttribute("aria-expanded", String(on));
+      document.getElementById("sk-" + t.getAttribute("data-sk")).hidden = !on;
+    });
+    if (scroll) document.getElementById("sections").scrollIntoView({ behavior: "smooth" });
+  }
+  tabs.forEach(function (t) { t.addEventListener("click", function () { open(t.getAttribute("data-sk")); }); });
+  var h = location.hash.replace("#", "");
+  if (["listening", "reading", "writing", "speaking"].indexOf(h) >= 0) open(h, true);
+})();
+</script>
+</section>
 <section class="prose">
 <h2>Tips for IELTS Listening and Reading</h2>
 <p>In Listening, read the questions for each part before you press Play, and predict the kind of answer you need: a number, a name, a place. Speakers often correct themselves, so wait for the final answer.</p>
