@@ -1,0 +1,133 @@
+{
+"name": "Listening",
+"kind": "listening",
+"minutes": 40,
+"note": "Four parts, 40 questions. Each recording plays once.",
+"parts": [
+{
+"title": "Part 1",
+"intro": "You will hear a woman reporting a lost bag at a railway station.",
+"names": {"M1": "Clerk", "F1": "Woman"},
+"script": [
+["M1", "Lost property office, good morning. How can I help?"],
+["F1", "Good morning. I left my bag on a train yesterday evening and I'm hoping someone handed it in."],
+["M1", "I'll take some details and check. Which train were you on?"],
+["F1", "The one from Dunmore. That's D, U, N, M, O, R, E. It arrives here at about half past eight."],
+["M1", "Do you know what time it left Dunmore?"],
+["F1", "I think it was seven fifteen. No, sorry, that's the earlier one. I caught the seven forty-five."],
+["M1", "Seven forty-five from Dunmore. And do you remember where you were sitting?"],
+["F1", "I was near the front. It was coach six, I'm sure, because I was looking for coach five at first and got on the wrong one."],
+["M1", "Coach six. OK. Can you describe the bag?"],
+["F1", "It's a backpack, medium-sized. I nearly said dark blue, because that's what I usually carry, but I took my green one yesterday. So it's green, with black straps."],
+["M1", "Green with black straps. And what was inside?"],
+["F1", "Some library books, a scarf, and the most important thing, a camera. It's quite an old one, but it belonged to my father, so it's very important to me."],
+["M1", "I understand. Is there anything that would help us recognise the bag? Lots of people have green backpacks."],
+["F1", "Yes, there's a red ribbon tied to one of the handles. I put it there so I can spot it at the airport."],
+["M1", "That's very helpful. Now, can I have your name?"],
+["F1", "Lucy Fairbanks. That's F, A, I, R, B, A, N, K, S."],
+["M1", "And a contact number?"],
+["F1", "My mobile is oh seven nine four six, three eight one, five oh two."],
+["M1", "Oh seven nine four six, three eight one, five oh two. Thank you. I've just checked the system and there's nothing from that train yet, but things often take a day or two to reach us from the cleaners."],
+["F1", "OK. If it does turn up, is there anything I need to pay?"],
+["M1", "There's a small charge when you collect an item. It used to be three pounds, but it's five pounds now. You'll also need to bring some photo ID."],
+["F1", "That's fine. How long do you keep things?"],
+["M1", "Umbrellas and clothes we only keep for fourteen days, but anything valuable like bags and cameras we keep for thirty days. After that they go to charity."],
+["F1", "Thirty days. Thank you very much for your help."]
+],
+"groups": [
+{"type": "gap", "label": "Form completion", "head": "Questions 1–10", "instr": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"html": "<h4>Lost property report</h4><p><i>Example: item: backpack</i></p><p>Train from: {{1}}</p><p>Departure time: {{2}} p.m.</p><p>Seat: in coach {{3}}</p><p>Colour of bag: {{4}} with black straps</p><p>Contents: library books, a scarf and a {{5}}</p><p>Special feature: a red {{6}} on one handle</p><p>Owner: Lucy {{7}}</p><p>Mobile: {{8}}</p><p>Collection charge: £{{9}}</p><p>Valuable items are kept for {{10}} days</p>",
+"answers": {"1": ["Dunmore"], "2": ["7.45", "7:45"], "3": ["6", "six"], "4": ["green"], "5": ["camera"], "6": ["ribbon"], "7": ["Fairbanks"], "8": ["07946 381 502", "07946381502", "07946 381502"], "9": ["5", "5.00", "five"], "10": ["30", "thirty"]}}
+]
+},
+{
+"title": "Part 2",
+"intro": "You will hear a talk about a new farmers' market in the town of Ellbridge.",
+"names": {"M2": "Speaker"},
+"script": [
+["M2", "Thanks for inviting me to talk about the Ellbridge Farmers' Market. I'm one of the organisers, and since we opened in April, people have been asking a lot of questions, so I'll try to answer the most common ones."],
+["M2", "First, the location. For the first month we were in the car park behind the town hall, which wasn't ideal, because shoppers had nowhere to park. Since June we've been in the old cattle market by the river. It's covered, so we can stay open even when it rains, which in this part of the country is important."],
+["M2", "The market is open every Saturday from eight until one. We did try a Wednesday evening market in the summer, but not enough people came, so we've stopped that. The busiest time by far is between nine and ten, so if you don't like crowds, come early or come after midday, when some stallholders also reduce their prices."],
+["M2", "We have one strict rule for stallholders: everything they sell must be grown or made within forty miles of Ellbridge. We check this by visiting the farms ourselves. The rule isn't about price. Some of our food is more expensive than the supermarket, and we're honest about that. It's about supporting local producers and reducing transport."],
+["M2", "We're also trying to cut waste. We ask shoppers to bring their own bags, and from next month we'll have a refill station, where you can bring empty containers and fill them with things like oil, rice and washing-up liquid. There's no charge for the containers, because we want you to bring your own."],
+["M2", "One thing we're particularly proud of is the cookery corner. Every week a local chef shows how to cook something using food from the market. We'd assumed it would mostly attract older people, but in fact it's very popular with teenagers, so we're planning some sessions just for them."],
+["M2", "Now let me tell you about a few of the stalls. Hartley Farm sells beef and lamb, and they're the only stall that takes orders in advance, so you can phone during the week and collect on Saturday. Greenways sells vegetables, and everything they grow is organic. They have the longest queue every week, so get there early."],
+["M2", "The Bread Shed is run by two brothers who started baking in their kitchen during the lockdown. They make sourdough, and their loaves often sell out by ten o'clock. Next to them is Meadow Honey. The owner keeps bees on farms all around the area, and she'll let you taste every type of honey before you buy."],
+["M2", "And finally, Mill Lane Dairy makes cheese and yoghurt. What makes them different is that they're the only stall that delivers. If you live in Ellbridge, they'll bring your order to your door on Saturday afternoon for a small fee."]
+],
+"groups": [
+{"type": "mc", "label": "Multiple choice", "head": "Questions 11–15", "instr": "Choose the correct letter, A, B or C.", "items": [
+{"n": 11, "stem": "Why did the market move to the old cattle market?", "options": ["It is closer to the town centre.", "There was no parking at the first site.", "It was cheaper to rent."], "a": 1},
+{"n": 12, "stem": "What does the speaker say about opening times?", "options": ["The evening market has stopped.", "The market now opens earlier.", "The market is quietest at nine."], "a": 0},
+{"n": 13, "stem": "What is the main reason for the forty-mile rule?", "options": ["to keep prices low", "to support local producers", "to make checking easier"], "a": 1},
+{"n": 14, "stem": "What will happen at the refill station?", "options": ["Containers will be sold.", "Shoppers can use their own containers.", "Only food will be available."], "a": 1},
+{"n": 15, "stem": "Who has been most interested in the cookery corner?", "options": ["older people", "families with young children", "teenagers"], "a": 2}
+]},
+{"type": "match", "label": "Matching", "head": "Questions 16–20", "instr": "What does the speaker say about each stall? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+"options": [["A", "lets customers try products first"], ["B", "takes orders before market day"], ["C", "offers home delivery"], ["D", "sells only organic produce"], ["E", "often runs out early"], ["F", "is the cheapest stall"], ["G", "has won a national prize"]],
+"items": [{"n": 16, "stem": "Hartley Farm", "a": "B"}, {"n": 17, "stem": "Greenways", "a": "D"}, {"n": 18, "stem": "The Bread Shed", "a": "E"}, {"n": 19, "stem": "Meadow Honey", "a": "A"}, {"n": 20, "stem": "Mill Lane Dairy", "a": "C"}]}
+]
+},
+{
+"title": "Part 3",
+"intro": "You will hear two geography students, Hannah and Ravi, discussing their research project on noise in cities.",
+"names": {"F1": "Hannah", "M1": "Ravi"},
+"script": [
+["F1", "Ravi, we need to send our research plan to Professor Grant by Friday. Shall we go through it?"],
+["M1", "Yes. I've been thinking about the research question. At the moment it's very broad, just noise in cities. I think we should narrow it to traffic noise near schools."],
+["F1", "I agree it's too broad, but schools would mean getting permission, and that could take months. What about traffic noise in parks instead? We can measure that without asking anyone."],
+["M1", "Good point. Parks it is. And it fits with that article we read about people using parks to escape stress."],
+["F1", "Exactly. Now, equipment. The department has two sound meters we can borrow."],
+["M1", "I've heard they're very old, though. Couldn't we just use an app on our phones? There are some free ones."],
+["F1", "I looked into that. The phone apps vary a lot depending on the model of phone, so our results wouldn't be comparable. The department's meters are old, but they've just been recalibrated, so they're accurate."],
+["M1", "OK, the meters, then. How many parks should we include?"],
+["F1", "I'd originally thought ten, but each one needs measurements at different times of day. I think four is realistic, as long as they're very different from each other in size and location."],
+["M1", "Four sounds right. What about asking park users how they feel about the noise? Professor Grant said that would make the project stronger."],
+["F1", "Yes, but a long questionnaire won't work. People are walking their dogs or running. I'd keep it to five questions that take less than a minute."],
+["M1", "Agreed. Now, the thing I'm most worried about is the weather. Rain affects the readings, and the wind makes a noise on the microphone."],
+["F1", "We'll just have to be flexible and pick dry days. Let's not plan fixed dates. Last time we did that, we lost two weeks."],
+["M1", "Fine. And we need to decide who does what. I'm happy to do the measurements in the parks, if you don't mind doing the interviews."],
+["F1", "Actually, I'd rather we both did measurements, because it's a lot of work and we need two people at the same time anyway, one at the entrance and one in the centre."],
+["M1", "That makes sense. What about the questionnaire, then?"],
+["F1", "You're better with people than me, so maybe you could do the interviews."],
+["M1", "OK, I'll do those. And the statistics? I know you enjoyed that module."],
+["F1", "I did. I'll take care of the data analysis. And what about the maps? We need to show where each measurement was taken."],
+["M1", "I'll make those. I've been learning the mapping software for my other course. And let's write the final report together, section by section, so it reads as one piece."],
+["F1", "Good. I'll email Professor Grant tonight."]
+],
+"groups": [
+{"type": "mc", "label": "Multiple choice", "head": "Questions 21–26", "instr": "Choose the correct letter, A, B or C.", "items": [
+{"n": 21, "stem": "Why do the students decide to study parks instead of schools?", "options": ["Parks are noisier than schools.", "They do not need permission to work in parks.", "Their professor suggested it."], "a": 1},
+{"n": 22, "stem": "Why does Hannah reject the idea of using phone apps?", "options": ["They give different results on different phones.", "They are not free.", "They are too difficult to use."], "a": 0},
+{"n": 23, "stem": "What does Hannah say about the department's sound meters?", "options": ["They are too heavy to carry.", "They have recently been checked.", "Only one of them works."], "a": 1},
+{"n": 24, "stem": "How many parks will the students include?", "options": ["two", "four", "ten"], "a": 1},
+{"n": 25, "stem": "What do the students agree about the questionnaire?", "options": ["It should be very short.", "It should be done online.", "It should only be given to runners."], "a": 0},
+{"n": 26, "stem": "How will they deal with the problem of the weather?", "options": ["by measuring indoors as well", "by using a cover for the microphone", "by not fixing the dates in advance"], "a": 2}
+]},
+{"type": "match", "label": "Matching", "head": "Questions 27–30", "instr": "Who will be responsible for each task? Write the correct letter, A, B or C, next to Questions 27–30.",
+"options": [["A", "Hannah"], ["B", "Ravi"], ["C", "both Hannah and Ravi"]],
+"items": [{"n": 27, "stem": "taking measurements in the parks", "a": "C"}, {"n": 28, "stem": "interviewing park users", "a": "B"}, {"n": 29, "stem": "analysing the data", "a": "A"}, {"n": 30, "stem": "making the maps", "a": "B"}]}
+]
+},
+{
+"title": "Part 4",
+"intro": "You will hear part of a lecture about how desert ants find their way.",
+"names": {"F2": "Lecturer"},
+"script": [
+["F2", "In today's lecture I want to look at navigation in animals, and I'll focus on one small but remarkable example: the desert ant, which lives in the Sahara and other very hot deserts."],
+["F2", "These ants come out to search for food in the middle of the day, when the ground can reach sixty degrees. Most of their predators, such as lizards, are hiding from the heat at that time, so it is actually the safest time for the ants to be out. But it means they can only survive outside for a few minutes, so they must find food and get back to the nest as quickly as possible."],
+["F2", "On the way out, an ant follows a zigzag path, searching in all directions. But once it finds something, usually a dead insect, it turns and runs back to the nest in an almost perfectly straight line. For a long time scientists wondered how this was possible, because there are very few landmarks in the desert, and the ants can't follow a scent trail, since the heat destroys the chemicals almost immediately."],
+["F2", "Part of the answer is the sun. The ant uses the position of the sun as a compass. More precisely, it can detect patterns of light in the sky that humans can't see, so it can find its direction even when the sun itself is hidden behind a cloud."],
+["F2", "But knowing the direction isn't enough. The ant also needs to know how far it has travelled. In a famous experiment, researchers trained ants to walk to a feeder. Then they attached tiny stilts to the legs of some ants, made from pig bristles, which made their steps longer. On the way home, these ants walked too far and went past the nest. Ants whose legs had been shortened stopped too early. This showed that the ants measure distance by counting their steps."],
+["F2", "Of course, this system isn't perfect, and errors build up over long journeys. So when the ant gets close to home, it switches to another method. Near the nest, it uses visual memory: it remembers what the surroundings look like, such as the shape of small bushes or stones on the horizon, and compares this with what it sees."],
+["F2", "Desert ants can also use smell in a limited way. The nest entrance is a small hole, and if the ant misses it, it can pick up the smell of carbon dioxide coming from the nest. And on windy days, they can even use the direction of the wind to help them."],
+["F2", "Why does all this matter to anyone except biologists? Engineers have become very interested in desert ants, because their system works without any satellite signal. A robot built in France in twenty nineteen used a light sensor copied from the ant's eye and found its way home with an error of less than one per cent. This kind of navigation could be useful in places where satellite systems don't work, such as inside buildings, or on other planets."]
+],
+"groups": [
+{"type": "gap", "label": "Note completion", "head": "Questions 31–40", "instr": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+"html": "<h4>Navigation in desert ants</h4><p><b>Behaviour</b></p><ul><li>ants search for food at midday, when most {{31}} are hiding</li><li>they return to the nest in a straight {{32}}</li><li>they cannot follow a scent trail because the {{33}} destroys it</li></ul><p><b>Finding the direction</b></p><ul><li>they use the sun as a {{34}}</li><li>they can see patterns of {{35}} in the sky</li></ul><p><b>Measuring distance</b></p><ul><li>in an experiment, some ants were given {{36}} to make their legs longer</li><li>results: ants count their {{37}}</li></ul><p><b>Near the nest</b></p><ul><li>ants use visual {{38}} of the surroundings</li><li>they can smell carbon dioxide from the nest</li></ul><p><b>Applications</b></p><ul><li>a French {{39}} copied the ant's system</li><li>could be used inside buildings or on other {{40}}</li></ul>",
+"answers": {"31": ["predators"], "32": ["line"], "33": ["heat"], "34": ["compass"], "35": ["light"], "36": ["stilts"], "37": ["steps"], "38": ["memory"], "39": ["robot"], "40": ["planets"]}}
+]
+}
+]
+}
