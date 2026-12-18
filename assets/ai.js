@@ -47,6 +47,17 @@
           e.code = data.error || "http_" + res.status;
           throw e;
         }
+        /* A result with a missing or 0 band is a failed check, not a real band of 0. */
+        var crits = data.criteria && typeof data.criteria === "object" ? Object.keys(data.criteria) : [];
+        var broken = !(data.overall >= 1) || crits.some(function (k) {
+          var c = data.criteria[k];
+          return !c || !(Number(c.band) >= 1) || !String(c.comment || "").trim();
+        });
+        if (data.criteria && broken) {
+          var e2 = new Error("The AI check returned an incomplete result. Please press the button again.");
+          e2.code = "incomplete";
+          throw e2;
+        }
         return data;
       });
     }, function (err) {

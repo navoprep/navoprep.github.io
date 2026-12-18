@@ -86,7 +86,7 @@ async function handleWriting(request, env, cors) {
   if (words > MAX_ESSAY_WORDS || essay.length > MAX_ESSAY_CHARS) throw userError(413, "too_long", "The essay is too long to check. Keep it under 1,200 words.");
 
   const user = "QUESTION:\n" + (question || "(not given)") + "\n\nWORD COUNT: " + words + "\n\nESSAY:\n<<<\n" + essay + "\n>>>";
-  const graded = await grade(env, writingPrompt(lang), user, WRITING_SCHEMA);
+  const graded = await grade(env, writingPrompt(lang), user, WRITING_SCHEMA, WRITING_CRITERIA);
   return json(shapeWriting(graded.data, words, graded.engine), 200, cors);
 }
 
@@ -158,7 +158,7 @@ async function handleSpeaking(request, url, env, cors) {
     "- filler sounds (um, uh, er): " + stats.fillers +
     "\n\nTRANSCRIPT (automatic speech recognition):\n<<<\n" + transcript + "\n>>>";
 
-  const graded = await grade(env, speakingPrompt(lang, part), user, SPEAKING_SCHEMA);
+  const graded = await grade(env, speakingPrompt(lang, part), user, SPEAKING_SCHEMA, SPEAKING_CRITERIA);
   return json(shapeSpeaking(graded.data, part, transcript, stats, graded.engine), 200, cors);
 }
 
@@ -223,10 +223,34 @@ function speechStats(asr, transcript) {
 
 /* ---------- Marking with an AI model ---------- */
 
-async function grade(env, system, user, schema) {
+/* The criteria each answer must carry. A model sometimes answers with the bands
+   missing, nested or set to 0; such an answer is treated as a failed attempt and
+   the next model is tried, instead of showing the student a band of 0. */
+const WRITING_CRITERIA = ["task_response", "coherence_cohesion", "lexical_resource", "grammar"];
+const SPEAKING_CRITERIA = ["fluency_coherence", "lexical_resource", "grammar"];
+
+function normalizeGrade(data, keys) {
+  if (!data || typeof data !== "object" || Array.isArray(data)) return null;
+  if (data.assessable === false) return data;
+  const nested = data.criteria && typeof data.criteria === "object" ? data.criteria : null;
+  const out = Object.assign({}, data);
+  for (const k of keys) {
+    let c = out[k] != null ? out[k] : nested && nested[k];
+    if (typeof c === "number" || typeof c === "string") c = { band: c, comment: "" };
+    const band = Number(c && c.band);
+    if (!isFinite(band) || band < 1 || band > 9) return null;
+    if (!String(c.comment || "").trim()) return null;
+    out[k] = c;
+  }
+  return out;
+}
+
+async function grade(env, system, user, schema, keys) {
   if (env.ANTHROPIC_API_KEY) {
     try {
-      return { data: await gradeWithClaude(env, system, user, schema), engine: env.CLAUDE_MODEL || CLAUDE_MODEL };
+      const data = normalizeGrade(await gradeWithClaude(env, system, user, schema), keys);
+      if (data) return { data: data, engine: env.CLAUDE_MODEL || CLAUDE_MODEL };
+      console.log("Claude returned incomplete bands, using Workers AI");
     } catch (err) {
       console.log("Claude failed, using Workers AI:", String(err && err.message || err));
     }
@@ -243,9 +267,9 @@ async function grade(env, system, user, schema) {
         };
         if (withSchema) input.response_format = { type: "json_schema", json_schema: schema };
         const out = await env.AI.run(model, input);
-        const data = extractJson(out);
-        if (data && typeof data === "object" && !Array.isArray(data)) return { data: data, engine: model };
-        lastErr = new Error("The model did not return JSON");
+        const data = normalizeGrade(extractJson(out), keys);
+        if (data) return { data: data, engine: model };
+        lastErr = new Error("The model did not return a complete assessment");
       } catch (err) {
         lastErr = err;
         if (/allocation|neuron|quota/i.test(String(err && err.message))) throw err;

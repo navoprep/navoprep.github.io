@@ -192,7 +192,7 @@
       var pct = Math.round(correct / all.length * 100);
       var extra = "";
       if (test.kind === "ielts") extra = "<p>Rough band estimate: <b>" + ieltsBand(correct, all.length) + "</b>. This is scaled from a short practice set, so treat it as a guide only.</p>";
-      else extra = "<p>" + (pct >= 80 ? "Strong result. Try the next set or time yourself more strictly." : pct >= 50 ? "Good base. Read the explanations for the ones you missed, then try again tomorrow." : "Read every explanation below, then retry this set before moving on.") + "</p>";
+      else extra = "<p>" + (pct >= 80 ? "Strong result. Try the next set or time yourself more strictly." : pct >= 50 ? "Good base. Read the explanations for the ones you missed, then try again tomorrow." : "Read every explanation above, then retry this set before moving on.") + "</p>";
       var res = document.getElementById("result");
       res.innerHTML = (timeUp ? "<p><b>Time is up.</b> Your answers were checked automatically.</p>" : "") +
         '<div class="score">' + correct + " / " + all.length + "</div><p>" + pct + "% correct</p>" + extra +
