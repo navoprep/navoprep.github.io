@@ -229,6 +229,51 @@ details p{margin:0 0 20px;font-size:16px;line-height:1.6;color:var(--t2);max-wid
 </div></section>
 
 <style>
+.soc{--grid:#e3eeee;--hot:#ffc93c;margin-top:128px;padding:88px 0 72px;overflow:hidden;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px;background-position:center top}
+html.dark .soc{--grid:#12262a;--hot:#0d5a60}
+.soc-h{display:flex;align-items:center;gap:28px}
+.soc-h svg{flex:none;width:112px;height:112px}
+.soc h2{margin:0;font-size:clamp(32px,4.5vw,56px);line-height:1.06}
+.soc-h p{margin:14px 0 0;font-size:18px;line-height:1.5;color:var(--t2)}
+.soc-row{position:relative;margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.soc-row a{display:block;padding-bottom:16px;text-align:center;color:var(--t1)}
+.soc-row a:focus-visible{outline-offset:-2px}
+.soc-row a svg{display:block;width:100%;overflow:visible;fill:none;stroke:var(--ac);stroke-width:9;stroke-linejoin:round}
+.soc-row b{display:block;margin-top:24px;font-size:clamp(17px,2.4vw,28px)}
+.soc-row small{display:block;margin-top:6px;font-size:clamp(11px,1.6vw,16px);color:var(--t2)}
+.soc .ln{stroke-dasharray:1;stroke-dashoffset:0}
+.soc .fl{fill:transparent;transition:fill .2s var(--ease)}
+.soc-row a:hover .fl,.soc-row a:active .fl{fill:var(--hot)}
+.soc .dot{fill:var(--ac);stroke:none}
+.soc-pen{position:absolute;inset:0 0 auto;aspect-ratio:1110/240;pointer-events:none}
+.soc-pen i{position:absolute;left:100%;bottom:0}
+.soc-pen svg{position:absolute;left:-13px;bottom:4px;width:26px;height:154px;transform:rotate(18deg);transform-origin:50% 100%}
+.soc.wait .ln{stroke-dashoffset:1}.soc.wait .dot{opacity:0}.soc.wait .soc-pen i{left:0}
+.soc.go .ln{animation:socdraw 1.1s linear var(--w,0s) both}
+.soc.go .dot{animation:socdot .2s linear 1.9s both}
+.soc.go .soc-pen i{animation:socpen 3.3s linear both}
+@keyframes socdraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes socdot{from{opacity:0}to{opacity:1}}
+@keyframes socpen{from{left:0}to{left:100%}}
+@media(max-width:760px){.soc{margin-top:96px;padding:64px 0 48px}.soc-h{gap:16px}.soc-h svg{width:72px;height:72px}.soc-h p{margin-top:8px;font-size:16px}.soc-pen svg{left:-5px;bottom:1px;width:10px;height:60px;transform:rotate(10deg)}}
+</style>
+<section class="soc" id="social" aria-labelledby="soc-t"><div class="wrap">
+<div class="soc-h">
+<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#0a7c84"/><g fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M56 148V80L100 148"/><path d="M100 82H124A22 22 0 0 1 124 126H100"/></g><path d="M92 148V44H108V148A8 8 0 0 1 92 148Z" fill="#fff"/><path d="M92 40H108L100 18Z" fill="#f4e3b5"/><path d="M97.1 26H102.9L100 18Z" fill="#0b1c1f"/></svg>
+<div><h2 class="d" id="soc-t">Our pencil gets around</h2><p>Follow NavoPrep where you already scroll</p></div>
+</div>
+<div class="soc-row">
+<a href="https://www.instagram.com/navoprep/" target="_blank" rel="noopener"><svg viewBox="0 0 370 240" aria-hidden="true"><path class="ln" pathLength="1" d="M0 232H371"/><path class="ln fl" pathLength="1" style="--w:.5s" d="M185 232H235A42 42 0 0 0 277 190V90A42 42 0 0 0 235 48H135A42 42 0 0 0 93 90V190A42 42 0 0 0 135 232H185"/><path class="ln" pathLength="1" style="--w:1s" d="M229 140A44 44 0 1 0 141 140A44 44 0 1 0 229 140"/><circle class="dot" cx="237" cy="88" r="8"/></svg><b class="d">Instagram</b><small>@navoprep</small></a>
+<a href="https://www.tiktok.com/@navoprep.academy" target="_blank" rel="noopener"><svg viewBox="0 0 370 240" aria-hidden="true"><path class="ln" pathLength="1" style="--w:1.1s" d="M0 232H371"/><path class="ln fl" pathLength="1" style="--w:1.6s" d="M160 232A48 48 0 1 1 208 184A48 48 0 0 1 160 232"/><path class="ln" pathLength="1" style="--w:2.1s" d="M208 184V42C212 84 240 108 280 110"/></svg><b class="d">TikTok</b><small>@navoprep.academy</small></a>
+<a href="https://www.youtube.com/@navoprep" target="_blank" rel="noopener"><svg viewBox="0 0 370 240" aria-hidden="true"><path class="ln" pathLength="1" style="--w:2.2s" d="M0 232H370"/><path class="ln fl" pathLength="1" style="--w:2.7s" d="M185 232H250A38 38 0 0 0 288 194V120A38 38 0 0 0 250 82H120A38 38 0 0 0 82 120V194A38 38 0 0 0 120 232H185"/><path class="ln" pathLength="1" style="--w:3.2s" d="M164 122L226 157L164 192V122L172 126.5"/></svg><b class="d">YouTube</b><small>@navoprep</small></a>
+<div class="soc-pen" aria-hidden="true"><i><svg viewBox="0 0 32 190"><rect x="2" y="2" width="28" height="30" rx="8" fill="#ffc93c"/><path fill="#0a7c84" d="M2 22H30V148H2Z"/><path d="M11 22V148M21 22V148" stroke="#fff" stroke-opacity=".45" stroke-width="2"/><path d="M2 148H30L16 190Z" fill="#f4e3b5"/><path d="M11.4 176H20.6L16 190Z" fill="#0b1c1f"/></svg></i></div>
+</div>
+</div></section>
+<script>
+(function(){var s=document.getElementById("social");if(!s||!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;s.classList.add("wait");new IntersectionObserver(function(e,o){if(!e.some(function(x){return x.isIntersecting}))return;o.disconnect();s.classList.remove("wait");s.classList.add("go")},{threshold:.35}).observe(s.querySelector(".soc-row"))})();
+</script>
+
+<style>
 .cta{padding:128px 0}
 .cta .box{background:var(--ac);border-radius:20px;padding:56px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px;color:#fff}
 html.dark .cta .box{background:#0d5a60}
