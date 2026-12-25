@@ -243,7 +243,7 @@ html.dark .soc{--grid:#12262a;--hot:#0d5a60}
 .soc-row small{display:block;margin-top:6px;font-size:clamp(11px,1.6vw,16px);color:var(--t2)}
 .soc .ln{stroke-dasharray:1;stroke-dashoffset:0}
 .soc .fl{fill:transparent;transition:fill .2s var(--ease)}
-.soc-row a:hover .fl,.soc-row a:active .fl{fill:var(--hot)}
+.soc:not(.wait,.go) a:hover .fl,.soc:not(.wait,.go) a:active .fl{fill:var(--hot)}
 .soc .dot{fill:var(--ac);stroke:none}
 .soc-pen{position:absolute;inset:0 0 auto;aspect-ratio:1110/240;pointer-events:none}
 .soc-pen i{position:absolute;left:100%;bottom:0}
@@ -271,7 +271,7 @@ html.dark .soc{--grid:#12262a;--hot:#0d5a60}
 </div>
 </div></section>
 <script>
-(function(){var s=document.getElementById("social");if(!s||!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;s.classList.add("wait");new IntersectionObserver(function(e,o){if(!e.some(function(x){return x.isIntersecting}))return;o.disconnect();s.classList.remove("wait");s.classList.add("go")},{threshold:.35}).observe(s.querySelector(".soc-row"))})();
+(function(){var s=document.getElementById("social");if(!s||!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;s.classList.add("wait");new IntersectionObserver(function(e,o){if(!e.some(function(x){return x.isIntersecting}))return;o.disconnect();s.classList.remove("wait");s.classList.add("go");setTimeout(function(){s.classList.remove("go")},4500)},{threshold:.35}).observe(s.querySelector(".soc-row"))})();
 </script>
 
 <style>
