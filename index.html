@@ -11,8 +11,17 @@
 <meta property="og:title" content="NavoPrep: free SAT, IELTS, CSCA and HSK practice tests with instant marking">
 <meta property="og:description" content="Free SAT, IELTS, CSCA Math and HSK 4 practice tests. Timed, checked instantly, with explanations, plus AI feedback for IELTS Writing and Speaking.">
 <meta property="og:url" content="https://navoprep.academy/">
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://navoprep.academy/">
+<link rel="alternate" hreflang="ru" href="https://navoprep.academy/ru/">
+<link rel="alternate" hreflang="uz" href="https://navoprep.academy/uz/">
+<link rel="alternate" hreflang="x-default" href="https://navoprep.academy/">
+<meta property="og:image" content="https://navoprep.academy/assets/og-home-en.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!--/i18n-->
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script>try{if(localStorage.getItem("navoprep:theme")==="dark"){document.documentElement.classList.add("dark");document.querySelector('meta[name="theme-color"]').content="#081315"}}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -54,20 +63,24 @@ header nav{display:flex;align-items:center;gap:32px;min-height:64px}
 </style>
 <header><nav class="wrap" aria-label="Main">
 <a class="logo d" href="#top">NavoPrep</a>
-<div class="links"><a href="sat-practice-tests.html">SAT</a><a href="ielts-practice-tests.html">IELTS</a><a href="csca-practice-tests.html">CSCA</a><a href="hsk-practice-tests.html">HSK</a><a href="about.html">About</a></div>
-<div class="ctl"><a class="btn s" href="tests/sat-full-1.html">Start a test</a></div>
+<div class="links"><a href="/sat-practice-tests.html">SAT</a><a href="/ielts-practice-tests.html">IELTS</a><a href="/csca-practice-tests.html">CSCA</a><a href="/hsk-practice-tests.html">HSK</a><a href="/about.html">About</a></div>
+<div class="ctl"></div>
 </nav></header>
 
 <main>
 <style>
-.hero{padding:112px 0 32px}
+.hero{padding:72px 0 32px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
 .kick{font-size:14px;color:var(--t3);display:flex;align-items:center;gap:8px;margin:0}
 .kick i{width:6px;height:6px;border-radius:50%;background:var(--ac)}
 h1{margin:20px 0 0;font-size:clamp(40px,5vw,64px);line-height:1.04}
 .lead{margin:20px 0 0;font-size:18px;line-height:1.5;color:var(--t2);max-width:460px}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.fine{margin:16px 0 0;font-size:14px;color:var(--t3)}
+.fulls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:32px 0 0}.fulls span{color:var(--t3);font-size:14px;margin-right:4px}.fulls a{border:1px solid var(--line2);border-radius:8px;padding:8px 14px;color:var(--t1);font-weight:500;font-size:15px}.fulls a:hover{background:var(--s1)}
+.try{background:var(--ac);color:#fff;border-radius:20px;padding:32px}html.dark .try{background:#0d5a60}.try h2{margin:0;font-size:30px;line-height:1.1}.try>p{margin:10px 0 20px;color:rgba(255,255,255,.88)}
+.try-r{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;color:#0b1c1f;border-radius:14px;padding:16px 16px 16px 20px;margin-top:10px}.try-r b{display:block;font-size:19px;font-weight:600}.try-r div span{display:block;font-size:14px;color:#56686b;margin-top:2px}
+.try-go{display:flex;gap:6px;flex:none}.try-go a{background:#0b1c1f;color:#fff;border-radius:9px;padding:12px 16px;font-weight:600;font-size:15px}.try-go a:hover{background:#0a7c84;color:#fff}
+@media(max-width:520px){.try{padding:24px 16px;margin:0 -4px}.try-r{padding:14px}.try-go a{padding:12px}.try-r:has(a+a){flex-wrap:wrap}.try-r:has(a+a) .try-go{width:100%}.try-r:has(a+a) .try-go a{flex:1;text-align:center}}
 .card{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:var(--shadow)}
 .card .top{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--t3)}
 .chk{display:flex;align-items:center;gap:6px;color:var(--t2)}
@@ -82,33 +95,25 @@ h1{margin:20px 0 0;font-size:clamp(40px,5vw,64px);line-height:1.04}
 .tip u{text-decoration:none;color:var(--t2)}
 .rise{animation:rise .6s var(--ease) both}.rise.l{animation-delay:.08s}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-@media(max-width:860px){.hero{padding:48px 0 16px}.hero .wrap{grid-template-columns:1fr;gap:48px}h1{font-size:40px}.band b{font-size:64px}.card{padding:20px}}
+@media(max-width:860px){.hero{padding:28px 0 8px}.hero .wrap{grid-template-columns:1fr;gap:28px}h1{font-size:36px;margin-top:12px}.lead{margin-top:14px;font-size:17px}.fulls{margin-top:20px}.band b{font-size:64px}.card{padding:20px}}
 @media(max-width:420px){.crit{grid-template-columns:1fr}}
 </style>
 <section class="hero" id="top"><div class="wrap">
-<div class="rise">
+<div>
 <p class="kick"><i></i>Free · made in Navoiy</p>
-<h1 class="d">SAT, IELTS, CSCA and HSK tests, checked the moment you finish</h1>
-<p class="lead">Timed practice tests with instant marking and a short explanation for every question. IELTS Writing and Speaking get an AI check with a band for each criterion.</p>
-<div class="acts" id="start"><a class="btn p" href="sat-practice-tests.html">Pick a test</a><a class="btn s" href="#china">Study in China</a><a class="btn s" href="https://t.me/navoprep" target="_blank" rel="noopener">Join on Telegram</a></div>
-<p class="fine">Free account, no payment. Your scores are saved to your account</p>
-<p class="fine">No account yet? Try 8 questions first. На русском: <a href="/ru/not-given.html">IELTS</a>, <a href="/ru/sat-mini.html">SAT</a>, <a href="/ru/csca-math-mini.html">CSCA</a>. O‘zbekcha: <a href="/uz/not-given.html">IELTS</a>, <a href="/uz/sat-mini.html">SAT</a>, <a href="/uz/csca-math-mini.html">CSCA</a></p>
+<h1 class="d">Test yourself before IELTS, SAT and CSCA</h1>
+<p class="lead">Free practice tests with an explanation for every answer. IELTS Writing and Speaking get an AI check.</p>
+<p class="fulls"><span>Full tests</span><a href="/ielts-practice-tests.html">IELTS</a><a href="/sat-practice-tests.html">SAT</a><a href="/csca-practice-tests.html">CSCA</a><a href="/hsk-practice-tests.html">HSK 4</a></p>
 </div>
-<div class="card rise l" aria-hidden="true">
-<div class="top"><span>IELTS Academic · Writing Task 2</span><span class="chk"><i></i>Checked</span></div>
-<div class="band"><b class="mono">7.0</b><span>Overall band</span></div>
-<div class="crit">
-<div>Task Response<em class="mono">7 / 9</em></div>
-<div>Coherence<em class="mono">7 / 9</em></div>
-<div>Lexical Resource<em class="mono">6.5 / 9</em></div>
-<div>Grammar<em class="mono">7 / 9</em></div>
-</div>
-<p class="tip">Example result. <u>Add a linking phrase between paragraphs 2 and 3</u> to lift Coherence</p>
+<div class="try"><h2 class="d">Try 8 questions now</h2><p>No account needed. Questions are in English, pick a language for the explanations.</p>
+<div class="try-r"><div><b>IELTS Reading</b><span>True, False or Not Given · 5 minutes</span></div><!--go:not-given--><span class="try-go"><a href="/ru/not-given.html" lang="ru">Русский</a><a href="/uz/not-given.html" lang="uz">O‘zbekcha</a></span><!--/go--></div>
+<div class="try-r"><div><b>SAT</b><span>4 English and 4 Math · 8 minutes</span></div><!--go:sat-mini--><span class="try-go"><a href="/ru/sat-mini.html" lang="ru">Русский</a><a href="/uz/sat-mini.html" lang="uz">O‘zbekcha</a></span><!--/go--></div>
+<div class="try-r"><div><b>CSCA Math</b><span>8 traps · 10 minutes</span></div><!--go:csca-math-mini--><span class="try-go"><a href="/ru/csca-math-mini.html" lang="ru">Русский</a><a href="/uz/csca-math-mini.html" lang="uz">O‘zbekcha</a></span><!--/go--></div>
 </div>
 </div></section>
 
 <style>
-.sec{padding:128px 0 0}
+.sec{padding:104px 0 0}
 .sec h2{margin:0;font-size:clamp(32px,4.5vw,56px);line-height:1.06;max-width:760px}
 .sec .sub{margin:20px 0 0;font-size:18px;line-height:1.5;color:var(--t2);max-width:560px}
 .grid{display:grid;gap:16px;margin-top:48px}
@@ -140,15 +145,15 @@ h1{margin:20px 0 0;font-size:clamp(40px,5vw,64px);line-height:1.04}
 <div>Question 15<span class="bad">Not given</span></div>
 <div>Score<span class="w mono">11 / 13</span></div>
 </div>
-<p><a href="sat-practice-tests.html">SAT and IELTS Reading</a> · A full adaptive digital SAT with Desmos built in, plus short drills you can finish in 15 minutes</p>
+<p><a href="/sat-practice-tests.html">SAT and IELTS Reading</a> · A full adaptive digital SAT with Desmos built in, plus short drills you can finish in 15 minutes</p>
 </article>
 <article class="tile" id="writing">
 <div class="essay" aria-hidden="true">Some people believe that <mark>universities should</mark> focus on skills for work. In my opinion this is only partly true, because<div class="sc mono"><span>TR 7</span><span>CC 7</span><span>LR 6.5</span></div></div>
-<p><a href="ielts-writing-practice.html">Writing, band by band</a> · Write a Task 2 essay against a 40-minute timer and get an estimated band with comments on each criterion</p>
+<p><a href="/ielts-writing-practice.html">Writing, band by band</a> · Write a Task 2 essay against a 40-minute timer and get an estimated band with comments on each criterion</p>
 </article>
 <article class="tile">
 <div class="mic" aria-hidden="true"><span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><div class="wave"><i style="height:30%"></i><i style="height:70%"></i><i style="height:100%"></i><i style="height:55%"></i><i style="height:85%"></i><i style="height:40%"></i><i style="height:75%"></i><i style="height:25%"></i></div></div>
-<p><a href="ielts-speaking-practice.html">Speaking answers</a> · Record a Part 1, 2 or 3 answer. The AI check estimates bands for fluency, vocabulary and grammar</p>
+<p><a href="/ielts-speaking-practice.html">Speaking answers</a> · Record a Part 1, 2 or 3 answer. The AI check estimates bands for fluency, vocabulary and grammar</p>
 </article>
 </div>
 </div></section>
@@ -172,7 +177,7 @@ html.dark .hsk{background:#0d5a60;border-color:#0d5a60}
 </style>
 <section class="sec" id="china"><div class="wrap">
 <h2 class="d">Getting ready to study in China</h2>
-<p class="sub">Mock papers for the CSCA math test and HSK 4, marked as soon as you submit.</p>
+<p class="sub">Mock papers for CSCA and HSK 4, marked as soon as you submit.</p>
 <div class="grid g2">
 <article class="tile">
 <div aria-hidden="true">
@@ -180,32 +185,19 @@ html.dark .hsk{background:#0d5a60;border-color:#0d5a60}
 <div class="big"><b class="mono">82</b><span class="mono">/ 100 · example</span></div>
 <div class="rows"><div>Functions<span class="w mono">9 / 10</span></div><div>Geometry<span class="w mono">7 / 10</span></div></div>
 </div>
-<p><a href="csca-practice-tests.html">CSCA Mathematics</a> · Ten full 48-question papers, 60 minutes each, in English or Chinese, scored out of 100 with results for each syllabus module</p>
+<p><a href="/csca-practice-tests.html">CSCA Mathematics</a> · Ten full 48-question papers, 60 minutes each, in English or Chinese, scored out of 100 with results for each syllabus module</p>
 </article>
 <article class="tile hsk">
 <div aria-hidden="true">
 <div class="hz">汉语<small>HSK 4 · HSK 3.0</small></div>
 <div class="parts"><div>听力<small>Listening</small></div><div>阅读<small>Reading</small></div><div>书写<small>Writing</small></div></div>
 </div>
-<p><a href="hsk-practice-tests.html">HSK 4 mock tests</a> · Ten new-format written papers with recordings: 70 questions in about 80 minutes each. Listening and reading are marked automatically</p>
+<p><a href="/hsk-practice-tests.html">HSK 4 mock tests</a> · Ten new-format written papers with recordings: 70 questions in about 80 minutes each. Listening and reading are marked automatically</p>
 </article>
 </div>
 </div></section>
 
-<style>
-.facts{margin-top:128px;background:var(--deep);color:#fff}
-.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
-.facts .wrap>div{padding:48px 24px;border-left:1px solid rgba(255,255,255,.12)}
-.facts .wrap>div:first-child{border-left:0;padding-left:0}
-.facts b{display:block;font-size:40px;font-weight:500;line-height:1.1}
-.facts span{display:block;margin-top:8px;color:#9fb3b5;font-size:15px}
-@media(max-width:760px){.facts{margin-top:96px}.facts .wrap{grid-template-columns:1fr}.facts .wrap>div{border-left:0;padding:24px 0;border-top:1px solid rgba(255,255,255,.12)}.facts .wrap>div:first-child{border-top:0}}
-</style>
-<section class="facts"><div class="wrap">
-<div><b class="mono">4 exams</b><span>SAT, IELTS, CSCA and HSK in one place</span></div>
-<div><b class="mono">1 to 9</b><span>IELTS band for every criterion</span></div>
-<div><b class="mono">400 to 1600</b><span>Digital SAT scale, both sections</span></div>
-</div></section>
+
 
 <style>
 .faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:64px;align-items:start}
@@ -220,11 +212,11 @@ details p{margin:0 0 20px;font-size:16px;line-height:1.6;color:var(--t2);max-wid
 @media(max-width:860px){.faq .wrap{grid-template-columns:1fr;gap:32px}summary{font-size:18px}}
 </style>
 <section class="sec faq" id="faq"><div class="wrap">
-<div><h2 class="d">Questions students ask</h2><p class="aside">Something else? See <a href="about.html">About NavoPrep</a></p></div>
+<div><h2 class="d">Questions students ask</h2><p class="aside">Something else? See <a href="/about.html">About NavoPrep</a></p></div>
 <div>
 <details><summary>How is my Writing band worked out?<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></summary><p>An AI model reads your essay and marks it on the four IELTS criteria: Task Response, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy. Each gets a band from 1 to 9, and the overall band is their average, rounded to the nearest half band. It is an estimate to guide your practice, not an official score.</p></details>
-<details><summary>What is the CSCA and who takes it?<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></summary><p>The CSCA (China Scholastic Competency Assessment) is the test that international students take when they apply for bachelor's programmes at Chinese universities in the Chinese Government Scholarship system. The NavoPrep mock covers the Mathematics paper, in English or in Chinese.</p></details>
-<details><summary>Is NavoPrep free to use?<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></summary><p>Yes. Every test is free and there is no payment. You only need a free account, made with your email or Google, and your scores are saved to it so you can see them on any device.</p></details>
+<details><summary>What is the CSCA and who takes it?<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></summary><p>The CSCA (China Scholastic Competency Assessment) is the test that international students take when they apply for bachelor's programmes at Chinese universities in the Chinese Government Scholarship system. NavoPrep has mocks for Mathematics, Physics and Chemistry in English and in Chinese, plus Professional Chinese for science.</p></details>
+<details><summary>Is NavoPrep free to use?<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></summary><p>Yes. Every test is free and there is no payment. The 8-question mini-tests need no account. Full tests need a free one, made with your email or Google, and your scores are saved to it so you can see them on any device.</p></details>
 <details><summary>Are the SAT tests in the digital format?<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></summary><p>Yes. The full SAT mocks follow the digital SAT: two modules in each section, and the second module is harder or easier depending on how you did in the first. The Desmos calculator is built into every module.</p></details>
 </div>
 </div></section>
@@ -276,19 +268,7 @@ html.dark .soc{--grid:#12262a;--hot:#0d5a60}
 (function(){var s=document.getElementById("social");if(!s||!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;s.classList.add("wait");new IntersectionObserver(function(e,o){if(!e.some(function(x){return x.isIntersecting}))return;o.disconnect();s.classList.remove("wait");s.classList.add("go");setTimeout(function(){s.classList.remove("go")},5600)},{threshold:.35}).observe(s.querySelector(".soc-row"))})();
 </script>
 
-<style>
-.cta{padding:128px 0}
-.cta .box{background:var(--ac);border-radius:20px;padding:56px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px;color:#fff}
-html.dark .cta .box{background:#0d5a60}
-.cta h2{margin:0;font-size:clamp(30px,4vw,48px);line-height:1.08}
-.cta p{margin:12px 0 0;color:rgba(255,255,255,.86);font-size:17px}
-.cta .btn{background:#fff;color:#0b1c1f}.cta .btn:hover{background:#e7eeee;color:#0b1c1f}
-@media(max-width:640px){.cta{padding:96px 0}.cta .box{padding:32px 24px}}
-</style>
-<section class="cta"><div class="wrap"><div class="box">
-<div><h2 class="d">Take your first test tonight</h2><p>Make a free account in a minute, press Start, and the timer begins</p></div>
-<a class="btn" href="sat-practice-tests.html">Choose a test</a>
-</div></div></section>
+
 </main>
 
 <style>
@@ -303,16 +283,16 @@ footer{border-top:1px solid var(--line);padding:48px 0 32px}
 <div class="fcols">
 <a class="logo d" href="#top">NavoPrep</a>
 <div class="fgrid">
-<div><b>IELTS</b><a href="tests/ielts-reading-1.html">Reading</a><a href="ielts-writing-practice.html">Writing</a><a href="ielts-speaking-practice.html">Speaking</a></div>
-<div><b>SAT</b><a href="tests/sat-rw-1.html">Reading and Writing</a><a href="sat-practice-tests.html">Math</a></div>
-<div><b>Study in China</b><a href="tests/csca-math-1.html">CSCA Math</a><a href="tests/csca-math-1-zh.html">CSCA 数学</a><a href="hsk-practice-tests.html">HSK 4</a></div>
-<div><b>NavoPrep</b><a href="#faq">Questions</a><a href="about.html">About</a></div>
+<div><b>IELTS</b><a href="/tests/ielts-reading-1.html">Reading</a><a href="/ielts-writing-practice.html">Writing</a><a href="/ielts-speaking-practice.html">Speaking</a></div>
+<div><b>SAT</b><a href="/tests/sat-rw-1.html">Reading and Writing</a><a href="/sat-practice-tests.html">Math</a></div>
+<div><b>Study in China</b><a href="/tests/csca-math-1.html">CSCA Math</a><a href="/tests/csca-math-1-zh.html">CSCA 数学</a><a href="/hsk-practice-tests.html">HSK 4</a></div>
+<div><b>NavoPrep</b><a href="#faq">Questions</a><a href="/about.html">About</a></div>
 </div>
 </div>
 <div class="legal"><span>© 2026 NavoPrep · navoprep.academy</span><span>SAT, IELTS, CSCA and HSK belong to their test makers. NavoPrep is not connected with them, and practice scores are estimates.</span></div>
 </div></footer>
 
-<script src="assets/site.js?v=7" defer></script>
+<script src="/assets/site.js?v=8" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "70c9655aca1b470f97359c55fd0d8ff1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

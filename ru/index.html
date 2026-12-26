@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NavoPrep: бесплатные пробные тесты IELTS, SAT, CSCA и HSK с разбором</title>
+<meta name="description" content="Бесплатные пробные тесты IELTS, SAT, CSCA и HSK 4 с таймером и проверкой сразу после теста. Мини-тесты без регистрации, разбор на русском. Проверка IELTS Writing и Speaking с ИИ.">
+<link rel="canonical" href="https://navoprep.academy/ru/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NavoPrep">
+<meta property="og:title" content="NavoPrep: бесплатные пробные тесты IELTS, SAT, CSCA и HSK с разбором">
+<meta property="og:description" content="Пробные тесты IELTS, SAT, CSCA и HSK 4. Попробуй 8 вопросов без регистрации.">
+<meta property="og:url" content="https://navoprep.academy/ru/">
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://navoprep.academy/">
+<link rel="alternate" hreflang="ru" href="https://navoprep.academy/ru/">
+<link rel="alternate" hreflang="uz" href="https://navoprep.academy/uz/">
+<link rel="alternate" hreflang="x-default" href="https://navoprep.academy/">
+<meta property="og:image" content="https://navoprep.academy/assets/og-home-ru.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!--/i18n-->
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>try{if(localStorage.getItem("navoprep:theme")==="dark"){document.documentElement.classList.add("dark");document.querySelector('meta[name="theme-color"]').content="#081315"}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://navoprep.academy/#website","name":"NavoPrep","alternateName":["Navo Prep","navoprep.academy"],"url":"https://navoprep.academy/","description":"Free SAT, IELTS, CSCA and HSK practice tests with instant marking.","inLanguage":"ru","publisher":{"@id":"https://navoprep.academy/#org"}},{"@type":"EducationalOrganization","@id":"https://navoprep.academy/#org","name":"NavoPrep","url":"https://navoprep.academy/","logo":"https://navoprep.academy/favicon.svg","founder":{"@type":"Person","name":"Yigitalibek Abdulakhatov"},"address":{"@type":"PostalAddress","addressLocality":"Navoiy","addressCountry":"UZ"}}]}</script>
+<style>
+:root{color-scheme:light;--bg:#ffffff;--s1:#f4f7f7;--s2:#e7eeee;--line:rgba(10,30,33,.1);--line2:rgba(10,30,33,.2);--t1:#0b1c1f;--t2:#3d5053;--t3:#6c7e80;--ac:#0a7c84;--ac2:#086a71;--on:#ffffff;--deep:#0b1c1f;--ok:#1f7a4d;--bad:#b4533f;--shadow:0 24px 48px rgba(10,60,66,.12);--ease:cubic-bezier(.2,.7,.2,1)}
+html.dark{color-scheme:dark;--bg:#081315;--s1:#0f1d20;--s2:#172a2e;--line:rgba(232,240,240,.09);--line2:rgba(232,240,240,.18);--t1:#e8f0f0;--t2:#a9babc;--t3:#7f9294;--ac:#3fb6bd;--ac2:#5cc6cc;--on:#04201f;--deep:#040b0c;--ok:#6fc49a;--bad:#e38b7f;--shadow:0 24px 48px rgba(0,0,0,.4)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--t1);font:16px/1.55 Inter,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--t2);text-decoration:none;transition:color .15s var(--ease)}a:hover{color:var(--t1)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--ac);outline-offset:2px;border-radius:4px}
+.d{font-family:Archivo,Arial,sans-serif;font-stretch:112%;font-weight:600;letter-spacing:-.02em}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.wrap{max-width:1216px;margin:0 auto;padding:0 32px}
+.btn{height:44px;padding:0 24px;border-radius:8px;display:inline-flex;align-items:center;font-weight:500;font-size:15px;transition:background-color .15s var(--ease),transform .1s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn.p{background:var(--ac);color:var(--on)}.btn.p:hover{background:var(--ac2);color:var(--on)}
+.btn.s{border:1px solid var(--line2);color:var(--t1)}.btn.s:hover{background:var(--s1)}
+@media(max-width:640px){.wrap{padding:0 20px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line);color:var(--t1)}
+header nav{display:flex;align-items:center;gap:32px;min-height:64px}
+.logo{font-size:22px;color:var(--t1)}
+.links{display:flex;gap:24px;font-size:14px;flex:1}
+.ctl{display:flex;align-items:center;gap:4px;margin-left:auto}
+.ctl .btn{height:32px;padding:0 14px;font-size:14px;margin-right:8px}
+@media(max-width:860px){
+ header nav{flex-wrap:wrap;gap:8px 16px;padding-top:12px}
+ .links{order:3;flex-basis:100%;overflow-x:auto;gap:20px;padding-bottom:12px;scrollbar-width:none}
+ .links::-webkit-scrollbar{display:none}
+ .links a{flex:none}
+ .ctl .btn{display:none}
+}
+</style>
+<header><nav class="wrap" aria-label="Main">
+<a class="logo d" href="#top">NavoPrep</a>
+<div class="links"><a href="/ru/sat.html">SAT</a><a href="/ru/ielts.html">IELTS</a><a href="/ru/csca.html">CSCA</a><a href="/ru/hsk.html">HSK</a></div>
+<div class="ctl"></div>
+</nav></header>
+
+<main>
+<style>
+.hero{padding:72px 0 32px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.kick{font-size:14px;color:var(--t3);display:flex;align-items:center;gap:8px;margin:0}
+.kick i{width:6px;height:6px;border-radius:50%;background:var(--ac)}
+h1{margin:20px 0 0;font-size:clamp(40px,5vw,64px);line-height:1.04}
+.lead{margin:20px 0 0;font-size:18px;line-height:1.5;color:var(--t2);max-width:460px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.fulls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:32px 0 0}.fulls span{color:var(--t3);font-size:14px;margin-right:4px}.fulls a{border:1px solid var(--line2);border-radius:8px;padding:8px 14px;color:var(--t1);font-weight:500;font-size:15px}.fulls a:hover{background:var(--s1)}
+.try{background:var(--ac);color:#fff;border-radius:20px;padding:32px}html.dark .try{background:#0d5a60}.try h2{margin:0;font-size:30px;line-height:1.1}.try>p{margin:10px 0 20px;color:rgba(255,255,255,.88)}
+.try-r{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;color:#0b1c1f;border-radius:14px;padding:16px 16px 16px 20px;margin-top:10px}.try-r b{display:block;font-size:19px;font-weight:600}.try-r div span{display:block;font-size:14px;color:#56686b;margin-top:2px}
+.try-go{display:flex;gap:6px;flex:none}.try-go a{background:#0b1c1f;color:#fff;border-radius:9px;padding:12px 16px;font-weight:600;font-size:15px}.try-go a:hover{background:#0a7c84;color:#fff}
+@media(max-width:520px){.try{padding:24px 16px;margin:0 -4px}.try-r{padding:14px}.try-go a{padding:12px}.try-r:has(a+a){flex-wrap:wrap}.try-r:has(a+a) .try-go{width:100%}.try-r:has(a+a) .try-go a{flex:1;text-align:center}}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:var(--shadow)}
+.card .top{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--t3)}
+.chk{display:flex;align-items:center;gap:6px;color:var(--t2)}
+.chk i{width:6px;height:6px;border-radius:50%;background:var(--ok)}
+.band{display:flex;align-items:flex-end;gap:12px;margin-top:20px}
+.band b{font-size:80px;line-height:.9;font-weight:500;color:var(--ac)}
+.band span{color:var(--t2);font-size:15px;padding-bottom:6px}
+.crit{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:24px}
+.crit div{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 14px;border-radius:8px;background:var(--s2);font-size:14px;color:var(--t2)}
+.crit em{font-style:normal;color:var(--t1);white-space:nowrap}
+.tip{margin:20px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:13px;line-height:1.5;color:var(--t3)}
+.tip u{text-decoration:none;color:var(--t2)}
+.rise{animation:rise .6s var(--ease) both}.rise.l{animation-delay:.08s}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:860px){.hero{padding:28px 0 8px}.hero .wrap{grid-template-columns:1fr;gap:28px}h1{font-size:36px;margin-top:12px}.lead{margin-top:14px;font-size:17px}.fulls{margin-top:20px}.band b{font-size:64px}.card{padding:20px}}
+@media(max-width:420px){.crit{grid-template-columns:1fr}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+<div>
+<p class="kick"><i></i>Бесплатно · сделано в Навои</p>
+<h1 class="d">Проверь себя перед IELTS, SAT и CSCA</h1>
+<p class="lead">Бесплатные пробные тесты с разбором ответов. IELTS Writing и Speaking проверяет ИИ.</p>
+<p class="fulls"><span>Полные тесты</span><a href="/ru/ielts.html">IELTS</a><a href="/ru/sat.html">SAT</a><a href="/ru/csca.html">CSCA</a><a href="/ru/hsk.html">HSK 4</a></p>
+</div>
+<div class="try"><h2 class="d">Реши 8 вопросов сейчас</h2><p>Без регистрации. Вопросы на английском, как на экзамене, разбор на русском.</p>
+<div class="try-r"><div><b>IELTS Reading</b><span>True, False или Not Given · 5 минут</span></div><span class="try-go"><a href="/ru/not-given.html">Начать</a></span></div>
+<div class="try-r"><div><b>SAT</b><span>4 по английскому, 4 по математике · 8 минут</span></div><span class="try-go"><a href="/ru/sat-mini.html">Начать</a></span></div>
+<div class="try-r"><div><b>CSCA Math</b><span>8 ловушек · 10 минут</span></div><span class="try-go"><a href="/ru/csca-math-mini.html">Начать</a></span></div>
+</div>
+</div></section>
+
+<style>
+.sec{padding:104px 0 0}
+.sec h2{margin:0;font-size:clamp(32px,4.5vw,56px);line-height:1.06;max-width:760px}
+.sec .sub{margin:20px 0 0;font-size:18px;line-height:1.5;color:var(--t2);max-width:560px}
+.grid{display:grid;gap:16px;margin-top:48px}
+.g3{grid-template-columns:1.35fr 1fr 1fr}
+.g2{grid-template-columns:1fr 1.25fr}
+.tile{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:32px;min-height:400px;transition:border-color .15s var(--ease)}
+.tile:hover{border-color:var(--line2)}
+.tile>p{margin:0;font-size:16px;line-height:1.5;color:var(--t2)}
+.tile>p a{color:var(--t1);font-weight:500;border-bottom:1px solid var(--line2)}
+.rows{display:flex;flex-direction:column;gap:8px;font-size:14px}
+.rows div{display:flex;justify-content:space-between;padding:12px 14px;border-radius:8px;background:var(--s2);color:var(--t2)}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.w{color:var(--t1)}
+.essay{padding:16px;border-radius:10px;background:var(--s2);font-size:14px;line-height:1.6;color:var(--t3)}
+.essay mark{background:none;color:var(--t1);border-bottom:2px solid var(--ac)}
+.essay .sc{display:flex;gap:16px;margin-top:12px;font-size:13px;color:var(--t2)}
+.mic{display:flex;flex-direction:column;align-items:center;gap:24px;padding-top:16px}
+.mic span{width:72px;height:72px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;color:var(--t2)}
+.wave{display:flex;align-items:center;gap:3px;height:32px;width:100%;max-width:200px}
+.wave i{flex:1;background:var(--t3);border-radius:2px;opacity:.55}
+@media(max-width:960px){.g3,.g2{grid-template-columns:1fr}.tile{min-height:0}.sec{padding-top:96px}}
+</style>
+<section class="sec" id="tests"><div class="wrap">
+<h2 class="d">Балл и причина каждой ошибки</h2>
+<p class="sub">Выбираешь тест, нажимаешь Start, и время пошло. В конце видишь балл и почему ответ верный или нет.</p>
+<div class="grid g3">
+<article class="tile">
+<div class="rows" aria-hidden="true">
+<div>Question 14<span class="ok">Correct</span></div>
+<div>Question 15<span class="bad">Not given</span></div>
+<div>Score<span class="w mono">11 / 13</span></div>
+</div>
+<p><a href="/ru/sat.html">SAT и IELTS Reading</a> · Полный адаптивный Digital SAT со встроенным Desmos и короткие тренировки на 15 минут</p>
+</article>
+<article class="tile" id="writing">
+<div class="essay" aria-hidden="true">Some people believe that <mark>universities should</mark> focus on skills for work. In my opinion this is only partly true, because<div class="sc mono"><span>TR 7</span><span>CC 7</span><span>LR 6.5</span></div></div>
+<p><a href="/ielts-writing-practice.html">Проверка Writing</a> · Пишешь эссе Task 2 за 40 минут и получаешь примерный балл с комментарием по каждому критерию</p>
+</article>
+<article class="tile">
+<div class="mic" aria-hidden="true"><span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><div class="wave"><i style="height:30%"></i><i style="height:70%"></i><i style="height:100%"></i><i style="height:55%"></i><i style="height:85%"></i><i style="height:40%"></i><i style="height:75%"></i><i style="height:25%"></i></div></div>
+<p><a href="/ielts-speaking-practice.html">Ответы Speaking</a> · Записываешь ответ на Part 1, 2 или 3. ИИ оценивает беглость, лексику и грамматику</p>
+</article>
+</div>
+</div></section>
+
+<style>
+.lang{display:flex;gap:6px;font-size:13px}
+.lang span{padding:4px 10px;border-radius:6px;border:1px solid var(--line2);color:var(--t2)}
+.lang span.on{background:var(--ac);color:var(--on);border-color:var(--ac)}
+.big{display:flex;align-items:flex-end;gap:10px;margin:16px 0 20px}
+.big b{font-size:56px;line-height:.9;font-weight:500;color:var(--ac)}
+.big span{color:var(--t3);font-size:14px}
+.hsk{background:var(--ac);border-color:var(--ac);color:#fff}
+.hsk:hover{border-color:var(--ac)}
+.hz{font-family:"Songti SC","Noto Serif SC","Source Han Serif SC",serif;font-size:72px;line-height:1;color:#fff}
+.hz small{font-family:Inter,Arial,sans-serif;font-size:18px;color:rgba(255,255,255,.72);margin-left:12px}
+.parts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:24px;font-size:15px;text-align:center}
+.parts div{padding:14px 6px;border-radius:8px;background:rgba(255,255,255,.14);color:#fff}
+.parts small{display:block;font-size:12px;color:rgba(255,255,255,.72);margin-top:2px}
+.tile.hsk>p{color:rgba(255,255,255,.86)}.tile.hsk>p a{color:#fff;border-color:rgba(255,255,255,.5)}
+html.dark .hsk{background:#0d5a60;border-color:#0d5a60}
+</style>
+<section class="sec" id="china"><div class="wrap">
+<h2 class="d">Готовишься учиться в Китае?</h2>
+<p class="sub">Пробные CSCA и HSK 4. Результат сразу, как закончишь.</p>
+<div class="grid g2">
+<article class="tile">
+<div aria-hidden="true">
+<div class="lang"><span class="on">English</span><span>中文</span></div>
+<div class="big"><b class="mono">82</b><span class="mono">/ 100 · example</span></div>
+<div class="rows"><div>Functions<span class="w mono">9 / 10</span></div><div>Geometry<span class="w mono">7 / 10</span></div></div>
+</div>
+<p><a href="/ru/csca.html">CSCA по математике</a> · Десять полных вариантов по 48 вопросов на 60 минут, на английском или китайском. Балл из 100 и результат по каждому разделу</p>
+</article>
+<article class="tile hsk">
+<div aria-hidden="true">
+<div class="hz">汉语<small>HSK 4 · HSK 3.0</small></div>
+<div class="parts"><div>听力<small>Listening</small></div><div>阅读<small>Reading</small></div><div>书写<small>Writing</small></div></div>
+</div>
+<p><a href="/ru/hsk.html">Пробные HSK 4</a> · Десять вариантов в новом формате с аудио: 70 вопросов примерно на 80 минут. Listening и Reading проверяются сами</p>
+</article>
+</div>
+</div></section>
+
+
+
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:64px;align-items:start}
+.faq h2{font-size:clamp(32px,4vw,52px)}
+.faq .aside{margin:20px 0 0;font-size:17px;color:var(--t2)}.faq .aside a{color:var(--t1);border-bottom:1px solid var(--line2)}
+details{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;cursor:pointer;list-style:none;font-size:20px;font-weight:500;letter-spacing:-.01em}
+summary::-webkit-details-marker{display:none}
+summary svg{flex:none;color:var(--t3);transition:transform .2s var(--ease)}
+details[open] summary svg{transform:rotate(180deg)}
+details p{margin:0 0 20px;font-size:16px;line-height:1.6;color:var(--t2);max-width:600px}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr;gap:32px}summary{font-size:18px}}
+</style>
+<section class="sec faq" id="faq"><div class="wrap">
+<div><h2 class="d">Частые вопросы</h2><p class="aside">Новости и новые тесты:  <a href="https://t.me/navoprep" target="_blank" rel="noopener">наш Telegram</a></p></div>
+<div>
+<details><summary>Как считается балл за Writing?<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></summary><p>ИИ читает эссе и оценивает его по четырём критериям IELTS: Task Response, Coherence and Cohesion, Lexical Resource и Grammatical Range and Accuracy. За каждый от 1 до 9, общий балл это среднее, округлённое до половины. Это примерная оценка для подготовки, а не официальный результат.</p></details>
+<details><summary>Что такое CSCA и кто его сдаёт?<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></summary><p>CSCA (China Scholastic Competency Assessment) сдают иностранные абитуриенты, которые поступают на бакалавриат в китайские университеты из системы стипендий правительства Китая. На NavoPrep есть пробные по математике, физике и химии на английском и китайском, а ещё китайский для естественных наук.</p></details>
+<details><summary>NavoPrep бесплатный?<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></summary><p>Да, все тесты бесплатные. Для мини-тестов на 8 вопросов аккаунт не нужен. Для полных тестов нужен бесплатный аккаунт через email или Google: в нём сохраняются результаты, и они видны на любом устройстве.</p></details>
+<details><summary>SAT тесты в цифровом формате?<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></summary><p>Да. Полные тесты устроены как Digital SAT: в каждой секции два модуля, и второй сложнее или легче в зависимости от первого. Калькулятор Desmos встроен.</p></details>
+</div>
+</div></section>
+
+<style>
+.soc{--grid:#e3eeee;--hot:#ffc93c;margin-top:128px;padding:88px 0 72px;overflow:hidden;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px;background-position:center top}
+html.dark .soc{--grid:#12262a;--hot:#0d5a60}
+.soc-h{display:flex;align-items:center;gap:28px}
+.soc-h svg{flex:none;width:112px;height:112px}
+.soc h2{margin:0;font-size:clamp(32px,4.5vw,56px);line-height:1.06}
+.soc-h p{margin:14px 0 0;font-size:18px;line-height:1.5;color:var(--t2)}
+.soc-row{position:relative;margin-top:56px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.soc-row a{display:block;padding-bottom:16px;text-align:center;color:var(--t1)}
+.soc-row a:focus-visible{outline-offset:-2px}
+.soc-row a svg{display:block;width:100%;overflow:visible;fill:none;stroke:var(--ac);stroke-width:9;stroke-linejoin:round}
+.soc-row b{display:block;margin-top:24px;font-size:clamp(17px,2.4vw,28px)}
+.soc-row small{display:block;margin-top:6px;font-size:clamp(11px,1.6vw,16px);color:var(--t2)}
+.soc .ln{stroke-dasharray:1;stroke-dashoffset:0}
+.soc .fl{fill:transparent;transition:fill .2s var(--ease)}
+.soc:not(.wait,.go) a:hover .fl,.soc:not(.wait,.go) a:active .fl{fill:var(--hot)}
+.soc .dot{fill:var(--ac);stroke:none}
+.soc-pen{position:absolute;inset:0 0 auto;aspect-ratio:1480/240;pointer-events:none}
+.soc-pen i{position:absolute;left:100%;bottom:0}
+.soc-pen svg{position:absolute;left:-13px;bottom:4px;width:26px;height:154px;transform:rotate(18deg);transform-origin:50% 100%}
+.soc.wait .ln{stroke-dashoffset:1}.soc.wait .dot{opacity:0}.soc.wait .soc-pen i{left:0}
+.soc.go .ln{animation:socdraw 1.1s linear var(--w,0s) both}
+.soc.go .dot{animation:socdot .2s linear 1.9s both}
+.soc.go .soc-pen i{animation:socpen 4.4s linear both}
+@keyframes socdraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes socdot{from{opacity:0}to{opacity:1}}
+@keyframes socpen{from{left:0}to{left:100%}}
+@media(max-width:1279px){.soc-pen svg{left:-8px;bottom:3px;width:15px;height:89px;transform:rotate(12deg)}}
+@media(max-width:760px){.soc{margin-top:96px;padding:64px 0 48px}.soc-h{gap:16px}.soc-h svg{width:72px;height:72px}.soc-h p{margin-top:8px;font-size:16px}.soc-row{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.soc-pen{display:none}}
+</style>
+<section class="soc" id="social" aria-labelledby="soc-t"><div class="wrap">
+<div class="soc-h">
+<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#0a7c84"/><g fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M56 148V80L100 148"/><path d="M100 82H124A22 22 0 0 1 124 126H100"/></g><path d="M92 148V44H108V148A8 8 0 0 1 92 148Z" fill="#fff"/><path d="M92 40H108L100 18Z" fill="#f4e3b5"/><path d="M97.1 26H102.9L100 18Z" fill="#0b1c1f"/></svg>
+<div><h2 class="d" id="soc-t">Наш карандаш везде</h2><p>Подписывайся там, где тебе удобно</p></div>
+</div>
+<div class="soc-row">
+<a href="https://www.instagram.com/navoprep.academy/" target="_blank" rel="noopener"><svg viewBox="0 0 370 240" aria-hidden="true"><path class="ln" pathLength="1" d="M0 232H371"/><path class="ln fl" pathLength="1" style="--w:.5s" d="M185 232H235A42 42 0 0 0 277 190V90A42 42 0 0 0 235 48H135A42 42 0 0 0 93 90V190A42 42 0 0 0 135 232H185"/><path class="ln" pathLength="1" style="--w:1s" d="M229 140A44 44 0 1 0 141 140A44 44 0 1 0 229 140"/><circle class="dot" cx="237" cy="88" r="8"/></svg><b class="d">Instagram</b><small>@navoprep.academy</small></a>
+<a href="https://www.tiktok.com/@navoprep.academy" target="_blank" rel="noopener"><svg viewBox="0 0 370 240" aria-hidden="true"><path class="ln" pathLength="1" style="--w:1.1s" d="M0 232H371"/><path class="ln fl" pathLength="1" style="--w:1.6s" d="M160 232A48 48 0 1 1 208 184A48 48 0 0 1 160 232"/><path class="ln" pathLength="1" style="--w:2.1s" d="M208 184V42C212 84 240 108 280 110"/></svg><b class="d">TikTok</b><small>@navoprep.academy</small></a>
+<a href="https://www.youtube.com/@navoprep" target="_blank" rel="noopener"><svg viewBox="0 0 370 240" aria-hidden="true"><path class="ln" pathLength="1" style="--w:2.2s" d="M0 232H370"/><path class="ln fl" pathLength="1" style="--w:2.7s" d="M185 232H250A38 38 0 0 0 288 194V120A38 38 0 0 0 250 82H120A38 38 0 0 0 82 120V194A38 38 0 0 0 120 232H185"/><path class="ln" pathLength="1" style="--w:3.2s" d="M164 122L226 157L164 192V122L172 126.5"/></svg><b class="d">YouTube</b><small>@navoprep</small></a>
+<a href="https://t.me/navoprep" target="_blank" rel="noopener"><svg viewBox="0 0 370 240" aria-hidden="true"><path class="ln" pathLength="1" style="--w:3.3s" d="M0 232H370"/><path class="ln fl" pathLength="1" style="--w:3.8s" d="M185 232L290 72L78 146L146 170L166 226L196 188"/><path class="ln" pathLength="1" style="--w:4.3s" d="M146 170L290 72L196 188L252 214L290 72"/></svg><b class="d">Telegram</b><small>@navoprep</small></a>
+<div class="soc-pen" aria-hidden="true"><i><svg viewBox="0 0 32 190"><rect x="2" y="2" width="28" height="30" rx="8" fill="#ffc93c"/><path fill="#0a7c84" d="M2 22H30V148H2Z"/><path d="M11 22V148M21 22V148" stroke="#fff" stroke-opacity=".45" stroke-width="2"/><path d="M2 148H30L16 190Z" fill="#f4e3b5"/><path d="M11.4 176H20.6L16 190Z" fill="#0b1c1f"/></svg></i></div>
+</div>
+</div></section>
+<script>
+(function(){var s=document.getElementById("social");if(!s||!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;s.classList.add("wait");new IntersectionObserver(function(e,o){if(!e.some(function(x){return x.isIntersecting}))return;o.disconnect();s.classList.remove("wait");s.classList.add("go");setTimeout(function(){s.classList.remove("go")},5600)},{threshold:.35}).observe(s.querySelector(".soc-row"))})();
+</script>
+
+
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:48px 0 32px}
+.fcols{display:flex;flex-wrap:wrap;gap:48px;justify-content:space-between}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:40px;flex:0 1 760px;font-size:15px}
+.fgrid div{display:flex;flex-direction:column;gap:12px}
+.fgrid b{color:var(--t1);font-weight:500}
+.legal{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;line-height:1.5;color:var(--t3)}
+</style>
+<footer><div class="wrap">
+<div class="fcols">
+<a class="logo d" href="#top">NavoPrep</a>
+<div class="fgrid">
+<div><b>IELTS</b><a href="/tests/ielts-reading-1.html">Reading</a><a href="/ielts-writing-practice.html">Writing</a><a href="/ielts-speaking-practice.html">Speaking</a></div>
+<div><b>SAT</b><a href="/tests/sat-rw-1.html">Reading and Writing</a><a href="/ru/sat.html">Math</a></div>
+<div><b>Учёба в Китае</b><a href="/tests/csca-math-1.html">CSCA Math</a><a href="/tests/csca-math-1-zh.html">CSCA 数学</a><a href="/ru/hsk.html">HSK 4</a></div>
+<div><b>NavoPrep</b><a href="#faq">Вопросы</a><a href="/about.html">О нас (на английском)</a></div>
+</div>
+</div>
+<div class="legal"><span>© 2026 NavoPrep · navoprep.academy</span><span>SAT, IELTS, CSCA и HSK принадлежат организаторам экзаменов. NavoPrep с ними не связан, баллы за пробные тесты примерные.</span></div>
+</div></footer>
+
+<script src="/assets/site.js?v=8" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "70c9655aca1b470f97359c55fd0d8ff1"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

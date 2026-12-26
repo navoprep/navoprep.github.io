@@ -3,7 +3,7 @@
   "use strict";
 
   /* header menu, accounts and the test sign-in gate */
-  if (!window.__navoSite) { var sj = document.createElement("script"); sj.src = "/assets/site.js?v=7"; document.head.appendChild(sj); }
+  if (!window.__navoSite) { var sj = document.createElement("script"); sj.src = "/assets/site.js?v=8"; document.head.appendChild(sj); }
 
   /* Browser bar on phones matches the theme */
   var themeMeta = document.querySelector('meta[name="theme-color"]');
@@ -32,12 +32,15 @@
   /* Best scores on list pages */
   function showBestScores() {
     var results = loadResults();
+    var l = (document.documentElement.lang || "en").slice(0, 2);
     document.querySelectorAll("[data-best]").forEach(function (el) {
       var r = results[el.getAttribute("data-best")];
-      if (r && r.scaled) el.textContent = "Your best: " + r.best + (r.max ? "/" + r.max : "") + " (" + r.tries + (r.tries === 1 ? " try" : " tries") + ")";
-      else if (r) el.textContent = "Your best: " + r.best + "/" + r.total + " (" + r.tries + (r.tries === 1 ? " try" : " tries") + ")";
-    });
-  }
+      if (!r) return;
+      var v = r.best + (r.scaled ? (r.max ? "/" + r.max : "") : "/" + r.total), n = r.tries;
+      el.textContent = l === "ru" ? "Твой лучший результат: " + v + ", попыток: " + n
+        : l === "uz" ? "Eng yaxshi natijangiz: " + v + ", urinishlar: " + n
+        : "Your best: " + v + " (" + n + (n === 1 ? " try" : " tries") + ")";
+    });  }
 
   function esc(s) {
     return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; });

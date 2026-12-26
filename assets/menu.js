@@ -34,6 +34,34 @@
   tg.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 3.6 2.9 10.8c-1 .4-1 1.7.1 2l4.6 1.4 1.8 5.6c.3.9 1.4 1.1 2 .4l2.5-2.6 4.7 3.5c.7.5 1.7.1 1.9-.8L23 5c.2-1-.7-1.8-1.5-1.4zM9.6 14.9l-.3 3.2-1.3-4.3 9.7-6.5z"/></svg><span>Telegram</span>';
   acc.parentNode.insertBefore(tg, acc);
 
+  /* language list, on pages that exist in more than one language */
+  var alts = {};
+  document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(function (l) { var k = l.getAttribute("hreflang"); if (/^(en|ru|uz)$/.test(k)) alts[k] = new URL(l.href).pathname; });
+  if (Object.keys(alts).length > 1) {
+    var sel = document.createElement("select");
+    sel.className = "nv-lang";
+    sel.setAttribute("aria-label", { en: "Language", ru: "Язык", uz: "Til" }[lang]);
+    ["ru", "uz", "en"].forEach(function (k) {
+      if (!alts[k]) return;
+      var o = document.createElement("option");
+      o.value = k; o.textContent = k.toUpperCase(); o.selected = k === lang;
+      sel.appendChild(o);
+    });
+    sel.addEventListener("change", function () { try { localStorage.setItem("navoprep:lang", sel.value); } catch (e) {} location.href = alts[sel.value]; });
+    tg.parentNode.insertBefore(sel, tg);
+
+    /* English page, Russian or Uzbek browser: offer the other language once */
+    var nl = (navigator.language || "").slice(0, 2), seen = null;
+    try { seen = localStorage.getItem("navoprep:langbar"); } catch (e) {}
+    if (lang === "en" && !seen && alts[nl] && nl !== "en") {
+      var bar = document.createElement("div");
+      bar.className = "nv-bar"; bar.lang = nl;
+      bar.innerHTML = '<a href="' + alts[nl] + '">' + (nl === "ru" ? "Открыть сайт на русском" : "Saytni o‘zbekcha ochish") + '</a><button type="button" aria-label="' + (nl === "ru" ? "Закрыть" : "Yopish") + '">×</button>';
+      bar.querySelector("button").onclick = function () { bar.remove(); try { localStorage.setItem("navoprep:langbar", "1"); } catch (e) {} };
+      document.body.insertBefore(bar, document.body.firstChild);
+    }
+  }
+
   function show(user) {
     if (user) {
       var name = user.displayName || user.email || "";

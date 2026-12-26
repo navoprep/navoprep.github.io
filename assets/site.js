@@ -7,9 +7,11 @@
   window.__navoSite = true;
   var d = document, html = d.documentElement;
   try { if (localStorage.getItem("navoprep:theme") === "dark") html.classList.add("dark"); } catch (e) {}
-  var V = "7";
+  var V = "8";
   var lang = (html.lang || "en").slice(0, 2);
   var isTest = /\/tests\//.test(location.pathname);
+  /* tests are written in the exam language; the sign-in window follows the language the visitor chose */
+  if (isTest) { try { var saved = localStorage.getItem("navoprep:lang"); if (saved === "ru" || saved === "uz") lang = saved; } catch (e) {} }
 
   function css(href) { var l = d.createElement("link"); l.rel = "stylesheet"; l.href = href; d.head.appendChild(l); }
   function js(src, module) { var s = d.createElement("script"); s.src = src; if (module) s.type = "module"; else s.defer = true; d.head.appendChild(s); return s; }
