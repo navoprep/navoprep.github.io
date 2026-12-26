@@ -2,7 +2,7 @@
    counters, running strip, card light, custom cursor and smooth scrolling.
    Text stays in the HTML, so search engines see the same page as before. */
 /* header menu and accounts */
-(function(){if(window.__navoSite)return;var s=document.createElement("script");s.src="/assets/site.js?v=1";document.head.appendChild(s);})();
+(function(){if(window.__navoSite)return;var s=document.createElement("script");s.src="/assets/site.js?v=6";document.head.appendChild(s);})();
 (function () {
   "use strict";
   window.NavoMotion = true;

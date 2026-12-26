@@ -6,6 +6,9 @@
 .nv-acc.in svg { display: none; }
 .nv-acc.in .nv-ini { display: inline-flex; }
 .nv-acc { margin-left: 12px; flex: 0 0 auto; }
+.nv-tg { display: inline-flex; align-items: center; gap: 6px; margin-left: 12px; flex: 0 0 auto; height: 32px; padding: 0 12px 0 9px; border-radius: 8px; background: #1c7fb3; color: #fff; font: 500 13px/1 Inter, Arial, sans-serif; text-decoration: none; }
+.nv-tg:hover { background: #176c99; color: #fff; text-decoration: none; }
+.nv-tg svg { width: 18px; height: 18px; }
 
 /* sign-in gate on test pages */
 html.nv-gated main{filter:blur(6px);pointer-events:none;user-select:none}
@@ -34,5 +37,9 @@ html.nv-gated main{filter:blur(6px);pointer-events:none;user-select:none}
   .site-header .nav { order: 3; flex: 1 1 100%; flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 -8px; padding-bottom: 6px; }
   .site-header .nav::-webkit-scrollbar { display: none; }
   .site-header .nav a { flex: none; }
-  .site-header .nv-theme, .site-header .nv-acc { margin: 0; }
+  .site-header .nv-theme, .site-header .nv-acc, .site-header .nv-tg { margin: 0; }
 }
+
+@media (max-width: 460px) { .nv-tg { width: 32px; padding: 0; justify-content: center; } .nv-tg span { display: none; } }
+.nv-gate-alt { margin: 18px 0 0 !important; font-size: 15px; }
+.nv-gate-alt a { color: var(--accent, #0a7c84); }

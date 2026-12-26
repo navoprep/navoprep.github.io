@@ -22,6 +22,18 @@
   else if (siteWrap) siteWrap.appendChild(acc);
   else header.appendChild(acc);
 
+  /* Telegram channel: a button next to the account icon on every page */
+  var tgText = { en: "Join our Telegram channel", ru: "Наш канал в Telegram", uz: "Telegram kanalimiz" }[lang];
+  var tg = document.createElement("a");
+  tg.className = "nv-tg";
+  tg.href = "https://t.me/navoprep";
+  tg.target = "_blank";
+  tg.rel = "noopener";
+  tg.title = tgText;
+  tg.setAttribute("aria-label", tgText);
+  tg.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 3.6 2.9 10.8c-1 .4-1 1.7.1 2l4.6 1.4 1.8 5.6c.3.9 1.4 1.1 2 .4l2.5-2.6 4.7 3.5c.7.5 1.7.1 1.9-.8L23 5c.2-1-.7-1.8-1.5-1.4zM9.6 14.9l-.3 3.2-1.3-4.3 9.7-6.5z"/></svg><span>Telegram</span>';
+  acc.parentNode.insertBefore(tg, acc);
+
   function show(user) {
     if (user) {
       var name = user.displayName || user.email || "";

@@ -7,7 +7,7 @@
   window.__navoSite = true;
   var d = document, html = d.documentElement;
   try { if (localStorage.getItem("navoprep:theme") === "dark") html.classList.add("dark"); } catch (e) {}
-  var V = "5";
+  var V = "6";
   var lang = (html.lang || "en").slice(0, 2);
   var isTest = /\/tests\//.test(location.pathname);
 
@@ -54,7 +54,11 @@
     en: { wait: "Checking your account...", title: "Sign in to take this test", text: "Tests on NavoPrep are free, but you need an account. It takes a minute, and your scores are saved to it so you can see them on any device.", go: "Sign in or create an account", fail: "Could not reach the sign-in service. Check your internet connection and reload the page.", retry: "Reload" },
     ru: { wait: "Проверяем аккаунт...", title: "Войдите, чтобы пройти тест", text: "Тесты на NavoPrep бесплатные, но нужен аккаунт. Это займёт минуту, а результаты сохранятся в нём и будут видны на любом устройстве.", go: "Войти или создать аккаунт", fail: "Не удалось связаться с сервисом входа. Проверьте интернет и обновите страницу.", retry: "Обновить" },
     uz: { wait: "Akkaunt tekshirilmoqda...", title: "Testni ishlash uchun kiring", text: "NavoPrep testlari bepul, lekin akkaunt kerak. Bu bir daqiqa oladi, natijalaringiz esa unda saqlanadi va istalgan qurilmada ko‘rinadi.", go: "Kirish yoki akkaunt ochish", fail: "Kirish xizmatiga ulanib bo‘lmadi. Internetni tekshirib, sahifani yangilang.", retry: "Yangilash" }
-  }; T = T[lang] || T.en;
+  };
+  T = T[lang] || T.en;
+  T.alt = '<p class="nv-gate-alt">' + (lang === "ru" ? 'Без аккаунта: <a href="/ru/not-given.html">мини-тест на 8 вопросов</a>'
+    : lang === "uz" ? 'Akkauntsiz: <a href="/uz/not-given.html">8 savollik mini-test</a>'
+    : 'No account yet? Try 8 IELTS questions: <a href="/ru/not-given.html" lang="ru">на русском</a> or <a href="/uz/not-given.html" lang="uz">o‘zbekcha</a>') + "</p>";
 
   html.classList.add("nv-gated");
   var gate = d.createElement("div");
@@ -67,7 +71,7 @@
 
   var next = encodeURIComponent(location.pathname + location.search);
   function locked() {
-    gate.innerHTML = '<div class="nv-gate-card"><h2>' + T.title + "</h2><p>" + T.text + '</p><a class="nv-gate-btn" href="/account.html?next=' + next + '">' + T.go + "</a></div>";
+    gate.innerHTML = '<div class="nv-gate-card"><h2>' + T.title + "</h2><p>" + T.text + '</p><a class="nv-gate-btn" href="/account.html?next=' + next + '">' + T.go + "</a>" + T.alt + "</div>";
   }
   function open() {
     html.classList.remove("nv-gated");
