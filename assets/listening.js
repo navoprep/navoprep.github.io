@@ -93,6 +93,7 @@
   function onAnswer(e) {
     if (finished) return;
     var t = e.target;
+    if (e.type === "change" && t.classList.contains("lx-gap")) return; /* already saved on input; redrawing the bar here would lose the click that caused the change */
     if (t.hasAttribute("data-pick")) {
       var gid = t.getAttribute("data-pick"), box = t.closest(".lx-q"), on = [].slice.call(box.querySelectorAll("input:checked"));
       if (on.length > 2) { t.checked = false; on = on.filter(function (x) { return x !== t; }); }

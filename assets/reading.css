@@ -1,0 +1,51 @@
+/* NavoPrep exam-style IELTS Reading page; shares parts of listening.css */
+.rx-intro { max-width: 720px; margin: 40px auto; }
+.rx-intro li { margin: 0 0 8px; }
+body.rx { padding: 0; height: 100vh; height: 100dvh; overflow: hidden; display: flex; flex-direction: column; }
+body.rx > .site-header, body.rx .rx-intro, body.rx .lx-wm { display: none; }
+body.rx main { flex: 1; min-height: 0; width: 100%; max-width: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.rx-top { flex: none; display: flex; align-items: center; gap: 12px; padding: 8px 18px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.rx-top > b { font-size: 18px; white-space: nowrap; }
+.rx-top .rx-id { color: var(--muted); font-size: 14px; white-space: nowrap; }
+.rx-time { margin: 0 auto; font-weight: 700; font-variant-numeric: tabular-nums; font-size: 18px; white-space: nowrap; }
+.rx-time.low { color: var(--bad, #b4433a); }
+.rx-tools { display: flex; gap: 6px; }
+.rx-tools button { font: 600 14px/1 inherit; font-family: inherit; min-width: 38px; height: 36px; padding: 0 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink); cursor: pointer; }
+.rx-tools button[aria-pressed=true] { background: #ffe97a; color: #222; border-color: #c9a800; }
+.rx-head { flex: none; margin: 10px 18px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface-2); }
+.rx-head b { display: block; }
+.rx-tabs { display: none; }
+.rx-split { flex: 1; min-height: 0; display: grid; grid-template-columns: var(--rx, 50%) 10px minmax(0, 1fr); }
+.rx-pass, .rx-qs { overflow-y: auto; padding: 6px 24px 40px 18px; overscroll-behavior: contain; }
+.rx-qs { padding: 6px 18px 90px 20px; }
+.rx-pass h2 { font-size: 1.45em; margin: 6px 0 12px; }
+.rx-pass p { line-height: 1.65; margin: 0 0 14px; }
+.rx-pass p > strong { margin-right: 8px; }
+.rx-bar { cursor: col-resize; background: var(--surface-2); border: solid var(--line); border-width: 0 1px; touch-action: none; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 12px; }
+.rx-mark .rx-s { cursor: pointer; } .rx-mark .rx-s:hover { background: rgba(255, 233, 122, .4); }
+.rx-s.hl { background: #ffe97a; color: #222; }
+.rx-ev { background: #bfeadf; color: #10302a; outline: 2px solid #0a7c84; }
+.rx-qs .lx-box, .rx-qs .lx-optbox { max-width: none; }
+.rx-qs .lx-box { padding: 14px 18px; border-color: var(--line); }
+.rx-qs .lx-box table { min-width: 420px; }
+.rx-key { margin: 0 0 12px; } .rx-key p { margin: 2px 0; } .rx-key b { display: inline-block; min-width: 104px; }
+.rx-row { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 2px 0 0 18px; }
+.rx-flow { text-align: center; line-height: 1.7; } .rx-flow p { border: 1px solid var(--line); border-radius: 4px; padding: 6px 10px; margin: 0; } .rx-flow i { font-style: normal; display: block; line-height: 1.3; }
+.rx-ttl { text-align: center; font-weight: 700; margin: 0 0 6px !important; }
+.rx-why { margin: 6px 0 0; padding: 8px 12px; border-radius: 6px; background: var(--surface-2); font-size: 15px; line-height: 1.5; }
+.rx-why button { font: inherit; font-weight: 600; border: 0; background: none; color: var(--accent); text-decoration: underline; cursor: pointer; padding: 4px 0; }
+body.rx .lx-nav { position: static; flex: none; padding: 8px 18px; padding-bottom: max(8px, env(safe-area-inset-bottom)); }
+body.rx .lx-arrows { bottom: 72px; }
+body.rx .lx-check { position: sticky; right: 0; background: var(--accent); color: #fff; border-color: var(--accent); }
+html.lx-s .rx-split { font-size: 14px; } html.lx-l .rx-split { font-size: 19px; } html.lx-xl .rx-split { font-size: 22px; }
+@media (max-width: 800px) {
+  .rx-top { padding: 8px 12px; gap: 8px; flex-wrap: wrap; } .rx-top .rx-id, .rx-head span { display: none; } .rx-tools .rx-w { display: none; }
+  .rx-head { margin: 6px 12px; padding: 6px 12px; }
+  .rx-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 0 12px 6px; flex: none; }
+  .rx-tabs button { font: inherit; font-weight: 600; min-height: 42px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); cursor: pointer; }
+  .rx-tabs button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .rx-split { display: block; } .rx-bar { display: none; } .rx-pass, .rx-qs { height: 100%; padding: 6px 14px 80px; box-sizing: border-box; }
+  .rx-split[data-v=p] .rx-qs, .rx-split[data-v=q] .rx-pass { display: none; }
+  .rx-qs .lx-box { padding: 12px; } .rx-qs .lx-box table { min-width: 0; font-size: 14px; line-height: 1.5; } .rx-qs .lx-box td, .rx-qs .lx-box th { padding: 6px; } .rx-qs .lx-box td .lx-gap { width: 100%; min-width: 64px; }
+  .rx-qs .lx-gap { font-size: 16px; height: 36px; } .rx-qs select { font-size: 16px; height: 36px; } body.rx .lx-arrows { display: none; } .lx-nav { gap: 14px; }
+}
