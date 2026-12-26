@@ -256,6 +256,7 @@
   }
   var result = null;
   function finish() {
+    document.body.setAttribute("data-finished", "");
     stop(); finished = true;
     var c = 0, rows = [];
     for (var n = 1; n <= 40; n++) { if (!Q[n]) continue; var ok = isRight(n); if (ok) c++; rows.push({ n: n, right: rightText(n), yours: yourText(n), ok: ok }); }
