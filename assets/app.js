@@ -3,7 +3,7 @@
   "use strict";
 
   /* header menu, accounts and the test sign-in gate */
-  if (!window.__navoSite) { var sj = document.createElement("script"); sj.src = "/assets/site.js?v=6"; document.head.appendChild(sj); }
+  if (!window.__navoSite) { var sj = document.createElement("script"); sj.src = "/assets/site.js?v=7"; document.head.appendChild(sj); }
 
   /* Browser bar on phones matches the theme */
   var themeMeta = document.querySelector('meta[name="theme-color"]');

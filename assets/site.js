@@ -7,7 +7,7 @@
   window.__navoSite = true;
   var d = document, html = d.documentElement;
   try { if (localStorage.getItem("navoprep:theme") === "dark") html.classList.add("dark"); } catch (e) {}
-  var V = "6";
+  var V = "7";
   var lang = (html.lang || "en").slice(0, 2);
   var isTest = /\/tests\//.test(location.pathname);
 
@@ -56,9 +56,10 @@
     uz: { wait: "Akkaunt tekshirilmoqda...", title: "Testni ishlash uchun kiring", text: "NavoPrep testlari bepul, lekin akkaunt kerak. Bu bir daqiqa oladi, natijalaringiz esa unda saqlanadi va istalgan qurilmada ko‘rinadi.", go: "Kirish yoki akkaunt ochish", fail: "Kirish xizmatiga ulanib bo‘lmadi. Internetni tekshirib, sahifani yangilang.", retry: "Yangilash" }
   };
   T = T[lang] || T.en;
-  T.alt = '<p class="nv-gate-alt">' + (lang === "ru" ? 'Без аккаунта: <a href="/ru/not-given.html">мини-тест на 8 вопросов</a>'
-    : lang === "uz" ? 'Akkauntsiz: <a href="/uz/not-given.html">8 savollik mini-test</a>'
-    : 'No account yet? Try 8 IELTS questions: <a href="/ru/not-given.html" lang="ru">на русском</a> or <a href="/uz/not-given.html" lang="uz">o‘zbekcha</a>') + "</p>";
+  var mini = /\/sat-/.test(location.pathname) ? ["sat-mini", "SAT"] : /\/csca-math/.test(location.pathname) ? ["csca-math-mini", "CSCA Math"] : /\/ielts-/.test(location.pathname) ? ["not-given", "IELTS"] : null;
+  T.alt = !mini ? "" : '<p class="nv-gate-alt">' + (lang === "ru" ? 'Без аккаунта: <a href="/ru/' + mini[0] + '.html">мини-тест на 8 вопросов</a>'
+    : lang === "uz" ? 'Akkauntsiz: <a href="/uz/' + mini[0] + '.html">8 savollik mini-test</a>'
+    : 'No account yet? Try 8 ' + mini[1] + ' questions, explained <a href="/ru/' + mini[0] + '.html" lang="ru">на русском</a> or <a href="/uz/' + mini[0] + '.html" lang="uz">o‘zbekcha</a>') + "</p>";
 
   html.classList.add("nv-gated");
   var gate = d.createElement("div");
