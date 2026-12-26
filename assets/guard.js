@@ -31,8 +31,24 @@
   mark.setAttribute("aria-hidden", "true");
   mark.style.cssText = "position:absolute;left:0;top:0;height:1px;overflow:hidden;opacity:0;pointer-events:none;margin:0;font-size:1px";
   var box = null;
+  /* Yandex Browser, Safari and some extensions rewrite the text itself and leave no mark in the page.
+     The site always replaces whole nodes, so text edited inside an existing node is a translator's work. */
+  var was = new Map(), words = /[^\W\d_]{3}|[\u00C0-\uFFFF]{2}/, page = html.lang.slice(0, 2);
+  function skip(n) { var e = n.parentElement; return !e || !e.closest("main") || !!e.closest("[class*=dcg-],.calc,.nv-tr,script,style,[contenteditable=true]"); }
+  new MutationObserver(function (list) {
+    if (done()) { was.clear(); return; }
+    list.forEach(function (m) { if (!was.has(m.target) && !skip(m.target) && words.test(m.oldValue)) was.set(m.target, m.oldValue); });
+    check();
+  }).observe(html, { subtree: true, characterData: true, characterDataOldValue: true });
+  function rewritten() {
+    var yes = false;
+    was.forEach(function (old, n) { if (!n.isConnected || n.data === old) was.delete(n); else yes = true; });
+    return yes;
+  }
+  /* an English or Chinese test has no Cyrillic letters of its own */
+  function cyrillic() { if (mini || page === "ru" || page === "uz") return false; var m = d.querySelector("main"); return !!m && (m.innerText.match(/[\u0400-\u04FF]/g) || []).length > 20; }
   function translated() {
-    return /\btranslated-(ltr|rtl)\b/.test(html.className) || !!d.querySelector("main font > font, main [_msttexthash]") || mark.textContent !== LINE;
+    return /\btranslated-(ltr|rtl)\b/.test(html.className) || !!d.querySelector("main font > font, main [_msttexthash], main [_istranslated]") || mark.textContent !== LINE || rewritten() || cyrillic();
   }
   function check() {
     var run = !done();
@@ -45,6 +61,6 @@
       d.body.appendChild(box);
     } else if (!on && box) { box.remove(); box = null; }
   }
-  function start() { d.body.appendChild(mark); check(); setInterval(check, 1000); }
+  function start() { if (!d.body) return; d.body.appendChild(mark); check(); setInterval(check, 1000); }
   if (d.body) start(); else d.addEventListener("DOMContentLoaded", start);
 })();
