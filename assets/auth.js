@@ -91,7 +91,7 @@ Object.assign(NavoAuth, {
   },
   reset: email => sendPasswordResetEmail(auth, email),
   signOut: () => signOut(auth).then(() => {
-    try { localStorage.removeItem(RES); localStorage.removeItem(HIST); } catch (e) {} if (/\/tests\//.test(location.pathname)) location.href = "/account.html"; }),
+    try { localStorage.removeItem(RES); localStorage.removeItem(HIST); localStorage.removeItem("navoprep:qb"); } catch (e) {} if (/\/tests\//.test(location.pathname)) location.href = "/account.html"; }),
   sync: () => push(),
   /* certificates: public, read-only once issued */
   async issueCert(data) {

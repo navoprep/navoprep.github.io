@@ -1,0 +1,43 @@
+/* SAT question bank: the topic map on the SAT pages and the practice screen */
+.qm-switch{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 26px}
+.qm-switch button{font:inherit;text-align:left;cursor:pointer;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.qm-switch b{display:block;font-size:22px;font-weight:600}
+.qm-switch span{color:var(--muted);font-size:14px}
+.qm-switch button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.qm-switch button[aria-selected="true"] span{color:inherit;opacity:.85}
+.qm-domain{margin:0 0 26px}
+.qm-domain h3{font-size:18px;margin:0 0 4px}
+.qm-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,390px);gap:8px 20px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.qm-name{font-weight:500}
+.qm-name small{color:var(--muted);font-weight:400;font-size:14px;margin-left:6px;white-space:nowrap}
+.qm-cells{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.qm-cell{--p:0%;position:relative;display:flex;justify-content:space-between;align-items:center;gap:6px;min-height:44px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:15px;background:linear-gradient(90deg,var(--accent-soft) var(--p),var(--surface) var(--p))}
+.qm-cell:hover{border-color:var(--accent)}
+.qm-cell span{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.qm-cell.full{border-color:var(--accent)}
+@media(max-width:720px){.qm-row{grid-template-columns:1fr}.qm-cell{padding:6px 10px;font-size:14px}.qm-switch b{font-size:19px}.qm-switch button{padding:14px}}
+/* practice screen */
+.qb-top{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:20px 0 14px}
+.qb-top h1{font-size:clamp(20px,3vw,28px);margin:0;flex:1 1 260px}
+.qb-back{font-size:15px;flex-basis:100%}
+.qb-lv{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.qb-lv button{font:inherit;font-size:15px;min-height:40px;padding:0 16px;border:0;background:var(--surface);color:var(--ink);cursor:pointer}
+.qb-lv button+button{border-left:1px solid var(--line)}
+.qb-lv button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.qb-time{font-family:var(--font-mono);font-variant-numeric:tabular-nums;color:var(--muted)}
+.qb-fig{display:block;max-width:100%;height:auto;margin:6px auto 12px;color:var(--ink)}
+.qb-fig text{font:13px Inter,Arial,sans-serif;fill:currentColor}
+.qb-fig .l{stroke:currentColor;stroke-width:1.6;fill:none}
+.qb-fig .a{stroke:currentColor;stroke-width:1.3}
+.qb-fig .g{stroke:currentColor;stroke-opacity:.16;stroke-width:1}
+.qb-fig .c{stroke:var(--accent);stroke-width:2.4;fill:none}
+.qb-fig .p,.qb-fig .b{fill:var(--accent)}
+.qb-why{margin-top:16px;padding:14px 16px;border-radius:10px;background:var(--surface-2)}
+.qb-why b{display:block;margin-bottom:4px}
+.qb-why.ok b{color:var(--good)}.qb-why.no b{color:var(--bad)}
+.bb-grid button.ok{border-style:solid;background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.bb-grid button.no{border-style:solid;background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.bb-main .stem{font-size:18px}
+.qb-err{color:var(--bad)}
+@media(max-width:560px){.qb-lv{width:100%}.qb-lv button{flex:1;padding:0 8px}}
+#bank{scroll-margin-top:70px}

@@ -7,7 +7,7 @@
   window.__navoSite = true;
   var d = document, html = d.documentElement;
   try { if (localStorage.getItem("navoprep:theme") === "dark") html.classList.add("dark"); } catch (e) {}
-  var V = "8";
+  var V = "9";
   var lang = (html.lang || "en").slice(0, 2);
   var isTest = /\/tests\//.test(location.pathname);
   /* tests are written in the exam language; the sign-in window follows the language the visitor chose */

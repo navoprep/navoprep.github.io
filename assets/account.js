@@ -110,6 +110,7 @@
   function name(id) {
     var m;
     if ((m = id.match(/^sat-full-(\d+)$/))) return "SAT full test " + m[1];
+    if ((m = id.match(/^sat-qb-(.+)-(easy|medium|hard)$/))) return "SAT bank: " + m[1].replace(/-/g, " ") + ", " + m[2];
     if ((m = id.match(/^sat-math-(\d+)$/))) return "SAT Math " + m[1];
     if ((m = id.match(/^sat-rw-(\d+)$/))) return "SAT Reading and Writing " + m[1];
     if ((m = id.match(/^ielts-full-(\d+)$/))) return "IELTS full test " + m[1];
@@ -123,7 +124,11 @@
     if ((m = id.match(/^hsk4-mock-(\d+)$/))) return "HSK 4 mock " + m[1];
     return id;
   }
-  function link(id) { return /^[a-z0-9-]+$/.test(id) ? "/tests/" + id + ".html" : "#"; }
+  function link(id) {
+    var q = id.match(/^sat-qb-(.+)-(easy|medium|hard)$/);
+    if (q) return "/tests/sat-question-bank.html?topic=" + q[1] + "&level=" + q[2];
+    return /^[a-z0-9-]+$/.test(id) ? "/tests/" + id + ".html" : "#";
+  }
   function fmt(score, total, scaled) {
     if (score == null) return "-";
     if (scaled) return /^ielts/.test(String(scaled)) ? "Band " + score : String(score);
