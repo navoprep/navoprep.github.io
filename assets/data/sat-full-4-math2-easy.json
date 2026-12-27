@@ -9,7 +9,7 @@
 {"type": "mc", "stem": "What is the mode of the data set 3, 5, 5, 6, 9?", "options": ["3", "5", "6", "9"], "answer": 1, "explain": "The mode is the value that appears most often: 5."},
 {"type": "mc", "stem": "What is the value of 2x<sup>2</sup> when x = 4?", "options": ["8", "16", "32", "64"], "answer": 2, "explain": "x<sup>2</sup> = 16, and 2 &times; 16 = 32."},
 {"type": "input", "stem": "Two angles of a triangle measure 90&deg; and 30&deg;. What is the measure, in degrees, of the third angle?", "answer": ["60"], "explain": "180 &minus; 90 &minus; 30 = 60."},
-{"type": "mc", "stem": "Which point lies on the line y = 2x &minus; 1?", "options": ["(0, 1)", "(1, 3)", "(2, 4)", "(3, 5)"], "answer": 3, "explain": "For x = 3, y = 2(3) &minus; 1 = 5."},
+{"type": "mc", "stem": "Which point lies on the line y = 3x &minus; 4?", "options": ["(0, 4)", "(1, &minus;2)", "(2, 3)", "(5, 11)"], "answer": 3, "explain": "For x = 5, y = 3(5) &minus; 4 = 11."},
 {"type": "mc", "stem": "Which percent is equal to 3/5?", "options": ["35%", "53%", "60%", "65%"], "answer": 2, "explain": "3 &divide; 5 = 0.6 = 60%."},
 {"type": "mc", "stem": "What is the value of &radic;81?", "options": ["9", "18", "40.5", "81"], "answer": 0, "explain": "9 &times; 9 = 81."},
 {"type": "input", "stem": "If 5x &minus; 3 = 22, what is the value of x?", "answer": ["5"], "explain": "5x = 25, so x = 5."},

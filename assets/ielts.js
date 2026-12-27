@@ -1,4 +1,4 @@
-/* NavoPrep full IELTS Academic mock: Listening (read aloud by the browser's English voices),
+/* NavoPrep full IELTS Academic mock: Listening (MP3 recordings; the browser's English voices as a backup),
    Reading (passage beside the questions, like the computer-delivered test) and Writing (two tasks
    with word counts). Marks Listening and Reading, converts raw scores to bands and makes a PDF report. */
 (function () {
@@ -96,6 +96,17 @@
   }
   var speaking = null;
   function playPart(p, pn, onProgress, onDone, onFail) {
+    /* the MP3 file first; if it does not load, the browser's voices read the same script */
+    if (p.audio && !p.noFile) {
+      var a = new Audio(p.audio), over = false;
+      var lost = function () { if (over) return; over = true; p.noFile = true; speaking = null; playPart(p, pn, onProgress, onDone, onFail); };
+      speaking = { stop: function () { over = true; a.pause(); } };
+      a.ontimeupdate = function () { if (a.duration) onProgress(a.currentTime / a.duration); };
+      a.onended = function () { if (over) return; over = true; speaking = null; onDone(); };
+      a.onerror = lost;
+      var pr = a.play(); if (pr) pr.catch(function (e) { if (over || a.error) return; if (e.name === "NotAllowedError") { over = true; speaking = null; onFail("blocked"); } else lost(); });
+      return;
+    }
     if (!window.speechSynthesis || !enVoices().length) return onFail("novoice");
     var lines = [["N", p.intro], ["P", 12]].concat(p.script).concat([["N", "That is the end of " + p.title + "."]]);
     var codes = []; lines.forEach(function (l) { if (l[0] !== "P" && codes.indexOf(l[0]) < 0) codes.push(l[0]); });

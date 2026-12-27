@@ -79,6 +79,24 @@
     busy(true); msg("");
     a.google().catch(fail);
   });
+  /* Browsers inside Telegram, Instagram or TikTok: Google refuses to sign people in there */
+  var ua = navigator.userAgent, android = /Android/.test(ua);
+  if (/; wv\)|FBAN|FBAV|Instagram|musical_ly|BytedanceWebview|TikTok|Telegram/i.test(ua) || window.TelegramWebview || window.TelegramWebviewProxy) {
+    var W = {
+      en: ["Google sign-in does not work inside this app. Use email below, or open the site in your browser.", "Open in Chrome", "Tap the menu (⋯) at the top and choose “Open in browser”."],
+      ru: ["Внутри этого приложения вход через Google не работает. Войдите по email ниже или откройте сайт в обычном браузере.", "Открыть в Chrome", "Нажмите меню (⋯) вверху и выберите «Открыть в браузере»."],
+      uz: ["Bu ilova ichida Google orqali kirish ishlamaydi. Quyida email bilan kiring yoki saytni oddiy brauzerda oching.", "Chrome’da ochish", "Yuqoridagi menyuni (⋯) bosib, “Brauzerda ochish”ni tanlang."]
+    }[lang];
+    var note = d.createElement("p");
+    note.className = "acc-hint"; note.id = "acc-inapp";
+    note.textContent = W[0] + " " + (android ? "" : W[2]);
+    if (android) {
+      var go = d.createElement("a");
+      go.href = "intent://" + location.host + location.pathname + location.search + "#Intent;scheme=https;package=com.android.chrome;end";
+      go.textContent = W[1]; note.appendChild(go);
+    }
+    $("acc-google").insertAdjacentElement("afterend", note);
+  }
   $("acc-forgot").addEventListener("click", function () {
     var a = api(), email = $("acc-email").value.trim();
     if (!email) { msg(t("needEmail")); $("acc-email").focus(); return; }
@@ -95,7 +113,11 @@
     if ((m = id.match(/^sat-math-(\d+)$/))) return "SAT Math " + m[1];
     if ((m = id.match(/^sat-rw-(\d+)$/))) return "SAT Reading and Writing " + m[1];
     if ((m = id.match(/^ielts-full-(\d+)$/))) return "IELTS full test " + m[1];
+    if ((m = id.match(/^ielts-reading-full-(\d+)$/))) return "IELTS Reading test " + m[1];
     if ((m = id.match(/^ielts-reading-(\d+)$/))) return "IELTS Reading " + m[1];
+    if ((m = id.match(/^ielts-listening-(\d+)$/))) return "IELTS Listening test " + m[1];
+    if ((m = id.match(/^csca-(physics|chemistry)-(\d+)(-zh)?$/))) return "CSCA " + (m[1] === "physics" ? "Physics " : "Chemistry ") + m[2] + (m[3] ? " (中文)" : "");
+    if ((m = id.match(/^csca-stem-chinese-(\d+)$/))) return "CSCA STEM Chinese " + m[1];
     if ((m = id.match(/^csca-math-(\d+)-zh$/))) return "CSCA Math " + m[1] + " (中文)";
     if ((m = id.match(/^csca-math-(\d+)$/))) return "CSCA Math " + m[1];
     if ((m = id.match(/^hsk4-mock-(\d+)$/))) return "HSK 4 mock " + m[1];
@@ -111,6 +133,10 @@
     if (scaled && /^ielts/.test(id)) return "Band " + v;
     return fmt(v, total, scaled);
   }
+  function tries(n) {
+    if (lang === "ru") return n % 10 === 1 && n % 100 !== 11 ? "попытка" : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? "попытки" : "попыток";
+    return lang === "en" && n === 1 ? "try" : t("tries");
+  }
   function render() {
     var res = {}, hist = [];
     try { res = JSON.parse(localStorage.getItem("navoprep:results")) || {}; hist = JSON.parse(localStorage.getItem("navoprep:history")) || []; } catch (e) {}
@@ -118,7 +144,7 @@
     $("prog-best").innerHTML = ids.length ? ids.map(function (id) {
       var r = res[id];
       return '<a class="prog-card" href="' + link(id) + '"><span>' + esc(name(id)) + "</span><b>" + esc(scoreOf(id, r.best, r.total, r.scaled)) + "</b><span>" +
-        t("best") + " &middot; " + (r.tries || 1) + " " + t("tries") + (r.date ? " &middot; " + esc(r.date) : "") + "</span></a>";
+        t("best") + " &middot; " + (r.tries || 1) + " " + tries(r.tries || 1) + (r.date ? " &middot; " + esc(r.date) : "") + "</span></a>";
     }).join("") : '<p class="prog-empty">' + t("empty") + "</p>";
     $("prog-hist").innerHTML = hist.length ? '<table class="prog-table"><thead><tr><th>' + t("test") + "</th><th>" + t("score") + "</th><th>" + t("date") + "</th></tr></thead><tbody>" +
       hist.slice(0, 100).map(function (h) {

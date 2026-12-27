@@ -103,7 +103,7 @@
     },
     /* Remove the button and close the panel, for parts of a test without a calculator. */
     detach: function () {
-      if (btn) btn.hidden = true;
+      if (btn && btn.parentNode) btn.parentNode.removeChild(btn);
       hide();
     }
   };

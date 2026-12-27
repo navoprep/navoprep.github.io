@@ -126,7 +126,8 @@
     titleEl.textContent = m.title;
     struck[i] = struck[i] || m.questions.map(function () { return []; });
     var isMath = test.sections[m.section].name === "Math";
-    if (window.NavoCalc) window.NavoCalc.attach(bar);
+    /* as on the real SAT: the calculator is there in Math only */
+    if (window.NavoCalc) { if (isMath) window.NavoCalc.attach(bar); else window.NavoCalc.detach(); }
     var html = '<div class="bb">';
     if (isMath) {
       html += '<details class="refsheet"><summary>Math reference sheet</summary><ul>' +

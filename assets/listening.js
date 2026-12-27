@@ -1,6 +1,6 @@
 /* NavoPrep exam-style IELTS Listening test.
-   One continuous recording for the whole test (read aloud by the browser's English voices, with a
-   narrator and reading pauses as in the real exam), one part on screen at a time, question navigation
+   One continuous recording for the whole test (an MP3 file, with a narrator and reading pauses as in
+   the real exam; the browser's English voices read the same script if the file does not load), one part on screen at a time, question navigation
    at the bottom, marking and band score at the end. */
 (function () {
   "use strict";
@@ -63,7 +63,7 @@
     $("lx-parts").addEventListener("change", onAnswer);
     $("lx-prev").onclick = function () { show(current - 1); };
     $("lx-next").onclick = function () { show(current + 1); };
-    navHtml(); show(0); prepareAudio();
+    navHtml(); show(0); if (data.audio) prepareFile(); else prepareAudio();
   }
   function groupHtml(g) {
     var instr = String(g.instr || ""), plan = "", m = instr.match(/<div class='ix-chart'>([\s\S]*)<\/div>/);
@@ -190,6 +190,40 @@
     $("lx-vol").oninput = function () { vol = Number(this.value); };
     $("lx-speed").onclick = function () { var sp = [1, 1.25, 1.5, 0.75], k = (sp.indexOf(rate) + 1) % sp.length; rate = sp[k]; this.textContent = rate + "x"; if (playing) { stop(); play(); } };
     tick();
+  }
+  /* The whole test as one MP3. data.audio.cues: [start, part, label, length of the pause] */
+  function prepareFile() {
+    var A = data.audio, a = new Audio(), speechStop = stop, waiting = false;
+    a.preload = "metadata"; a.src = A.src;
+    function icon(on) { $("lx-play").innerHTML = on ? "&#10074;&#10074;" : "&#9654;"; $("lx-play").setAttribute("aria-label", on ? "Pause" : "Play"); }
+    function now() {
+      var t = a.currentTime, len = a.duration || A.len, cue = A.cues[0];
+      $("lx-t").textContent = fmt(t); $("lx-tt").textContent = fmt(len); $("lx-fill").style.width = (100 * t / len) + "%";
+      if (!playing) return;
+      A.cues.forEach(function (c) { if (c[0] <= t) cue = c; });
+      if (cue[1] !== startedPart) { startedPart = cue[1]; show(cue[1]); }
+      $("lx-now").textContent = waiting ? "Loading the recording..." : cue[2] && t < cue[0] + cue[3] ? cue[2] + ": " + fmt(cue[0] + cue[3] - t) : data.parts[cue[1]].title;
+    }
+    function broken() {
+      if (!a) return;
+      var was = playing; a.onerror = null; a = null; stop = speechStop; playing = false; startedPart = -1; icon(false);
+      prepareAudio(); if (was) play();
+    }
+    stop = function () { playing = false; a.pause(); icon(false); };
+    a.onerror = broken;
+    a.ontimeupdate = a.onloadedmetadata = function () { if (a) now(); };
+    a.onwaiting = function () { waiting = true; if (a) now(); };
+    a.onplaying = function () { waiting = false; if (a) now(); };
+    a.onended = function () { stop(); $("lx-now").textContent = "The recording has finished. Check your answers, then press Check answers."; };
+    $("lx-play").onclick = function () {
+      if (playing) { stop(); $("lx-now").textContent = "Paused"; return; }
+      playing = true; waiting = a.readyState < 3; icon(true); a.playbackRate = rate; now();
+      var p = a.play(); if (p) p.catch(function (e) { if (a && e.name !== "AbortError" && !a.error) { stop(); $("lx-now").textContent = "Press play again to start the recording."; } });
+    };
+    $("lx-bar").onclick = function (e) { var r = this.getBoundingClientRect(); a.currentTime = (e.clientX - r.left) / r.width * (a.duration || A.len); now(); };
+    $("lx-vol").oninput = function () { a.volume = Number(this.value); };
+    $("lx-speed").onclick = function () { var sp = [1, 1.25, 1.5, 0.75]; rate = sp[(sp.indexOf(rate) + 1) % sp.length]; this.textContent = rate + "x"; a.playbackRate = rate; };
+    now();
   }
   function elapsed() { if (pos >= items.length) return total; var e = cum[pos]; if (playing) e += Math.min(items[pos].base, (Date.now() - itemStart) / 1000 * (items[pos].pause !== undefined ? 1 : rate)); return e; }
   function tick() {

@@ -1,5 +1,5 @@
 {"title": "Math: Module 1", "minutes": 35, "questions": [
-{"type": "mc", "stem": "If 4x + 9 = 37, what is the value of x?", "options": ["7", "9", "11.5", "28"], "answer": 0, "explain": "Subtract 9 from both sides: 4x = 28. Then divide by 4: x = 7. Choice D is the value of 4x."},
+{"type": "mc", "stem": "If 6x + 5 = 53, what is the value of x?", "options": ["8", "9", "48", "58"], "answer": 0, "explain": "Subtract 5 from both sides: 6x = 48. Then divide by 6: x = 8. Choice C is the value of 6x."},
 {"type": "mc", "stem": "A printer prints 18 pages per minute. At this rate, how many minutes will it take the printer to print 315 pages?", "options": ["15", "17.5", "18", "297"], "answer": 1, "explain": "315 ÷ 18 = 17.5, so the printer needs 17.5 minutes. Choice D is 315 − 18."},
 {"type": "input", "stem": "The total cost y, in dollars, of renting a kayak for x hours is given by the equation y = 12x + 30. What is the total cost, in dollars, of renting a kayak for 4 hours?", "answer": ["78"], "explain": "y = 12(4) + 30 = 48 + 30 = 78."},
 {"type": "mc", "stem": "Which expression is equivalent to 3x(x − 4) + 5x?", "options": ["3x<sup>2</sup> − 17x", "3x<sup>2</sup> + 5x − 12", "3x<sup>2</sup> − 7x", "8x<sup>2</sup> − 12x"], "answer": 2, "explain": "3x(x − 4) = 3x<sup>2</sup> − 12x. Adding 5x gives 3x<sup>2</sup> − 7x."},
