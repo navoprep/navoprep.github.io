@@ -344,7 +344,7 @@
     toBase64(wav).then(function (b64) {
       showResult(A.loading("The AI is listening to your answer and marking it. This usually takes 15 to 60 seconds."));
       var qs = "?part=" + part() + "&q=" + encodeURIComponent(questionText()) + "&lang=" + encodeURIComponent(langSel ? langSel.value : "en");
-      return A.post("/speaking" + qs, b64, "text/plain", 120000);
+      return A.post("/speaking" + qs, b64, "text/plain", 240000);
     }).then(function (r) {
       A.countUse();
       renderResult(r);

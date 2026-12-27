@@ -1,118 +1,641 @@
-{"name": "Listening", "kind": "listening", "minutes": 40, "note": "Four parts, 40 questions. Each recording plays once.", "parts": [
-{"title": "Part 1", "intro": "You will hear a man phoning a car hire company to book a car.", "names": {"F1": "Kate", "M1": "James"},
-"script": [
-["F1", "Good morning, Swift Car Hire, Kate speaking."],
-["M1", "Hello. I'd like to hire a car for a few days next month, please."],
-["F1", "Certainly. Where would you like to pick it up? We have branches in the city centre and at the airport."],
-["M1", "The city centre would be easiest, I think."],
-["F1", "And when do you need it?"],
-["M1", "From Sunday the fourteenth."],
-["F1", "Ah, I'm afraid the city centre branch is closed on Sundays. You could collect the car there on the Saturday afternoon, but you'd have to pay for the extra day. The airport branch, though, is open every day."],
-["M1", "The airport's fine, actually. It's only twenty minutes on the train. So, Sunday."],
-["F1", "Lovely. And how long will you need it for?"],
-["M1", "We're coming back on the Friday, so five days."],
-["F1", "Five days. What kind of car are you looking for?"],
-["M1", "Well, I was going to get one of the small ones to save money, but there are four of us, plus the dog, and a lot of luggage. So probably something bigger."],
-["F1", "Then I'd suggest an estate car. It has a much bigger boot, and the back seats fold down."],
-["M1", "An estate sounds perfect. How much is that?"],
-["F1", "The small cars are thirty-eight pounds a day, the estates are forty-two, and if you want an automatic, it's forty-nine."],
-["M1", "I'm happy with a manual, so forty-two a day."],
-["F1", "Do you need any extras? We can provide satellite navigation, a roof box or child seats."],
-["M1", "We'll use our phones for directions. But my youngest is only three, so we'll need a child seat."],
-["F1", "A child seat. There's no charge for that. Will anyone else be driving?"],
-["M1", "Yes, my wife will share the driving."],
-["F1", "That's eight pounds a day extra for an additional driver, and I'll need her details when you collect the car."],
-["M1", "OK. What about fuel?"],
-["F1", "The car will have a full tank when you pick it up, and you need to bring it back with a full tank too. If you don't, we charge for the fuel, and it's much more expensive than filling up yourself."],
-["M1", "Understood. Can I book it now?"],
-["F1", "Of course. Could I have your name?"],
-["M1", "James Pritchard. That's P, R, I, T, C, H, A, R, D."],
-["F1", "P, R, I, T, C, H, A, R, D. And you have a full driving licence?"],
-["M1", "Yes. Actually, it's a Canadian licence. I moved here from Canada eighteen months ago. Is that a problem?"],
-["F1", "Not at all. We accept licences from most countries, including Canada, as long as you've held it for at least two years. How long have you been driving?"],
-["M1", "About fifteen years."],
-["F1", "That's fine, then. Please bring the licence and your passport when you collect the car."]
-],
-"groups": [
-{"type": "gap", "label": "Form completion", "head": "Questions 1–10", "instr": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
-"html": "<h4>Swift Car Hire: booking form</h4><p><i>Example: number of passengers: 4</i></p><p>Pick-up branch: {{1}}</p><p>Pick-up day: {{2}}</p><p>Number of days: {{3}}</p><p>Type of car: {{4}}</p><p>Price per day: £{{5}}</p><p>Free extra: a child {{6}}</p><p>Additional driver: the customer's {{7}}</p><p>Return the car with a full {{8}}</p><p>Name: James {{9}}</p><p>Driving licence from: {{10}}</p>",
-"answers": {"1": ["airport"], "2": ["Sunday"], "3": ["5", "five"], "4": ["estate"], "5": ["42", "forty-two"], "6": ["seat"], "7": ["wife"], "8": ["tank"], "9": ["Pritchard"], "10": ["Canada"]}}
-]},
-{"title": "Part 2", "intro": "You will hear an accommodation officer talking to new students about university halls of residence.", "names": {"F2": "Accommodation officer"},
-"script": [
-["F2", "Hello, everyone, and welcome to the university. I'm Ruth Mensah from the Accommodation Office, and I'm going to give you some information about living in our halls of residence."],
-["F2", "First, how rooms are allocated. Some people think it's done by lottery, or that we put students from the same course together. In fact, it's very simple: rooms are offered in the order in which applications were received. That's why it's so important to apply as early as possible."],
-["F2", "Every room in our halls has a bed, a desk, a wardrobe and shelves. Not every room has its own bathroom, though; about half of them share bathrooms between four or five students. Kitchens are shared as well, so you won't find a fridge in your room. What every single room does include is a high-speed internet connection, and that's included in the rent."],
-["F2", "When you arrive, there are several things you'll need to do. You'll collect your key from reception and sign your contract, of course. But there's one thing that every resident must do in their first week, and that's attend a fire safety talk. It only lasts half an hour, but it's a legal requirement, and anyone who doesn't attend will receive a warning."],
-["F2", "Many of you will want friends or family to visit. You're welcome to have guests, and they can stay overnight for up to three nights at a time. But every guest must be signed in at reception when they arrive, for safety reasons."],
-["F2", "Something many students don't realise is that your belongings are insured while you live in halls. The cost of the insurance is included in your rent, so you don't need to arrange your own policy, although if you have very expensive items, like a top-of-the-range laptop, you should check the limits."],
-["F2", "Now, let me tell you a little about each of our halls. Cedar Court is our biggest hall, with over six hundred students, and it's right next to the main campus, so it's the closest to your lectures. Lime Tree House is our oldest building, but it was completely renovated last summer, so it now has some of the best facilities. Riverside Hall is the only hall where meals are provided: breakfast and dinner are included, which makes it popular with first-year students who haven't done much cooking. Oak Lodge is a smaller hall about fifteen minutes' walk away, and it's reserved for postgraduate students, so it's generally much quieter. And finally, Maple Building has the most expensive rooms, because they're all large studios with their own kitchen and bathroom."]
-],
-"groups": [
-{"type": "mc", "label": "Multiple choice", "head": "Questions 11–15", "instr": "Choose the correct letter, A, B or C.", "items": [
-{"n": 11, "stem": "How are rooms in the halls allocated?", "options": ["by lottery", "according to students' courses", "in the order that applications arrive"], "a": 2},
-{"n": 12, "stem": "Every room includes", "options": ["a private bathroom.", "an internet connection.", "a fridge."], "a": 1},
-{"n": 13, "stem": "What must all residents do in their first week?", "options": ["attend a talk on fire safety", "pay a deposit", "meet their hall manager"], "a": 0},
-{"n": 14, "stem": "What does the speaker say about guests?", "options": ["They must be registered at reception.", "They can stay for up to a week.", "They are not allowed during the first term."], "a": 0},
-{"n": 15, "stem": "What does the speaker say about insurance?", "options": ["Students must arrange their own.", "It is included in the rent.", "It only covers laptops."], "a": 1}]},
-{"type": "match", "label": "Matching", "head": "Questions 16–20", "instr": "What does the speaker say about each hall? Choose FIVE answers from the box and write the correct letter, A–F, next to Questions 16–20.", "options": [["A", "It is the closest to lectures."], ["B", "It has recently been renovated."], ["C", "Meals are provided."], ["D", "It is only for postgraduates."], ["E", "It is the most expensive."], ["F", "It has its own gym."]], "items": [
-{"n": 16, "stem": "Cedar Court", "a": "A"},
-{"n": 17, "stem": "Lime Tree House", "a": "B"},
-{"n": 18, "stem": "Riverside Hall", "a": "C"},
-{"n": 19, "stem": "Oak Lodge", "a": "D"},
-{"n": 20, "stem": "Maple Building", "a": "E"}]}
-]},
-{"title": "Part 3", "intro": "You will hear two geography students, Hannah and Leo, discussing a traffic survey they carried out.", "names": {"F1": "Hannah", "M1": "Leo"},
-"script": [
-["M1", "Hi, Hannah. Shall we go over the traffic survey results before we write the report?"],
-["F1", "Yes. First, I think we should explain why we chose Mill Road. It isn't the busiest road in town, after all."],
-["M1", "No, but residents have been asking the council for a pedestrian crossing there for years, and the council is about to make a decision. So our data could actually be useful to someone."],
-["F1", "Right. And the counting went better than I expected. I thought we'd get confused with so many vehicles, but the app worked really well."],
-["M1", "Except at the beginning, when we forgot to count bicycles for the first twenty minutes."],
-["F1", "True. We'll have to mention that. What surprised me most was the speed data. I expected most drivers to be going over the limit."],
-["M1", "But only about one in ten were, and most of those were only a few miles an hour over. The real problem isn't speed. It's the sheer number of vehicles, especially at school times. Between eight and nine in the morning we counted over six hundred vehicles an hour, and lots of children crossing between them."],
-["F1", "And then the interviews with pedestrians. Most people were in favour of a crossing, but the elderly people we spoke to were by far the most enthusiastic."],
-["M1", "Some of them told us they'd stopped walking to the shops because crossing the road had become too frightening."],
-["F1", "What about the shopkeepers? I thought they'd be against it, because a crossing would mean losing some parking spaces."],
-["M1", "Two of them were, but most of them thought a crossing would bring more customers on foot."],
-["F1", "OK. Let's decide how to present everything. The vehicle counts first."],
-["M1", "At the moment we've just got columns of numbers. A line graph showing the number of vehicles in each fifteen-minute period would show the peaks much more clearly."],
-["F1", "Agreed. And the speed data? We could compare it with the figures from the council's own speed camera last year."],
-["M1", "Good idea. If the two sets of figures match, our results will be more convincing."],
-["F1", "The interviews with pedestrians are quite long. Should we include all of them?"],
-["M1", "I'd put the full transcripts at the end, as an appendix, and just quote the most interesting comments in the main text."],
-["F1", "What about the photos we took of children crossing between the cars?"],
-["M1", "We'd need permission from their parents to use those, and we haven't got it. I think we'll have to leave them out."],
-["F1", "Shame, but you're right. And the map of the road?"],
-["M1", "It's fine, but it shows the whole of Mill Road, and most of it isn't relevant. Let's change it so it only shows the section near the school."]
-],
-"groups": [
-{"type": "mc", "label": "Multiple choice", "head": "Questions 21–25", "instr": "Choose the correct letter, A, B or C.", "items": [
-{"n": 21, "stem": "Why did the students choose Mill Road for their survey?", "options": ["It is the busiest road in town.", "There have been several accidents there.", "The council is considering a crossing there."], "a": 2},
-{"n": 22, "stem": "What went wrong at the start of the survey?", "options": ["The app stopped working.", "They did not count bicycles.", "They were standing in the wrong place."], "a": 1},
-{"n": 23, "stem": "What did the speed data show?", "options": ["Only a small proportion of drivers were speeding.", "Most drivers were going over the limit.", "Speeds were highest at school times."], "a": 0},
-{"n": 24, "stem": "Which group was most in favour of a crossing?", "options": ["parents", "shopkeepers", "elderly people"], "a": 2},
-{"n": 25, "stem": "What did most shopkeepers think about a crossing?", "options": ["It would reduce parking.", "It would bring more customers.", "It would make deliveries difficult."], "a": 1}]},
-{"type": "match", "label": "Matching", "head": "Questions 26–30", "instr": "What do the students decide to do with each part of their report? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.", "options": [["A", "use it in the introduction"], ["B", "show it as a graph"], ["C", "put it in an appendix"], ["D", "compare it with the council's figures"], ["E", "leave it out"], ["F", "make it cover a smaller area"], ["G", "present it in a table"]], "items": [
-{"n": 26, "stem": "the vehicle counts", "a": "B"},
-{"n": 27, "stem": "the speed data", "a": "D"},
-{"n": 28, "stem": "the interview transcripts", "a": "C"},
-{"n": 29, "stem": "the photographs of children", "a": "E"},
-{"n": 30, "stem": "the map", "a": "F"}]}
-]},
-{"title": "Part 4", "intro": "You will hear part of a lecture about the acoustics of concert halls.", "names": {"M2": "Lecturer"},
-"script": [
-["M2", "Good morning. Today I'm going to talk about architectural acoustics, and in particular about the design of concert halls. Anyone who has listened to an orchestra in a great hall knows that the building itself is part of the music. The same orchestra playing the same piece can sound rich and warm in one hall and thin and dry in another."],
-["M2", "The science of room acoustics really began in the 1890s, with a young physics lecturer at Harvard University named Wallace Sabine. The university had built a new lecture theatre in which it was almost impossible to understand what speakers were saying, and Sabine was asked to fix it. He realised that sound went on bouncing around the room for too long, so that each word overlapped with the next. Working at night, when the building was quiet, he measured how long a sound took to die away until it could no longer be heard, a measurement we now call reverberation time. He then tested the effect of different materials by bringing in hundreds of seat cushions from a nearby theatre and laying them out in different arrangements. From these experiments, he worked out a formula linking reverberation time to the size of a room and the amount of absorbing material in it, and that formula is still used today."],
-["M2", "Sabine's work showed that different uses need different reverberation times. For speech, it should be short, around one second, so that words remain clear. For orchestral music, longer is better: about two seconds is considered ideal, because it allows the notes to blend together and gives the music a sense of fullness."],
-["M2", "Sabine was soon able to apply his ideas. He advised on the design of Boston's Symphony Hall, which opened in 1900 and is still regarded as one of the finest concert halls in the world. Like the great halls of Vienna and Amsterdam, built a few decades earlier, it's what acousticians call a shoebox hall: a simple rectangular room that is tall and narrow. The shape matters, because sound reflected from the side walls reaches the listener's ears from different directions at slightly different times, and that creates a feeling of being surrounded by the music."],
-["M2", "In the twentieth century, architects began to experiment. The most influential new design was the Berlin Philharmonie, completed in 1963, in which the orchestra sits near the centre and the audience surrounds it on irregular terraces, rising up like the fields of a vineyard. This arrangement brings listeners closer to the musicians, and the terraces themselves provide reflecting surfaces. More recently, the Elbphilharmonie in Hamburg, which opened in 2017, took the idea further. Its main hall is lined with about ten thousand panels, each covered with a pattern of tiny hollows designed by a computer algorithm to scatter sound evenly."],
-["M2", "Some common beliefs about acoustics turn out to be wrong. Many people assume that a good hall must be lined with wood. In fact, thin wooden panels can vibrate and absorb the low notes, making the bass weaker, which is why many excellent halls use heavy plaster instead. Another important detail is the seating. Modern concert seats are designed to absorb roughly as much sound as a person sitting in them, so that a rehearsal in an empty hall sounds much the same as a concert in a full one."],
-["M2", "Not every hall has been a success. London's Royal Albert Hall, opened in 1871, had such a strong echo that people joked it was the only place where a composer could hear his work performed twice. The problem was finally reduced in 1969, when large fibreglass discs, known to audiences as mushrooms, were hung from the ceiling to scatter the sound."]
-],
-"groups": [
-{"type": "gap", "label": "Note completion", "head": "Questions 31–40", "instr": "Complete the notes below. Write ONE WORD ONLY for each answer.",
-"html": "<h4>Concert hall acoustics</h4><p><b>Wallace Sabine</b></p><ul><li>measured how long a sound took to die away, now called {{31}} time</li><li>tested materials using cushions from a {{32}}</li></ul><p><b>Ideal times</b></p><ul><li>speech: about one second</li><li>orchestral music: about two {{33}}</li></ul><p><b>Types of hall</b></p><ul><li>shoebox halls are tall and {{34}}</li><li>sound reflected from the {{35}} walls makes listeners feel surrounded</li><li>Berlin: the audience sits on terraces like a {{36}}</li><li>Hamburg: the panels were designed by a computer {{37}}</li></ul><p><b>Materials</b></p><ul><li>thin wood absorbs low notes, so many halls use heavy {{38}}</li><li>each seat absorbs about as much sound as a {{39}}</li></ul><p><b>The Royal Albert Hall</b></p><ul><li>since 1969, fibreglass discs called {{40}} have reduced the echo</li></ul>",
-"answers": {"31": ["reverberation"], "32": ["theatre", "theater"], "33": ["seconds"], "34": ["narrow"], "35": ["side"], "36": ["vineyard"], "37": ["algorithm"], "38": ["plaster"], "39": ["person"], "40": ["mushrooms"]}}
-]}
-]}
+{
+ "name": "Listening",
+ "kind": "listening",
+ "minutes": 40,
+ "note": "Four parts, 40 questions. Each recording plays once.",
+ "parts": [
+  {
+   "title": "Part 1",
+   "intro": "You will hear a man phoning a car hire company to book a car.",
+   "names": {
+    "F1": "Kate",
+    "M1": "James"
+   },
+   "script": [
+    [
+     "F1",
+     "Good morning, Swift Car Hire, Kate speaking."
+    ],
+    [
+     "M1",
+     "Hello. I'd like to hire a car for a few days next month, please."
+    ],
+    [
+     "F1",
+     "Certainly. Where would you like to pick it up? We have branches in the city centre and at the airport."
+    ],
+    [
+     "M1",
+     "The city centre would be easiest, I think."
+    ],
+    [
+     "F1",
+     "And when do you need it?"
+    ],
+    [
+     "M1",
+     "From Sunday the fourteenth."
+    ],
+    [
+     "F1",
+     "Ah, I'm afraid the city centre branch is closed on Sundays. You could collect the car there on the Saturday afternoon, but you'd have to pay for the extra day. The airport branch, though, is open every day."
+    ],
+    [
+     "M1",
+     "The airport's fine, actually. It's only twenty minutes on the train. So, Sunday."
+    ],
+    [
+     "F1",
+     "Lovely. And how long will you need it for?"
+    ],
+    [
+     "M1",
+     "We're coming back on the Friday, so five days."
+    ],
+    [
+     "F1",
+     "Five days. What kind of car are you looking for?"
+    ],
+    [
+     "M1",
+     "Well, I was going to get one of the small ones to save money, but there are four of us, plus the dog, and a lot of luggage. So probably something bigger."
+    ],
+    [
+     "F1",
+     "Then I'd suggest an estate car. It has a much bigger boot, and the back seats fold down."
+    ],
+    [
+     "M1",
+     "An estate sounds perfect. How much is that?"
+    ],
+    [
+     "F1",
+     "The small cars are thirty-eight pounds a day, the estates are forty-two, and if you want an automatic, it's forty-nine."
+    ],
+    [
+     "M1",
+     "I'm happy with a manual, so forty-two a day."
+    ],
+    [
+     "F1",
+     "Do you need any extras? We can provide satellite navigation, a roof box or child seats."
+    ],
+    [
+     "M1",
+     "We'll use our phones for directions. But my youngest is only three, so we'll need a child seat."
+    ],
+    [
+     "F1",
+     "A child seat. There's no charge for that. Will anyone else be driving?"
+    ],
+    [
+     "M1",
+     "Yes, my wife will share the driving."
+    ],
+    [
+     "F1",
+     "That's eight pounds a day extra for an additional driver, and I'll need her details when you collect the car."
+    ],
+    [
+     "M1",
+     "OK. What about fuel?"
+    ],
+    [
+     "F1",
+     "The car will have a full tank when you pick it up, and you need to bring it back with a full tank too. If you don't, we charge for the fuel, and it's much more expensive than filling up yourself."
+    ],
+    [
+     "M1",
+     "Understood. Can I book it now?"
+    ],
+    [
+     "F1",
+     "Of course. Could I have your name?"
+    ],
+    [
+     "M1",
+     "James Pritchard. That's P, R, I, T, C, H, A, R, D."
+    ],
+    [
+     "F1",
+     "P, R, I, T, C, H, A, R, D. And you have a full driving licence?"
+    ],
+    [
+     "M1",
+     "Yes. Actually, it's a Canadian licence. I moved here from Canada eighteen months ago. Is that a problem?"
+    ],
+    [
+     "F1",
+     "Not at all. We accept licences from most countries, including Canada, as long as you've held it for at least two years. How long have you been driving?"
+    ],
+    [
+     "M1",
+     "About fifteen years."
+    ],
+    [
+     "F1",
+     "That's fine, then. Please bring the licence and your passport when you collect the car."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "gap",
+     "label": "Form completion",
+     "head": "Questions 1–10",
+     "instr": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "html": "<h4>Swift Car Hire: booking form</h4><p><i>Example: number of passengers: 4</i></p><p>Pick-up branch: {{1}}</p><p>Pick-up day: {{2}}</p><p>Number of days: {{3}}</p><p>Type of car: {{4}}</p><p>Price per day: £{{5}}</p><p>Free extra: a child {{6}}</p><p>Additional driver: the customer's {{7}}</p><p>Return the car with a full {{8}}</p><p>Name: James {{9}}</p><p>Driving licence from: {{10}}</p>",
+     "answers": {
+      "1": [
+       "airport"
+      ],
+      "2": [
+       "Sunday"
+      ],
+      "3": [
+       "5",
+       "five"
+      ],
+      "4": [
+       "estate"
+      ],
+      "5": [
+       "42",
+       "forty-two"
+      ],
+      "6": [
+       "seat"
+      ],
+      "7": [
+       "wife"
+      ],
+      "8": [
+       "tank"
+      ],
+      "9": [
+       "Pritchard"
+      ],
+      "10": [
+       "Canada"
+      ]
+     }
+    }
+   ],
+   "audio": "../assets/audio/ielts-full-8/1.mp3"
+  },
+  {
+   "title": "Part 2",
+   "intro": "You will hear an accommodation officer talking to new students about university halls of residence.",
+   "names": {
+    "F2": "Accommodation officer"
+   },
+   "script": [
+    [
+     "F2",
+     "Hello, everyone, and welcome to the university. I'm Ruth Mensah from the Accommodation Office, and I'm going to give you some information about living in our halls of residence."
+    ],
+    [
+     "F2",
+     "First, how rooms are allocated. Some people think it's done by lottery, or that we put students from the same course together. In fact, it's very simple: rooms are offered in the order in which applications were received. That's why it's so important to apply as early as possible."
+    ],
+    [
+     "F2",
+     "Every room in our halls has a bed, a desk, a wardrobe and shelves. Not every room has its own bathroom, though; about half of them share bathrooms between four or five students. Kitchens are shared as well, so you won't find a fridge in your room. What every single room does include is a high-speed internet connection, and that's included in the rent."
+    ],
+    [
+     "F2",
+     "When you arrive, there are several things you'll need to do. You'll collect your key from reception and sign your contract, of course. But there's one thing that every resident must do in their first week, and that's attend a fire safety talk. It only lasts half an hour, but it's a legal requirement, and anyone who doesn't attend will receive a warning."
+    ],
+    [
+     "F2",
+     "Many of you will want friends or family to visit. You're welcome to have guests, and they can stay overnight for up to three nights at a time. But every guest must be signed in at reception when they arrive, for safety reasons."
+    ],
+    [
+     "F2",
+     "Something many students don't realise is that your belongings are insured while you live in halls. The cost of the insurance is included in your rent, so you don't need to arrange your own policy, although if you have very expensive items, like a top-of-the-range laptop, you should check the limits."
+    ],
+    [
+     "F2",
+     "Now, let me tell you a little about each of our halls. Cedar Court is our biggest hall, with over six hundred students, and it's right next to the main campus, so it's the closest to your lectures. Lime Tree House is our oldest building, but it was completely renovated last summer, so it now has some of the best facilities. Riverside Hall is the only hall where meals are provided: breakfast and dinner are included, which makes it popular with first-year students who haven't done much cooking. Oak Lodge is a smaller hall about fifteen minutes' walk away, and it's reserved for postgraduate students, so it's generally much quieter. And finally, Maple Building has the most expensive rooms, because they're all large studios with their own kitchen and bathroom."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "mc",
+     "label": "Multiple choice",
+     "head": "Questions 11–15",
+     "instr": "Choose the correct letter, A, B or C.",
+     "items": [
+      {
+       "n": 11,
+       "stem": "How are rooms in the halls allocated?",
+       "options": [
+        "by lottery",
+        "according to students' courses",
+        "in the order that applications arrive"
+       ],
+       "a": 2
+      },
+      {
+       "n": 12,
+       "stem": "Every room includes",
+       "options": [
+        "a private bathroom.",
+        "an internet connection.",
+        "a fridge."
+       ],
+       "a": 1
+      },
+      {
+       "n": 13,
+       "stem": "What must all residents do in their first week?",
+       "options": [
+        "attend a talk on fire safety",
+        "pay a deposit",
+        "meet their hall manager"
+       ],
+       "a": 0
+      },
+      {
+       "n": 14,
+       "stem": "What does the speaker say about guests?",
+       "options": [
+        "They must be registered at reception.",
+        "They can stay for up to a week.",
+        "They are not allowed during the first term."
+       ],
+       "a": 0
+      },
+      {
+       "n": 15,
+       "stem": "What does the speaker say about insurance?",
+       "options": [
+        "Students must arrange their own.",
+        "It is included in the rent.",
+        "It only covers laptops."
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "label": "Matching",
+     "head": "Questions 16–20",
+     "instr": "What does the speaker say about each hall? Choose FIVE answers from the box and write the correct letter, A–F, next to Questions 16–20.",
+     "options": [
+      [
+       "A",
+       "It is the closest to lectures."
+      ],
+      [
+       "B",
+       "It has recently been renovated."
+      ],
+      [
+       "C",
+       "Meals are provided."
+      ],
+      [
+       "D",
+       "It is only for postgraduates."
+      ],
+      [
+       "E",
+       "It is the most expensive."
+      ],
+      [
+       "F",
+       "It has its own gym."
+      ]
+     ],
+     "items": [
+      {
+       "n": 16,
+       "stem": "Cedar Court",
+       "a": "A"
+      },
+      {
+       "n": 17,
+       "stem": "Lime Tree House",
+       "a": "B"
+      },
+      {
+       "n": 18,
+       "stem": "Riverside Hall",
+       "a": "C"
+      },
+      {
+       "n": 19,
+       "stem": "Oak Lodge",
+       "a": "D"
+      },
+      {
+       "n": 20,
+       "stem": "Maple Building",
+       "a": "E"
+      }
+     ]
+    }
+   ],
+   "audio": "../assets/audio/ielts-full-8/2.mp3"
+  },
+  {
+   "title": "Part 3",
+   "intro": "You will hear two geography students, Hannah and Leo, discussing a traffic survey they carried out.",
+   "names": {
+    "F1": "Hannah",
+    "M1": "Leo"
+   },
+   "script": [
+    [
+     "M1",
+     "Hi, Hannah. Shall we go over the traffic survey results before we write the report?"
+    ],
+    [
+     "F1",
+     "Yes. First, I think we should explain why we chose Mill Road. It isn't the busiest road in town, after all."
+    ],
+    [
+     "M1",
+     "No, but residents have been asking the council for a pedestrian crossing there for years, and the council is about to make a decision. So our data could actually be useful to someone."
+    ],
+    [
+     "F1",
+     "Right. And the counting went better than I expected. I thought we'd get confused with so many vehicles, but the app worked really well."
+    ],
+    [
+     "M1",
+     "Except at the beginning, when we forgot to count bicycles for the first twenty minutes."
+    ],
+    [
+     "F1",
+     "True. We'll have to mention that. What surprised me most was the speed data. I expected most drivers to be going over the limit."
+    ],
+    [
+     "M1",
+     "But only about one in ten were, and most of those were only a few miles an hour over. The real problem isn't speed. It's the sheer number of vehicles, especially at school times. Between eight and nine in the morning we counted over six hundred vehicles an hour, and lots of children crossing between them."
+    ],
+    [
+     "F1",
+     "And then the interviews with pedestrians. Most people were in favour of a crossing, but the elderly people we spoke to were by far the most enthusiastic."
+    ],
+    [
+     "M1",
+     "Some of them told us they'd stopped walking to the shops because crossing the road had become too frightening."
+    ],
+    [
+     "F1",
+     "What about the shopkeepers? I thought they'd be against it, because a crossing would mean losing some parking spaces."
+    ],
+    [
+     "M1",
+     "Two of them were, but most of them thought a crossing would bring more customers on foot."
+    ],
+    [
+     "F1",
+     "OK. Let's decide how to present everything. The vehicle counts first."
+    ],
+    [
+     "M1",
+     "At the moment we've just got columns of numbers. A line graph showing the number of vehicles in each fifteen-minute period would show the peaks much more clearly."
+    ],
+    [
+     "F1",
+     "Agreed. And the speed data? We could compare it with the figures from the council's own speed camera last year."
+    ],
+    [
+     "M1",
+     "Good idea. If the two sets of figures match, our results will be more convincing."
+    ],
+    [
+     "F1",
+     "The interviews with pedestrians are quite long. Should we include all of them?"
+    ],
+    [
+     "M1",
+     "I'd put the full transcripts at the end, as an appendix, and just quote the most interesting comments in the main text."
+    ],
+    [
+     "F1",
+     "What about the photos we took of children crossing between the cars?"
+    ],
+    [
+     "M1",
+     "We'd need permission from their parents to use those, and we haven't got it. I think we'll have to leave them out."
+    ],
+    [
+     "F1",
+     "Shame, but you're right. And the map of the road?"
+    ],
+    [
+     "M1",
+     "It's fine, but it shows the whole of Mill Road, and most of it isn't relevant. Let's change it so it only shows the section near the school."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "mc",
+     "label": "Multiple choice",
+     "head": "Questions 21–25",
+     "instr": "Choose the correct letter, A, B or C.",
+     "items": [
+      {
+       "n": 21,
+       "stem": "Why did the students choose Mill Road for their survey?",
+       "options": [
+        "It is the busiest road in town.",
+        "There have been several accidents there.",
+        "The council is considering a crossing there."
+       ],
+       "a": 2
+      },
+      {
+       "n": 22,
+       "stem": "What went wrong at the start of the survey?",
+       "options": [
+        "The app stopped working.",
+        "They did not count bicycles.",
+        "They were standing in the wrong place."
+       ],
+       "a": 1
+      },
+      {
+       "n": 23,
+       "stem": "What did the speed data show?",
+       "options": [
+        "Only a small proportion of drivers were speeding.",
+        "Most drivers were going over the limit.",
+        "Speeds were highest at school times."
+       ],
+       "a": 0
+      },
+      {
+       "n": 24,
+       "stem": "Which group was most in favour of a crossing?",
+       "options": [
+        "parents",
+        "shopkeepers",
+        "elderly people"
+       ],
+       "a": 2
+      },
+      {
+       "n": 25,
+       "stem": "What did most shopkeepers think about a crossing?",
+       "options": [
+        "It would reduce parking.",
+        "It would bring more customers.",
+        "It would make deliveries difficult."
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "label": "Matching",
+     "head": "Questions 26–30",
+     "instr": "What do the students decide to do with each part of their report? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+     "options": [
+      [
+       "A",
+       "use it in the introduction"
+      ],
+      [
+       "B",
+       "show it as a graph"
+      ],
+      [
+       "C",
+       "put it in an appendix"
+      ],
+      [
+       "D",
+       "compare it with the council's figures"
+      ],
+      [
+       "E",
+       "leave it out"
+      ],
+      [
+       "F",
+       "make it cover a smaller area"
+      ],
+      [
+       "G",
+       "present it in a table"
+      ]
+     ],
+     "items": [
+      {
+       "n": 26,
+       "stem": "the vehicle counts",
+       "a": "B"
+      },
+      {
+       "n": 27,
+       "stem": "the speed data",
+       "a": "D"
+      },
+      {
+       "n": 28,
+       "stem": "the interview transcripts",
+       "a": "C"
+      },
+      {
+       "n": 29,
+       "stem": "the photographs of children",
+       "a": "E"
+      },
+      {
+       "n": 30,
+       "stem": "the map",
+       "a": "F"
+      }
+     ]
+    }
+   ],
+   "audio": "../assets/audio/ielts-full-8/3.mp3"
+  },
+  {
+   "title": "Part 4",
+   "intro": "You will hear part of a lecture about the acoustics of concert halls.",
+   "names": {
+    "M2": "Lecturer"
+   },
+   "script": [
+    [
+     "M2",
+     "Good morning. Today I'm going to talk about architectural acoustics, and in particular about the design of concert halls. Anyone who has listened to an orchestra in a great hall knows that the building itself is part of the music. The same orchestra playing the same piece can sound rich and warm in one hall and thin and dry in another."
+    ],
+    [
+     "M2",
+     "The science of room acoustics really began in the 1890s, with a young physics lecturer at Harvard University named Wallace Sabine. The university had built a new lecture theatre in which it was almost impossible to understand what speakers were saying, and Sabine was asked to fix it. He realised that sound went on bouncing around the room for too long, so that each word overlapped with the next. Working at night, when the building was quiet, he measured how long a sound took to die away until it could no longer be heard, a measurement we now call reverberation time. He then tested the effect of different materials by bringing in hundreds of seat cushions from a nearby theatre and laying them out in different arrangements. From these experiments, he worked out a formula linking reverberation time to the size of a room and the amount of absorbing material in it, and that formula is still used today."
+    ],
+    [
+     "M2",
+     "Sabine's work showed that different uses need different reverberation times. For speech, it should be short, around one second, so that words remain clear. For orchestral music, longer is better: about two seconds is considered ideal, because it allows the notes to blend together and gives the music a sense of fullness."
+    ],
+    [
+     "M2",
+     "Sabine was soon able to apply his ideas. He advised on the design of Boston's Symphony Hall, which opened in 1900 and is still regarded as one of the finest concert halls in the world. Like the great halls of Vienna and Amsterdam, built a few decades earlier, it's what acousticians call a shoebox hall: a simple rectangular room that is tall and narrow. The shape matters, because sound reflected from the side walls reaches the listener's ears from different directions at slightly different times, and that creates a feeling of being surrounded by the music."
+    ],
+    [
+     "M2",
+     "In the twentieth century, architects began to experiment. The most influential new design was the Berlin Philharmonie, completed in 1963, in which the orchestra sits near the centre and the audience surrounds it on irregular terraces, rising up like the fields of a vineyard. This arrangement brings listeners closer to the musicians, and the terraces themselves provide reflecting surfaces. More recently, the Elbphilharmonie in Hamburg, which opened in 2017, took the idea further. Its main hall is lined with about ten thousand panels, each covered with a pattern of tiny hollows designed by a computer algorithm to scatter sound evenly."
+    ],
+    [
+     "M2",
+     "Some common beliefs about acoustics turn out to be wrong. Many people assume that a good hall must be lined with wood. In fact, thin wooden panels can vibrate and absorb the low notes, making the bass weaker, which is why many excellent halls use heavy plaster instead. Another important detail is the seating. Modern concert seats are designed to absorb roughly as much sound as a person sitting in them, so that a rehearsal in an empty hall sounds much the same as a concert in a full one."
+    ],
+    [
+     "M2",
+     "Not every hall has been a success. London's Royal Albert Hall, opened in 1871, had such a strong echo that people joked it was the only place where a composer could hear his work performed twice. The problem was finally reduced in 1969, when large fibreglass discs, known to audiences as mushrooms, were hung from the ceiling to scatter the sound."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "gap",
+     "label": "Note completion",
+     "head": "Questions 31–40",
+     "instr": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "html": "<h4>Concert hall acoustics</h4><p><b>Wallace Sabine</b></p><ul><li>measured how long a sound took to die away, now called {{31}} time</li><li>tested materials using cushions from a {{32}}</li></ul><p><b>Ideal times</b></p><ul><li>speech: about one second</li><li>orchestral music: about two {{33}}</li></ul><p><b>Types of hall</b></p><ul><li>shoebox halls are tall and {{34}}</li><li>sound reflected from the {{35}} walls makes listeners feel surrounded</li><li>Berlin: the audience sits on terraces like a {{36}}</li><li>Hamburg: the panels were designed by a computer {{37}}</li></ul><p><b>Materials</b></p><ul><li>thin wood absorbs low notes, so many halls use heavy {{38}}</li><li>each seat absorbs about as much sound as a {{39}}</li></ul><p><b>The Royal Albert Hall</b></p><ul><li>since 1969, fibreglass discs called {{40}} have reduced the echo</li></ul>",
+     "answers": {
+      "31": [
+       "reverberation"
+      ],
+      "32": [
+       "theatre",
+       "theater"
+      ],
+      "33": [
+       "seconds"
+      ],
+      "34": [
+       "narrow"
+      ],
+      "35": [
+       "side"
+      ],
+      "36": [
+       "vineyard"
+      ],
+      "37": [
+       "algorithm"
+      ],
+      "38": [
+       "plaster"
+      ],
+      "39": [
+       "person"
+      ],
+      "40": [
+       "mushrooms"
+      ]
+     }
+    }
+   ],
+   "audio": "../assets/audio/ielts-full-8/4.mp3"
+  }
+ ]
+}

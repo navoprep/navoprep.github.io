@@ -1,118 +1,638 @@
-{"name": "Listening", "kind": "listening", "minutes": 40, "note": "Four parts, 40 questions. Each recording plays once.", "parts": [
-{"title": "Part 1", "intro": "You will hear a tenant phoning a letting agency to report some repairs.", "names": {"M1": "Paul", "F1": "Laura"},
-"script": [
-["M1", "Good afternoon, Harbour Lettings, Paul speaking."],
-["F1", "Hello. I'm one of your tenants, and I need to report some problems in my flat."],
-["M1", "Of course. Can I take your name first?"],
-["F1", "It's Laura Fenwick."],
-["M1", "And your address, Ms Fenwick?"],
-["F1", "Flat nine, twenty-two Grove Road. I used to be in flat six, in the same building, but I moved upstairs last year, so your records might still have the old number."],
-["M1", "Let me check. Yes, you're right, it still says flat six. I'll correct that. Flat nine. So, what's the problem?"],
-["F1", "There are a few, I'm afraid. The worst one is in the bathroom. The shower has been leaking for about a week. At first I thought it was the bath, because there's water on the floor, but it's definitely the shower."],
-["M1", "Is the water going anywhere?"],
-["F1", "That's the worrying thing. My neighbour downstairs told me yesterday that there's a brown stain on her kitchen ceiling, right underneath my bathroom. So I think the water's getting through the floor."],
-["M1", "Right, that's urgent. We don't want her ceiling to be damaged. I'll get a plumber to you as soon as possible. What else?"],
-["F1", "The heating. The radiator in the living room had a problem last month, but your engineer fixed that. Now it's the one in the bedroom. It stays completely cold, even when the heating's on full."],
-["M1", "The bedroom radiator. OK. Anything else?"],
-["F1", "Just one more small thing. The smoke alarm in the hall keeps beeping every few minutes. I think it needs a new battery, but I can't reach it, even standing on a chair."],
-["M1", "No problem. The plumber can change the battery while he's there. Now, when would be a good time for him to come?"],
-["F1", "That's the difficult part. I work full-time. Could he come on Monday?"],
-["M1", "I'm afraid our plumbers aren't working on Mondays at the moment. We have availability on Tuesday or Wednesday."],
-["F1", "I've got an important meeting on Tuesday, so I can't take any time off. What about Wednesday?"],
-["M1", "Wednesday's fine. But you'll be at work, so how would he get in?"],
-["F1", "My neighbour, the one downstairs, has a spare key. She's retired, so she's nearly always at home. The plumber could collect the key from her and give it back when he's finished."],
-["M1", "That would work. What's her name?"],
-["F1", "Mrs Delaney. That's D, E, L, A, N, E, Y. She's in flat five."],
-["M1", "D, E, L, A, N, E, Y, flat five. And what's the best way to contact you if the plumber has any questions?"],
-["F1", "It would be best to send me a text. I can't really answer phone calls at work, but I can read messages."],
-["M1", "Fine, I'll put that on the form. Is there anything else I can help you with?"],
-["F1", "Actually, yes. I've been thinking about getting a cat. Is that allowed?"],
-["M1", "It depends on the landlord. Some allow pets and some don't. You'd need to ask for written permission. If you email me, I'll pass the request on to him."],
-["F1", "Great, I'll do that this evening. Thanks very much for your help."]
-],
-"groups": [
-{"type": "gap", "label": "Form completion", "head": "Questions 1–10", "instr": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
-"html": "<h4>Harbour Lettings: repair request</h4><p><i>Example: tenant: Laura Fenwick</i></p><p>Address: Flat {{1}}, 22 Grove Road</p><h4>Problems</h4><p>The {{2}} is leaking</p><p>Water is coming through the neighbour's {{3}}</p><p>The radiator in the {{4}} does not work</p><p>The smoke alarm needs a new {{5}}</p><h4>Visit</h4><p>Day: {{6}}</p><p>The plumber will collect a {{7}} from the neighbour</p><p>Neighbour's name: Mrs {{8}}</p><p>Contact the tenant by {{9}}</p><p>The tenant will ask for permission to keep a {{10}}</p>",
-"answers": {"1": ["9", "nine"], "2": ["shower"], "3": ["ceiling"], "4": ["bedroom"], "5": ["battery"], "6": ["Wednesday"], "7": ["key"], "8": ["Delaney"], "9": ["text"], "10": ["cat"]}}
-]},
-{"title": "Part 2", "intro": "You will hear a guide talking to passengers at the start of a river boat tour.", "names": {"F2": "Guide"},
-"script": [
-["F2", "Good morning, ladies and gentlemen, and welcome aboard the Kingfisher. My name's Sophie, and I'll be your guide for the next hour and a half as we travel down the river to the harbour and back. Before we set off, a few practical points."],
-["F2", "First, safety. Life jackets are stored under every seat, and there are instructions on the card in front of you. In the unlikely event of an emergency, please follow the crew's instructions. Second, the upper deck. It's open to everyone, and it has the best views, but please hold the handrail when you go up and down the stairs, because the boat can move unexpectedly. Third, refreshments. There's a small bar at the back of the lower deck selling hot and cold drinks and snacks. We do ask you not to bring your own food on board, though."],
-["F2", "A little about the boat itself. The Kingfisher was built in 1936 as a ferry, carrying workers to the shipyards, and she stayed in that role until the shipyards closed in the 1980s. She was then rescued by a group of volunteers, who spent seven years restoring her. She's now powered by an electric motor, which is why she's so quiet, and her batteries are charged overnight."],
-["F2", "Many people ask whether we see much wildlife. The river is much cleaner than it was thirty years ago, and you'll very probably see herons and cormorants. Occasionally seals swim up from the harbour, but I can't promise anything, I'm afraid. Otters live along the river too, but they're very shy and mostly come out at night."],
-["F2", "Now, let me tell you about some of the buildings we'll pass. On your left, the large stone building with the clock tower is the old Customs House. In the nineteenth century, every ship arriving in the port had to pay taxes here on its cargo. It's now a hotel, and its restaurant has wonderful views of the river."],
-["F2", "Just after the Customs House, you'll see the old mill. It was built in the 1700s to grind corn, and it was badly damaged in the great flood of 1953, when the water rose higher than the ground-floor windows. You can still see a line on the wall showing how high the water reached."],
-["F2", "We'll then go under the iron bridge. It was designed by Isambard Kingdom Brunel, the famous Victorian engineer, although it's much less well known than his other bridges. Look up as we pass underneath and you'll see his initials on the central arch."],
-["F2", "On the right bank, you'll see a long brick warehouse. It looks as if it's always been there, but in fact it wasn't built here at all. It originally stood about a kilometre upstream, and when a new road was built in the 1990s, it was taken apart brick by brick and rebuilt on this spot."],
-["F2", "After that comes St Peter's Church, with its tall spire. The church appears in a famous painting by Turner, which now hangs in the National Gallery in London, and you'll notice that the view has hardly changed."],
-["F2", "Finally, as we approach the harbour, you'll see the castle on the hill. For three hundred years it was used as a prison, and some of the cells can still be visited. If you're interested, the castle is open every afternoon, and your boat ticket gives you a discount on entry."]
-],
-"groups": [
-{"type": "mc", "label": "Multiple choice", "head": "Questions 11–14", "instr": "Choose the correct letter, A, B or C.", "items": [
-{"n": 11, "stem": "What does the guide say about the upper deck?", "options": ["It is closed in bad weather.", "Passengers should hold the handrail on the stairs.", "Children must be with an adult."], "a": 1},
-{"n": 12, "stem": "Passengers are asked not to", "options": ["bring their own food.", "stand on the upper deck.", "take photographs."], "a": 0},
-{"n": 13, "stem": "What is special about the Kingfisher today?", "options": ["It is powered by electricity.", "It is the oldest boat on the river.", "It still carries shipyard workers."], "a": 0},
-{"n": 14, "stem": "Which animals are passengers most likely to see?", "options": ["seals", "otters", "herons"], "a": 2}]},
-{"type": "match", "label": "Matching", "head": "Questions 15–20", "instr": "What does the guide say about each of the following? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 15–20.", "options": [["A", "It was designed by a famous engineer."], ["B", "It was moved from another place."], ["C", "It was damaged in a flood."], ["D", "It is now a hotel."], ["E", "It was used as a prison."], ["F", "It appears in a famous painting."], ["G", "It has the oldest clock in the city."]], "items": [
-{"n": 15, "stem": "the Customs House", "a": "D"},
-{"n": 16, "stem": "the old mill", "a": "C"},
-{"n": 17, "stem": "the iron bridge", "a": "A"},
-{"n": 18, "stem": "the warehouse", "a": "B"},
-{"n": 19, "stem": "St Peter's Church", "a": "F"},
-{"n": 20, "stem": "the castle", "a": "E"}]}
-]},
-{"title": "Part 3", "intro": "You will hear two biology students, Amira and Ben, discussing an experiment on light and plant growth.", "names": {"F1": "Amira", "M1": "Ben"},
-"script": [
-["M1", "Hi, Amira. Have you looked at the photos from the plant experiment? The results are really clear now."],
-["F1", "Yes, I took the last measurements this morning. Before we look at them, should we check the method section? Dr Lewis said it needs to be detailed enough for someone else to repeat the experiment."],
-["M1", "OK. We used cress seeds, because they grow so fast. Basil would have been more interesting, but it takes weeks to get going."],
-["F1", "And we put them in five boxes, each with a different light: red LEDs, blue LEDs, green LEDs, ordinary white LEDs, and one box with no light at all."],
-["M1", "The thing I was worried about was temperature. LEDs don't give off much heat, but I thought the boxes might still end up at different temperatures."],
-["F1", "That's why we put a thermometer in each box. They all stayed within one degree of each other, so I don't think temperature affected the results."],
-["M1", "Good. And we gave them all exactly the same amount of water every day. We also grew a tray on the windowsill, in ordinary daylight, so that we had something to compare the boxes with."],
-["F1", "Right. Now, the results. The plants with no light at all were interesting, weren't they?"],
-["M1", "They grew very tall and thin at first, reaching for light, I suppose, and they were pale yellow. Then after about a week they collapsed and died."],
-["F1", "Under red light, the stems were the tallest of all the plants that survived. But they were weak, and some of them fell over."],
-["M1", "The blue-light plants were the opposite: short and compact, with small, very dark green leaves. Honestly, they looked the healthiest of all."],
-["F1", "And green light? I was surprised that those plants grew at all. I'd read that plants reflect green light, which is why leaves look green."],
-["M1", "So was I. But they did grow, just much more slowly than any of the others. Apparently some green light gets used deep inside the leaf, where the red and blue have already been absorbed."],
-["F1", "And the white LEDs?"],
-["M1", "Those plants looked almost exactly like the ones on the windowsill."],
-["F1", "So what would you change if we did it again?"],
-["M1", "What do you think was the biggest weakness?"],
-["F1", "For me, it was that we only had one box for each colour. If something had gone wrong in one box, we wouldn't know whether it was because of the light or something else. We should have had at least three boxes of each."],
-["M1", "I agree. And I'd measure the brightness of the lights. The blue LEDs looked brighter than the red ones to me, but we never actually checked."]
-],
-"groups": [
-{"type": "mc", "label": "Multiple choice", "head": "Questions 21–23", "instr": "Choose the correct letter, A, B or C.", "items": [
-{"n": 21, "stem": "Why did the students use cress?", "options": ["It grows quickly.", "It was cheaper than basil.", "Their tutor recommended it."], "a": 0},
-{"n": 22, "stem": "How did they make sure temperature did not affect the results?", "options": ["They kept the boxes in a cool room.", "They put a thermometer in each box.", "They used lights that produce no heat."], "a": 1},
-{"n": 23, "stem": "Why did they grow some plants on a windowsill?", "options": ["to compare them with the plants in the boxes", "because they did not have enough boxes", "to test the effect of temperature"], "a": 0}]},
-{"type": "match", "label": "Matching", "head": "Questions 24–28", "instr": "What did the students observe about the plants in each condition? Choose FIVE answers from the box and write the correct letter, A–F, next to Questions 24–28.", "options": [["A", "They had the tallest stems."], ["B", "They had the darkest leaves."], ["C", "They produced the most leaves."], ["D", "They died after about a week."], ["E", "They grew most slowly."], ["F", "They looked like plants grown in daylight."]], "items": [
-{"n": 24, "stem": "no light", "a": "D"},
-{"n": 25, "stem": "red light", "a": "A"},
-{"n": 26, "stem": "blue light", "a": "B"},
-{"n": 27, "stem": "green light", "a": "E"},
-{"n": 28, "stem": "white light", "a": "F"}]},
-{"type": "mc", "label": "Multiple choice", "head": "Questions 29–30", "instr": "Choose the correct letter, A, B or C.", "items": [
-{"n": 29, "stem": "What does Amira think was the main weakness of the experiment?", "options": ["It did not last long enough.", "There was only one box for each colour.", "The plants were not watered equally."], "a": 1},
-{"n": 30, "stem": "What would Ben do differently?", "options": ["measure how bright the lights were", "use a different kind of seed", "grow the plants for longer"], "a": 0}]}
-]},
-{"title": "Part 4", "intro": "You will hear part of a lecture about map projections.", "names": {"M2": "Lecturer"},
-"script": [
-["M2", "Good morning. Today's lecture is about map projections, the methods that cartographers use to show the curved surface of the Earth on a flat sheet of paper or a screen. It's a subject that sounds technical, but as you'll see, the choices involved have provoked surprisingly heated arguments."],
-["M2", "Let's start with the basic problem. If you've ever tried to flatten the peel of an orange, you'll know that it can't be done without stretching or tearing it. The same is true of the Earth. In fact, in the nineteenth century, the German mathematician Carl Friedrich Gauss proved that a sphere cannot be shown on a flat surface without some distortion. Every flat map is therefore a compromise. It can show some properties correctly, such as the shapes of countries, their areas, or distances from a particular point, but never all of them at once."],
-["M2", "The most famous projection of all was published in 1569 by the Flemish mapmaker Gerardus Mercator. Mercator designed his map for one purpose: navigation. On his map, a line of constant compass bearing, the course a ship would follow if it kept the same heading, appears as a straight line. A sailor could draw a line between two ports, measure its angle, and follow that bearing across the ocean. For this reason, Mercator's projection was used for sea charts for centuries."],
-["M2", "The cost of this property is that areas become more and more exaggerated as you move away from the equator towards the poles. On a Mercator map, Greenland looks roughly the same size as Africa. In reality, Africa is about fourteen times larger than Greenland. Europe and North America appear much larger than they really are compared with countries near the equator, and Antarctica, at the bottom, appears to be a vast continent stretching all the way across the map."],
-["M2", "Because Mercator's map hung on classroom walls for so long, critics have argued that it gave generations of schoolchildren a distorted view of the world, making Europe look more important than it is. In 1973, the German historian Arno Peters promoted an alternative that showed every country with its correct area. In fact, a very similar projection had been described by a Scottish clergyman, James Gall, more than a century earlier. The Gall-Peters projection was adopted by some aid agencies and religious organisations, and in 2017, the public schools in Boston began using it in their classrooms. Many cartographers dislike it, however, because to keep areas correct, it badly distorts shapes: African countries look stretched from top to bottom, and northern countries look squashed."],
-["M2", "Many of the world maps we see today use neither approach. Instead, they use projections designed as a compromise, which allow small distortions of both shape and area so that neither becomes too large. The best known is the Robinson projection, developed in the 1960s, which the National Geographic Society used for its world maps for ten years. In 1998, the Society replaced it with another compromise projection, which reduces distortion even further."],
-["M2", "You might expect online maps to use one of these modern projections, but in fact most of them use a version of Mercator's. The reason is that when users zoom in to look at a city or a street, Mercator keeps the shapes of small areas correct, so a road junction or a building looks right. For finding your way on a local scale, that's exactly what's needed. The problem of exaggerated areas only matters when you zoom right out to look at the whole world. In 2018, Google responded to this by changing its desktop map, so that when users zoom out far enough, the Earth appears as a globe."],
-["M2", "The lesson, I think, is that there's no such thing as a perfect map. Every projection is a choice, and the right choice depends on what the map is for."]
-],
-"groups": [
-{"type": "gap", "label": "Note completion", "head": "Questions 31–40", "instr": "Complete the notes below. Write ONE WORD ONLY for each answer.",
-"html": "<h4>Map projections</h4><p><b>The basic problem</b></p><ul><li>a sphere cannot be shown on a flat surface without {{31}}</li></ul><p><b>Mercator (1569)</b></p><ul><li>designed for {{32}}</li><li>lines of constant compass {{33}} appear straight</li><li>areas near the {{34}} are greatly exaggerated</li><li>Africa is about fourteen times larger than {{35}}</li></ul><p><b>Gall-Peters</b></p><ul><li>shows every country with its correct {{36}}</li><li>used in {{37}} in Boston from 2017</li><li>critics say it badly distorts {{38}}</li></ul><p><b>Online maps</b></p><ul><li>Mercator keeps small areas looking right when users {{39}} in</li><li>when zoomed out, Google now shows the Earth as a {{40}}</li></ul>",
-"answers": {"31": ["distortion"], "32": ["navigation"], "33": ["bearing"], "34": ["poles"], "35": ["Greenland"], "36": ["area"], "37": ["schools"], "38": ["shapes"], "39": ["zoom"], "40": ["globe"]}}
-]}
-]}
+{
+ "name": "Listening",
+ "kind": "listening",
+ "minutes": 40,
+ "note": "Four parts, 40 questions. Each recording plays once.",
+ "parts": [
+  {
+   "title": "Part 1",
+   "intro": "You will hear a tenant phoning a letting agency to report some repairs.",
+   "names": {
+    "M1": "Paul",
+    "F1": "Laura"
+   },
+   "script": [
+    [
+     "M1",
+     "Good afternoon, Harbour Lettings, Paul speaking."
+    ],
+    [
+     "F1",
+     "Hello. I'm one of your tenants, and I need to report some problems in my flat."
+    ],
+    [
+     "M1",
+     "Of course. Can I take your name first?"
+    ],
+    [
+     "F1",
+     "It's Laura Fenwick."
+    ],
+    [
+     "M1",
+     "And your address, Ms Fenwick?"
+    ],
+    [
+     "F1",
+     "Flat nine, twenty-two Grove Road. I used to be in flat six, in the same building, but I moved upstairs last year, so your records might still have the old number."
+    ],
+    [
+     "M1",
+     "Let me check. Yes, you're right, it still says flat six. I'll correct that. Flat nine. So, what's the problem?"
+    ],
+    [
+     "F1",
+     "There are a few, I'm afraid. The worst one is in the bathroom. The shower has been leaking for about a week. At first I thought it was the bath, because there's water on the floor, but it's definitely the shower."
+    ],
+    [
+     "M1",
+     "Is the water going anywhere?"
+    ],
+    [
+     "F1",
+     "That's the worrying thing. My neighbour downstairs told me yesterday that there's a brown stain on her kitchen ceiling, right underneath my bathroom. So I think the water's getting through the floor."
+    ],
+    [
+     "M1",
+     "Right, that's urgent. We don't want her ceiling to be damaged. I'll get a plumber to you as soon as possible. What else?"
+    ],
+    [
+     "F1",
+     "The heating. The radiator in the living room had a problem last month, but your engineer fixed that. Now it's the one in the bedroom. It stays completely cold, even when the heating's on full."
+    ],
+    [
+     "M1",
+     "The bedroom radiator. OK. Anything else?"
+    ],
+    [
+     "F1",
+     "Just one more small thing. The smoke alarm in the hall keeps beeping every few minutes. I think it needs a new battery, but I can't reach it, even standing on a chair."
+    ],
+    [
+     "M1",
+     "No problem. The plumber can change the battery while he's there. Now, when would be a good time for him to come?"
+    ],
+    [
+     "F1",
+     "That's the difficult part. I work full-time. Could he come on Monday?"
+    ],
+    [
+     "M1",
+     "I'm afraid our plumbers aren't working on Mondays at the moment. We have availability on Tuesday or Wednesday."
+    ],
+    [
+     "F1",
+     "I've got an important meeting on Tuesday, so I can't take any time off. What about Wednesday?"
+    ],
+    [
+     "M1",
+     "Wednesday's fine. But you'll be at work, so how would he get in?"
+    ],
+    [
+     "F1",
+     "My neighbour, the one downstairs, has a spare key. She's retired, so she's nearly always at home. The plumber could collect the key from her and give it back when he's finished."
+    ],
+    [
+     "M1",
+     "That would work. What's her name?"
+    ],
+    [
+     "F1",
+     "Mrs Delaney. That's D, E, L, A, N, E, Y. She's in flat five."
+    ],
+    [
+     "M1",
+     "D, E, L, A, N, E, Y, flat five. And what's the best way to contact you if the plumber has any questions?"
+    ],
+    [
+     "F1",
+     "It would be best to send me a text. I can't really answer phone calls at work, but I can read messages."
+    ],
+    [
+     "M1",
+     "Fine, I'll put that on the form. Is there anything else I can help you with?"
+    ],
+    [
+     "F1",
+     "Actually, yes. I've been thinking about getting a cat. Is that allowed?"
+    ],
+    [
+     "M1",
+     "It depends on the landlord. Some allow pets and some don't. You'd need to ask for written permission. If you email me, I'll pass the request on to him."
+    ],
+    [
+     "F1",
+     "Great, I'll do that this evening. Thanks very much for your help."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "gap",
+     "label": "Form completion",
+     "head": "Questions 1–10",
+     "instr": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "html": "<h4>Harbour Lettings: repair request</h4><p><i>Example: tenant: Laura Fenwick</i></p><p>Address: Flat {{1}}, 22 Grove Road</p><h4>Problems</h4><p>The {{2}} is leaking</p><p>Water is coming through the neighbour's {{3}}</p><p>The radiator in the {{4}} does not work</p><p>The smoke alarm needs a new {{5}}</p><h4>Visit</h4><p>Day: {{6}}</p><p>The plumber will collect a {{7}} from the neighbour</p><p>Neighbour's name: Mrs {{8}}</p><p>Contact the tenant by {{9}}</p><p>The tenant will ask for permission to keep a {{10}}</p>",
+     "answers": {
+      "1": [
+       "9",
+       "nine"
+      ],
+      "2": [
+       "shower"
+      ],
+      "3": [
+       "ceiling"
+      ],
+      "4": [
+       "bedroom"
+      ],
+      "5": [
+       "battery"
+      ],
+      "6": [
+       "Wednesday"
+      ],
+      "7": [
+       "key"
+      ],
+      "8": [
+       "Delaney"
+      ],
+      "9": [
+       "text"
+      ],
+      "10": [
+       "cat"
+      ]
+     }
+    }
+   ],
+   "audio": "../assets/audio/ielts-full-9/1.mp3"
+  },
+  {
+   "title": "Part 2",
+   "intro": "You will hear a guide talking to passengers at the start of a river boat tour.",
+   "names": {
+    "F2": "Guide"
+   },
+   "script": [
+    [
+     "F2",
+     "Good morning, ladies and gentlemen, and welcome aboard the Kingfisher. My name's Sophie, and I'll be your guide for the next hour and a half as we travel down the river to the harbour and back. Before we set off, a few practical points."
+    ],
+    [
+     "F2",
+     "First, safety. Life jackets are stored under every seat, and there are instructions on the card in front of you. In the unlikely event of an emergency, please follow the crew's instructions. Second, the upper deck. It's open to everyone, and it has the best views, but please hold the handrail when you go up and down the stairs, because the boat can move unexpectedly. Third, refreshments. There's a small bar at the back of the lower deck selling hot and cold drinks and snacks. We do ask you not to bring your own food on board, though."
+    ],
+    [
+     "F2",
+     "A little about the boat itself. The Kingfisher was built in 1936 as a ferry, carrying workers to the shipyards, and she stayed in that role until the shipyards closed in the 1980s. She was then rescued by a group of volunteers, who spent seven years restoring her. She's now powered by an electric motor, which is why she's so quiet, and her batteries are charged overnight."
+    ],
+    [
+     "F2",
+     "Many people ask whether we see much wildlife. The river is much cleaner than it was thirty years ago, and you'll very probably see herons and cormorants. Occasionally seals swim up from the harbour, but I can't promise anything, I'm afraid. Otters live along the river too, but they're very shy and mostly come out at night."
+    ],
+    [
+     "F2",
+     "Now, let me tell you about some of the buildings we'll pass. On your left, the large stone building with the clock tower is the old Customs House. In the nineteenth century, every ship arriving in the port had to pay taxes here on its cargo. It's now a hotel, and its restaurant has wonderful views of the river."
+    ],
+    [
+     "F2",
+     "Just after the Customs House, you'll see the old mill. It was built in the 1700s to grind corn, and it was badly damaged in the great flood of 1953, when the water rose higher than the ground-floor windows. You can still see a line on the wall showing how high the water reached."
+    ],
+    [
+     "F2",
+     "We'll then go under the iron bridge. It was designed by Isambard Kingdom Brunel, the famous Victorian engineer, although it's much less well known than his other bridges. Look up as we pass underneath and you'll see his initials on the central arch."
+    ],
+    [
+     "F2",
+     "On the right bank, you'll see a long brick warehouse. It looks as if it's always been there, but in fact it wasn't built here at all. It originally stood about a kilometre upstream, and when a new road was built in the 1990s, it was taken apart brick by brick and rebuilt on this spot."
+    ],
+    [
+     "F2",
+     "After that comes St Peter's Church, with its tall spire. The church appears in a famous painting by Turner, which now hangs in the National Gallery in London, and you'll notice that the view has hardly changed."
+    ],
+    [
+     "F2",
+     "Finally, as we approach the harbour, you'll see the castle on the hill. For three hundred years it was used as a prison, and some of the cells can still be visited. If you're interested, the castle is open every afternoon, and your boat ticket gives you a discount on entry."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "mc",
+     "label": "Multiple choice",
+     "head": "Questions 11–14",
+     "instr": "Choose the correct letter, A, B or C.",
+     "items": [
+      {
+       "n": 11,
+       "stem": "What does the guide say about the upper deck?",
+       "options": [
+        "It is closed in bad weather.",
+        "Passengers should hold the handrail on the stairs.",
+        "Children must be with an adult."
+       ],
+       "a": 1
+      },
+      {
+       "n": 12,
+       "stem": "Passengers are asked not to",
+       "options": [
+        "bring their own food.",
+        "stand on the upper deck.",
+        "take photographs."
+       ],
+       "a": 0
+      },
+      {
+       "n": 13,
+       "stem": "What is special about the Kingfisher today?",
+       "options": [
+        "It is powered by electricity.",
+        "It is the oldest boat on the river.",
+        "It still carries shipyard workers."
+       ],
+       "a": 0
+      },
+      {
+       "n": 14,
+       "stem": "Which animals are passengers most likely to see?",
+       "options": [
+        "seals",
+        "otters",
+        "herons"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "label": "Matching",
+     "head": "Questions 15–20",
+     "instr": "What does the guide say about each of the following? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 15–20.",
+     "options": [
+      [
+       "A",
+       "It was designed by a famous engineer."
+      ],
+      [
+       "B",
+       "It was moved from another place."
+      ],
+      [
+       "C",
+       "It was damaged in a flood."
+      ],
+      [
+       "D",
+       "It is now a hotel."
+      ],
+      [
+       "E",
+       "It was used as a prison."
+      ],
+      [
+       "F",
+       "It appears in a famous painting."
+      ],
+      [
+       "G",
+       "It has the oldest clock in the city."
+      ]
+     ],
+     "items": [
+      {
+       "n": 15,
+       "stem": "the Customs House",
+       "a": "D"
+      },
+      {
+       "n": 16,
+       "stem": "the old mill",
+       "a": "C"
+      },
+      {
+       "n": 17,
+       "stem": "the iron bridge",
+       "a": "A"
+      },
+      {
+       "n": 18,
+       "stem": "the warehouse",
+       "a": "B"
+      },
+      {
+       "n": 19,
+       "stem": "St Peter's Church",
+       "a": "F"
+      },
+      {
+       "n": 20,
+       "stem": "the castle",
+       "a": "E"
+      }
+     ]
+    }
+   ],
+   "audio": "../assets/audio/ielts-full-9/2.mp3"
+  },
+  {
+   "title": "Part 3",
+   "intro": "You will hear two biology students, Amira and Ben, discussing an experiment on light and plant growth.",
+   "names": {
+    "F1": "Amira",
+    "M1": "Ben"
+   },
+   "script": [
+    [
+     "M1",
+     "Hi, Amira. Have you looked at the photos from the plant experiment? The results are really clear now."
+    ],
+    [
+     "F1",
+     "Yes, I took the last measurements this morning. Before we look at them, should we check the method section? Dr Lewis said it needs to be detailed enough for someone else to repeat the experiment."
+    ],
+    [
+     "M1",
+     "OK. We used cress seeds, because they grow so fast. Basil would have been more interesting, but it takes weeks to get going."
+    ],
+    [
+     "F1",
+     "And we put them in five boxes, each with a different light: red LEDs, blue LEDs, green LEDs, ordinary white LEDs, and one box with no light at all."
+    ],
+    [
+     "M1",
+     "The thing I was worried about was temperature. LEDs don't give off much heat, but I thought the boxes might still end up at different temperatures."
+    ],
+    [
+     "F1",
+     "That's why we put a thermometer in each box. They all stayed within one degree of each other, so I don't think temperature affected the results."
+    ],
+    [
+     "M1",
+     "Good. And we gave them all exactly the same amount of water every day. We also grew a tray on the windowsill, in ordinary daylight, so that we had something to compare the boxes with."
+    ],
+    [
+     "F1",
+     "Right. Now, the results. The plants with no light at all were interesting, weren't they?"
+    ],
+    [
+     "M1",
+     "They grew very tall and thin at first, reaching for light, I suppose, and they were pale yellow. Then after about a week they collapsed and died."
+    ],
+    [
+     "F1",
+     "Under red light, the stems were the tallest of all the plants that survived. But they were weak, and some of them fell over."
+    ],
+    [
+     "M1",
+     "The blue-light plants were the opposite: short and compact, with small, very dark green leaves. Honestly, they looked the healthiest of all."
+    ],
+    [
+     "F1",
+     "And green light? I was surprised that those plants grew at all. I'd read that plants reflect green light, which is why leaves look green."
+    ],
+    [
+     "M1",
+     "So was I. But they did grow, just much more slowly than any of the others. Apparently some green light gets used deep inside the leaf, where the red and blue have already been absorbed."
+    ],
+    [
+     "F1",
+     "And the white LEDs?"
+    ],
+    [
+     "M1",
+     "Those plants looked almost exactly like the ones on the windowsill."
+    ],
+    [
+     "F1",
+     "So what would you change if we did it again?"
+    ],
+    [
+     "M1",
+     "What do you think was the biggest weakness?"
+    ],
+    [
+     "F1",
+     "For me, it was that we only had one box for each colour. If something had gone wrong in one box, we wouldn't know whether it was because of the light or something else. We should have had at least three boxes of each."
+    ],
+    [
+     "M1",
+     "I agree. And I'd measure the brightness of the lights. The blue LEDs looked brighter than the red ones to me, but we never actually checked."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "mc",
+     "label": "Multiple choice",
+     "head": "Questions 21–23",
+     "instr": "Choose the correct letter, A, B or C.",
+     "items": [
+      {
+       "n": 21,
+       "stem": "Why did the students use cress?",
+       "options": [
+        "It grows quickly.",
+        "It was cheaper than basil.",
+        "Their tutor recommended it."
+       ],
+       "a": 0
+      },
+      {
+       "n": 22,
+       "stem": "How did they make sure temperature did not affect the results?",
+       "options": [
+        "They kept the boxes in a cool room.",
+        "They put a thermometer in each box.",
+        "They used lights that produce no heat."
+       ],
+       "a": 1
+      },
+      {
+       "n": 23,
+       "stem": "Why did they grow some plants on a windowsill?",
+       "options": [
+        "to compare them with the plants in the boxes",
+        "because they did not have enough boxes",
+        "to test the effect of temperature"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "label": "Matching",
+     "head": "Questions 24–28",
+     "instr": "What did the students observe about the plants in each condition? Choose FIVE answers from the box and write the correct letter, A–F, next to Questions 24–28.",
+     "options": [
+      [
+       "A",
+       "They had the tallest stems."
+      ],
+      [
+       "B",
+       "They had the darkest leaves."
+      ],
+      [
+       "C",
+       "They produced the most leaves."
+      ],
+      [
+       "D",
+       "They died after about a week."
+      ],
+      [
+       "E",
+       "They grew most slowly."
+      ],
+      [
+       "F",
+       "They looked like plants grown in daylight."
+      ]
+     ],
+     "items": [
+      {
+       "n": 24,
+       "stem": "no light",
+       "a": "D"
+      },
+      {
+       "n": 25,
+       "stem": "red light",
+       "a": "A"
+      },
+      {
+       "n": 26,
+       "stem": "blue light",
+       "a": "B"
+      },
+      {
+       "n": 27,
+       "stem": "green light",
+       "a": "E"
+      },
+      {
+       "n": 28,
+       "stem": "white light",
+       "a": "F"
+      }
+     ]
+    },
+    {
+     "type": "mc",
+     "label": "Multiple choice",
+     "head": "Questions 29–30",
+     "instr": "Choose the correct letter, A, B or C.",
+     "items": [
+      {
+       "n": 29,
+       "stem": "What does Amira think was the main weakness of the experiment?",
+       "options": [
+        "It did not last long enough.",
+        "There was only one box for each colour.",
+        "The plants were not watered equally."
+       ],
+       "a": 1
+      },
+      {
+       "n": 30,
+       "stem": "What would Ben do differently?",
+       "options": [
+        "measure how bright the lights were",
+        "use a different kind of seed",
+        "grow the plants for longer"
+       ],
+       "a": 0
+      }
+     ]
+    }
+   ],
+   "audio": "../assets/audio/ielts-full-9/3.mp3"
+  },
+  {
+   "title": "Part 4",
+   "intro": "You will hear part of a lecture about map projections.",
+   "names": {
+    "M2": "Lecturer"
+   },
+   "script": [
+    [
+     "M2",
+     "Good morning. Today's lecture is about map projections, the methods that cartographers use to show the curved surface of the Earth on a flat sheet of paper or a screen. It's a subject that sounds technical, but as you'll see, the choices involved have provoked surprisingly heated arguments."
+    ],
+    [
+     "M2",
+     "Let's start with the basic problem. If you've ever tried to flatten the peel of an orange, you'll know that it can't be done without stretching or tearing it. The same is true of the Earth. In fact, in the nineteenth century, the German mathematician Carl Friedrich Gauss proved that a sphere cannot be shown on a flat surface without some distortion. Every flat map is therefore a compromise. It can show some properties correctly, such as the shapes of countries, their areas, or distances from a particular point, but never all of them at once."
+    ],
+    [
+     "M2",
+     "The most famous projection of all was published in 1569 by the Flemish mapmaker Gerardus Mercator. Mercator designed his map for one purpose: navigation. On his map, a line of constant compass bearing, the course a ship would follow if it kept the same heading, appears as a straight line. A sailor could draw a line between two ports, measure its angle, and follow that bearing across the ocean. For this reason, Mercator's projection was used for sea charts for centuries."
+    ],
+    [
+     "M2",
+     "The cost of this property is that areas become more and more exaggerated as you move away from the equator towards the poles. On a Mercator map, Greenland looks roughly the same size as Africa. In reality, Africa is about fourteen times larger than Greenland. Europe and North America appear much larger than they really are compared with countries near the equator, and Antarctica, at the bottom, appears to be a vast continent stretching all the way across the map."
+    ],
+    [
+     "M2",
+     "Because Mercator's map hung on classroom walls for so long, critics have argued that it gave generations of schoolchildren a distorted view of the world, making Europe look more important than it is. In 1973, the German historian Arno Peters promoted an alternative that showed every country with its correct area. In fact, a very similar projection had been described by a Scottish clergyman, James Gall, more than a century earlier. The Gall-Peters projection was adopted by some aid agencies and religious organisations, and in 2017, the public schools in Boston began using it in their classrooms. Many cartographers dislike it, however, because to keep areas correct, it badly distorts shapes: African countries look stretched from top to bottom, and northern countries look squashed."
+    ],
+    [
+     "M2",
+     "Many of the world maps we see today use neither approach. Instead, they use projections designed as a compromise, which allow small distortions of both shape and area so that neither becomes too large. The best known is the Robinson projection, developed in the 1960s, which the National Geographic Society used for its world maps for ten years. In 1998, the Society replaced it with another compromise projection, which reduces distortion even further."
+    ],
+    [
+     "M2",
+     "You might expect online maps to use one of these modern projections, but in fact most of them use a version of Mercator's. The reason is that when users zoom in to look at a city or a street, Mercator keeps the shapes of small areas correct, so a road junction or a building looks right. For finding your way on a local scale, that's exactly what's needed. The problem of exaggerated areas only matters when you zoom right out to look at the whole world. In 2018, Google responded to this by changing its desktop map, so that when users zoom out far enough, the Earth appears as a globe."
+    ],
+    [
+     "M2",
+     "The lesson, I think, is that there's no such thing as a perfect map. Every projection is a choice, and the right choice depends on what the map is for."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "gap",
+     "label": "Note completion",
+     "head": "Questions 31–40",
+     "instr": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "html": "<h4>Map projections</h4><p><b>The basic problem</b></p><ul><li>a sphere cannot be shown on a flat surface without {{31}}</li></ul><p><b>Mercator (1569)</b></p><ul><li>designed for {{32}}</li><li>lines of constant compass {{33}} appear straight</li><li>areas near the {{34}} are greatly exaggerated</li><li>Africa is about fourteen times larger than {{35}}</li></ul><p><b>Gall-Peters</b></p><ul><li>shows every country with its correct {{36}}</li><li>used in {{37}} in Boston from 2017</li><li>critics say it badly distorts {{38}}</li></ul><p><b>Online maps</b></p><ul><li>Mercator keeps small areas looking right when users {{39}} in</li><li>when zoomed out, Google now shows the Earth as a {{40}}</li></ul>",
+     "answers": {
+      "31": [
+       "distortion"
+      ],
+      "32": [
+       "navigation"
+      ],
+      "33": [
+       "bearing"
+      ],
+      "34": [
+       "poles"
+      ],
+      "35": [
+       "Greenland"
+      ],
+      "36": [
+       "area"
+      ],
+      "37": [
+       "schools"
+      ],
+      "38": [
+       "shapes"
+      ],
+      "39": [
+       "zoom"
+      ],
+      "40": [
+       "globe"
+      ]
+     }
+    }
+   ],
+   "audio": "../assets/audio/ielts-full-9/4.mp3"
+  }
+ ]
+}

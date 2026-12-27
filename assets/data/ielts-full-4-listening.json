@@ -1,119 +1,658 @@
-{"name": "Listening", "kind": "listening", "minutes": 40, "note": "Four parts, 40 questions. Each recording plays once.", "parts": [
-{"title": "Part 1", "intro": "You will hear a man phoning a council office to apply for an allotment.", "names": {"F1": "Janet", "M1": "Peter"},
-"script": [
-["F1", "Good morning, Westbury Council allotments office, Janet speaking."],
-["M1", "Hello. I'd like to apply for an allotment, please. I've just moved to the area, and I've always wanted to grow my own vegetables."],
-["F1", "Lovely. We have two sites with space at the moment, Riverside and Mill Lane. Did you have one in mind?"],
-["M1", "Riverside's nearer to me, I think."],
-["F1", "It is, but I should warn you that the waiting list there is very long, about eighteen months at the moment. At Mill Lane, it's only about four months."],
-["M1", "Oh, then Mill Lane, definitely. It's only ten minutes further on the bus."],
-["F1", "OK. And what size would you like? A full plot is about two hundred and fifty square metres, and a half plot is, well, half that."],
-["M1", "I've never done this before, so I think a full plot would be far too much work. A half plot, please."],
-["F1", "Very sensible. Most beginners start with a half."],
-["M1", "And what does it cost?"],
-["F1", "The rent for a half plot is forty-eight pounds a year. It went up from forty-two in April. A full plot is eighty-five."],
-["M1", "That's very reasonable. Are there any discounts?"],
-["F1", "Only for people over sixty-five, who pay half."],
-["M1", "I've got a few years to go before that, unfortunately. Is there anywhere to park?"],
-["F1", "There's a small car park by the gate, but it fills up quickly at weekends. Now, there are some rules you need to know about. Water is available from taps around the site, but hosepipes aren't allowed. Everyone has to use watering cans, so that there's enough water to go round."],
-["M1", "That sounds like hard work in summer."],
-["F1", "It is, but most people put a water butt next to their shed to collect rainwater. Bonfires are only allowed between November and February, and only after four in the afternoon, so they don't bother the neighbours."],
-["M1", "Fine. Can I put up a shed?"],
-["F1", "Yes, but it mustn't be more than two metres high. The old rule said two and a half, but that changed last year after some complaints."],
-["M1", "Right. What about dogs? I've got a spaniel who'd love it there."],
-["F1", "Dogs are welcome, but they must be kept on a lead at all times. Some of our members are nervous of dogs, and we've had problems with digging."],
-["M1", "Understood."],
-["F1", "The most important rule is that the plot has to be kept in use. At least seventy-five per cent of it must be cultivated, so you can't just leave it to grass. We check twice a year. It used to be half, but too many plots were being neglected."],
-["M1", "OK. And what happens next?"],
-["F1", "When a plot becomes available, we'll invite you to an induction meeting. They're held on Tuesday evenings in the site office. We show you around and go through the rules."],
-["M1", "Tuesday is good for me."],
-["F1", "Can I take your details? Your name, first?"],
-["M1", "Peter Hollis. That's H, O, double L, I, S."],
-["F1", "H, O, double L, I, S. Thank you. When you come to the meeting, please bring proof of address, a bank statement or a utility bill, because the plots are only for people who live in the borough."],
-["M1", "No problem. Is there anything else I should know?"],
-["F1", "Just that we get a free delivery of manure every autumn. If you'd like some, put your name on the list in the site office."]
-],
-"groups": [
-{"type": "gap", "label": "Form completion", "head": "Questions 1–10", "instr": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
-"html": "<h4>Allotment application</h4><p><i>Example: site: Mill Lane</i></p><p>Name: Peter {{1}}</p><p>Size of plot: {{2}}</p><p>Rent: £{{3}} per year</p><h4>Rules</h4><p>{{4}} are not allowed</p><p>Bonfires only from November to {{5}}</p><p>Sheds no higher than {{6}} metres</p><p>Dogs must be kept on a {{7}}</p><p>At least {{8}} per cent of the plot must be cultivated</p><h4>Next steps</h4><p>Induction meeting: {{9}} evening</p><p>Bring proof of {{10}}</p>",
-"answers": {"1": ["Hollis"], "2": ["half"], "3": ["48", "forty-eight"], "4": ["hosepipes", "hosepipe", "hoses"], "5": ["February"], "6": ["2", "two"], "7": ["lead"], "8": ["75", "seventy-five"], "9": ["Tuesday"], "10": ["address"]}}
-]},
-{"title": "Part 2", "intro": "You will hear a council transport officer talking on local radio about a bike-share scheme.", "names": {"F2": "Transport officer"},
-"script": [
-["F2", "Thanks for having me. As many of your listeners will know, our bike-share scheme, CityCycle, has now been running for six months, so this seems a good moment to explain how it works and what we've learnt so far."],
-["F2", "People often assume the scheme was set up to reduce traffic jams, or to give tourists an easy way of getting around. Both of those are welcome side effects, but they weren't the main reason. Two years ago, air pollution on several of our main roads was found to be above the legal limit, and the council was required to take action. Getting people out of their cars for short journeys was one of the measures we chose."],
-["F2", "Another common question is who pays for it. We did apply for a government grant at the beginning, but our application was turned down. In the end, the scheme hasn't cost local taxpayers anything at all. It's run and paid for by a private operator, which makes its money from the hire charges and from advertising on the bikes."],
-["F2", "What makes our scheme different from those in most other cities is the bikes themselves. As anyone who's cycled up Castle Hill knows, this is not a flat city, so half of our bikes are electric. Those are by far the most popular, especially with people who haven't cycled for years."],
-["F2", "So how has it gone? On the whole, very well. More than twelve thousand people have registered, and there have been over two hundred thousand journeys. Before we started, we were worried about theft, but every bike has a GPS tracker, and in six months only three have gone missing. Damage has been rare as well. The biggest problem, to be honest, has been bikes left in the wrong places. When people finish a ride, they're supposed to leave the bike in a marked parking area, but some just abandon them wherever they stop, and that can block pavements for people with pushchairs or wheelchairs. From next month, anyone who does that will be fined."],
-["F2", "Membership costs fifteen pounds a month, which gives you unlimited rides of up to forty-five minutes. There are two groups who pay less. Students get a discount, and so does anyone who works at the city's two hospitals, because shift workers often need to travel when the buses aren't running. People sometimes ask why there's no discount for older residents. The answer is that they already have free bus travel, and the council felt the money was better spent elsewhere."],
-["F2", "Finally, a few words about the parking areas, because there have been some changes. The one at the railway station is by far the busiest, and at peak times it can run out of bikes completely, so we're adding thirty more spaces there in the spring. The parking area at the university used to be at the main gate, but the students told us it was in the wrong place, so it's been moved to outside the library, which is where most of them actually go. At the hospital, there was no parking area in our original plans at all. It was added after nurses and other staff signed a petition asking for one. And if you normally use the one in Market Square, please be aware that it's closed for the next few weeks because of roadworks. The nearest alternative is outside the cathedral."]
-],
-"groups": [
-{"type": "mc", "label": "Multiple choice", "head": "Questions 11–14", "instr": "Choose the correct letter, A, B or C.", "items": [
-{"n": 11, "stem": "What was the main reason for setting up the scheme?", "options": ["to reduce traffic jams", "to help tourists travel around", "to reduce air pollution"], "a": 2},
-{"n": 12, "stem": "How is the scheme paid for?", "options": ["by a private company", "by a government grant", "by local taxes"], "a": 0},
-{"n": 13, "stem": "What is special about the scheme's bikes?", "options": ["They are lighter than usual.", "Half of them are electric.", "They have built-in lights."], "a": 1},
-{"n": 14, "stem": "What has been the biggest problem so far?", "options": ["theft", "damage to bikes", "bikes left in unsuitable places"], "a": 2}]},
-{"type": "pick2", "label": "Multiple choice (two answers)", "head": "Questions 15–16", "instr": "Choose TWO letters, A–E.", "n": [15, 16], "stem": "Which TWO groups can get cheaper membership?", "options": ["students", "people over sixty-five", "hospital workers", "people with disabilities", "tourists"], "a": [0, 2]},
-{"type": "match", "label": "Matching", "head": "Questions 17–20", "instr": "What does the speaker say about each parking area? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 17–20.", "options": [["A", "It will get more spaces."], ["B", "It has been moved."], ["C", "It was added after a request from workers."], ["D", "It is closed at the moment."], ["E", "It is the least used."], ["F", "It is next to the cathedral."]], "items": [
-{"n": 17, "stem": "the railway station", "a": "A"},
-{"n": 18, "stem": "the university", "a": "B"},
-{"n": 19, "stem": "the hospital", "a": "C"},
-{"n": 20, "stem": "Market Square", "a": "D"}]}
-]},
-{"title": "Part 3", "intro": "You will hear two geography students, Nadia and Josh, discussing their report on a coastal field trip.", "names": {"F1": "Nadia", "M1": "Josh"},
-"script": [
-["M1", "Hi, Nadia. Have you got a few minutes to talk about the field trip report? It's due in two weeks."],
-["F1", "Sure. I've started writing up the methods, but there are a few things we need to decide."],
-["M1", "OK. First, the beach profiles. I've been looking at the measurements, and they're not what I expected at all."],
-["F1", "In what way?"],
-["M1", "Well, we predicted the beach would be narrowest at the northern end, because that's where the cliffs are eroding fastest. But that was actually the widest point. I think it's because all the material from the cliffs lands on the beach there before it's carried south."],
-["F1", "That's interesting. We should definitely discuss that. What about the interviews with residents? It rained the whole afternoon, but I didn't mind."],
-["M1", "Neither did I. Honestly, it was the part I enjoyed most. The woman whose garden is now only ten metres from the cliff edge was amazing."],
-["F1", "She was. It's sad, though. The council says it won't protect that section, because the cost would be more than the houses are worth."],
-["M1", "That's the managed retreat policy we read about. Now, the sediment samples. I'm afraid there's a problem. When I got them back to the lab, two of the bags had split, and the labels had come off the others. We can't tell which sample came from where."],
-["F1", "Oh no. So we'll have to go back and collect them again?"],
-["M1", "I think so. The tide tables say next Saturday morning would work."],
-["F1", "OK. And the sea wall. I thought that visit was rushed. We only had twenty minutes because the coach was late."],
-["M1", "True, but we couldn't control that. The bigger issue is that we didn't check the tide times before we went, so half of the wall was under water when we arrived. We should have planned it properly."],
-["F1", "Fair point. And the cliff survey?"],
-["M1", "That took far longer than we'd allowed. Measuring the distance from each fence post to the cliff edge took almost the whole morning, so we had to skip the vegetation survey completely."],
-["F1", "So we should mention that as a limitation. Now, the bigger question for the discussion section. What do you think about the groynes?"],
-["M1", "The wooden barriers that run down the beach? Well, they're clearly trapping sand on their northern side, so in one sense they're working. The beach in front of the town is wider than it was."],
-["F1", "But the beach further south is much narrower than it used to be. The groynes stop the sand moving along the coast, so the areas further down are starved of material."],
-["M1", "Yes, that's the classic problem. Protecting one place can make things worse somewhere else."],
-["F1", "And the sea wall is similar. It protects the town, but because it reflects the waves instead of absorbing their energy, the beach in front of it is getting lower every year."],
-["M1", "So our conclusion is that hard defences just move the problem along the coast."],
-["F1", "I think that's fair, as long as we point out that all our data comes from a single day."]
-],
-"groups": [
-{"type": "match", "label": "Matching", "head": "Questions 21–25", "instr": "What comment do the students make about each part of the field trip? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 21–25.", "options": [["A", "It produced unexpected results."], ["B", "It was the most enjoyable part."], ["C", "It will have to be repeated."], ["D", "It should have been planned better."], ["E", "It took longer than expected."], ["F", "It was cancelled."], ["G", "It was spoiled by the weather."]], "items": [
-{"n": 21, "stem": "the beach profiles", "a": "A"},
-{"n": 22, "stem": "the interviews with residents", "a": "B"},
-{"n": 23, "stem": "the sediment samples", "a": "C"},
-{"n": 24, "stem": "the visit to the sea wall", "a": "D"},
-{"n": 25, "stem": "the cliff survey", "a": "E"}]},
-{"type": "mc", "label": "Multiple choice", "head": "Questions 26–30", "instr": "Choose the correct letter, A, B or C.", "items": [
-{"n": 26, "stem": "Why will the council not protect the cliffs near the woman's house?", "options": ["The cost would be greater than the value of the houses.", "The residents have refused.", "Earlier defences there failed."], "a": 0},
-{"n": 27, "stem": "What do the students say about the groynes?", "options": ["They have failed to trap any sand.", "They have made beaches further south narrower.", "They will soon need to be replaced."], "a": 1},
-{"n": 28, "stem": "According to Nadia, the sea wall", "options": ["has been damaged by storms.", "absorbs the energy of the waves.", "is making the beach in front of it lower."], "a": 2},
-{"n": 29, "stem": "What does Josh say about protecting one place on the coast?", "options": ["It is usually too expensive.", "It can create problems elsewhere.", "It is the best choice for towns."], "a": 1},
-{"n": 30, "stem": "Which limitation will they mention in their conclusion?", "options": ["Their data comes from only one day.", "They interviewed too few residents.", "Some of their equipment was faulty."], "a": 0}]}
-]},
-{"title": "Part 4", "intro": "You will hear part of a lecture about the history of tea.", "names": {"M2": "Lecturer"},
-"script": [
-["M2", "Good morning. Today's lecture is about tea, which after water is the most widely consumed drink in the world. I want to trace its history from its origins in China to its spread across the globe, and to show how a simple drink became tangled up with trade, politics and even a kind of botanical spying."],
-["M2", "According to Chinese legend, tea was discovered almost five thousand years ago by an emperor called Shennong, when some leaves blew into a pot of water he was boiling. That's a story, of course, not history. The oldest physical evidence we have is much more recent, but still impressive. In 2016, researchers reported that they had identified the remains of tea leaves in the tomb of a Chinese emperor who died in 141 BC."],
-["M2", "By the eighth century AD, tea had become so important in China that a scholar named Lu Yu wrote an entire book about it, describing how it should be grown, prepared and served. At that time, tea leaves were usually steamed and pressed into bricks, which were easy to store and transport. To make a drink, a piece was broken off, roasted and ground into a powder."],
-["M2", "A few centuries later, the fashion was for powdered tea whisked into hot water with a bamboo whisk. Japanese Buddhist monks who studied in China took powdered tea home with them, and it became the basis of the Japanese tea ceremony, which still uses this method today. In China itself, however, tastes changed. In 1391, the emperor ordered that tea sent to the court should be supplied as loose leaves, and steeping whole leaves in hot water gradually became the normal way of drinking it."],
-["M2", "Tea reached Europe at the beginning of the seventeenth century, brought by Dutch traders. In England, it was at first an expensive curiosity, sold in coffee houses. Its popularity at court is often credited to Catherine of Braganza, the Portuguese princess who became the wife of King Charles the Second in 1662, and who was already a keen tea drinker. Over the following century, tea spread to every level of society, but the government taxed it so heavily that a large proportion of the tea drunk in Britain was smuggled into the country. It was only when the tax was cut sharply in 1784 that legal tea became cheap enough to compete."],
-["M2", "For a long time, almost all of Europe's tea came from China, and Britain paid for it with silver. The East India Company was determined to find another source. In the 1820s, a tea plant was found growing wild in Assam, in north-east India, but the first attempts to produce tea from it were disappointing. So in 1848, the company sent a Scottish botanist named Robert Fortune into China, which at that time did not allow foreigners to travel inland. Fortune shaved his head and dressed as a Chinese official, and over three years he collected thousands of tea plants and seeds. Just as importantly, he persuaded experienced Chinese tea workers to travel to India and share their skills."],
-["M2", "To keep the plants alive on the long sea voyage, Fortune used sealed glass cases, a kind of miniature greenhouse that had been invented in London some years earlier. Within a few decades, India, and later Ceylon, now Sri Lanka, had overtaken China as the main suppliers of tea to Britain."],
-["M2", "Finally, the tea bag. According to a popular story, it was invented by accident in 1908, when a New York tea merchant named Thomas Sullivan sent his customers samples of tea in small silk bags. Some of them apparently assumed the bags were meant to go straight into the pot, and asked for more. Whether or not the story is true, tea bags spread quickly in the United States. In Britain they were slow to catch on, and as late as the 1960s, most British tea was still sold loose."]
-],
-"groups": [
-{"type": "gap", "label": "Note completion", "head": "Questions 31–40", "instr": "Complete the notes below. Write ONE WORD ONLY for each answer.",
-"html": "<h4>The history of tea</h4><p><b>China and Japan</b></p><ul><li>the oldest remains of tea were found in an emperor's {{31}}</li><li>8th century: Lu Yu wrote a {{32}} about tea</li><li>leaves were steamed and pressed into {{33}}</li><li>Japanese monks took {{34}} tea back to Japan</li><li>from 1391, tea for the court was supplied as loose {{35}}</li></ul><p><b>Britain</b></p><ul><li>tea became fashionable at court thanks to the king's {{36}}</li><li>because of high taxes, much tea was {{37}} into the country</li></ul><p><b>India</b></p><ul><li>Fortune collected tea plants and {{38}} in China</li><li>plants were transported in sealed glass {{39}}</li></ul><p><b>The tea bag</b></p><ul><li>Sullivan sent customers tea {{40}} in silk bags</li></ul>",
-"answers": {"31": ["tomb"], "32": ["book"], "33": ["bricks"], "34": ["powdered"], "35": ["leaves"], "36": ["wife"], "37": ["smuggled"], "38": ["seeds"], "39": ["cases"], "40": ["samples"]}}
-]}
-]}
+{
+ "name": "Listening",
+ "kind": "listening",
+ "minutes": 40,
+ "note": "Four parts, 40 questions. Each recording plays once.",
+ "parts": [
+  {
+   "title": "Part 1",
+   "intro": "You will hear a man phoning a council office to apply for an allotment.",
+   "names": {
+    "F1": "Janet",
+    "M1": "Peter"
+   },
+   "script": [
+    [
+     "F1",
+     "Good morning, Westbury Council allotments office, Janet speaking."
+    ],
+    [
+     "M1",
+     "Hello. I'd like to apply for an allotment, please. I've just moved to the area, and I've always wanted to grow my own vegetables."
+    ],
+    [
+     "F1",
+     "Lovely. We have two sites with space at the moment, Riverside and Mill Lane. Did you have one in mind?"
+    ],
+    [
+     "M1",
+     "Riverside's nearer to me, I think."
+    ],
+    [
+     "F1",
+     "It is, but I should warn you that the waiting list there is very long, about eighteen months at the moment. At Mill Lane, it's only about four months."
+    ],
+    [
+     "M1",
+     "Oh, then Mill Lane, definitely. It's only ten minutes further on the bus."
+    ],
+    [
+     "F1",
+     "OK. And what size would you like? A full plot is about two hundred and fifty square metres, and a half plot is, well, half that."
+    ],
+    [
+     "M1",
+     "I've never done this before, so I think a full plot would be far too much work. A half plot, please."
+    ],
+    [
+     "F1",
+     "Very sensible. Most beginners start with a half."
+    ],
+    [
+     "M1",
+     "And what does it cost?"
+    ],
+    [
+     "F1",
+     "The rent for a half plot is forty-eight pounds a year. It went up from forty-two in April. A full plot is eighty-five."
+    ],
+    [
+     "M1",
+     "That's very reasonable. Are there any discounts?"
+    ],
+    [
+     "F1",
+     "Only for people over sixty-five, who pay half."
+    ],
+    [
+     "M1",
+     "I've got a few years to go before that, unfortunately. Is there anywhere to park?"
+    ],
+    [
+     "F1",
+     "There's a small car park by the gate, but it fills up quickly at weekends. Now, there are some rules you need to know about. Water is available from taps around the site, but hosepipes aren't allowed. Everyone has to use watering cans, so that there's enough water to go round."
+    ],
+    [
+     "M1",
+     "That sounds like hard work in summer."
+    ],
+    [
+     "F1",
+     "It is, but most people put a water butt next to their shed to collect rainwater. Bonfires are only allowed between November and February, and only after four in the afternoon, so they don't bother the neighbours."
+    ],
+    [
+     "M1",
+     "Fine. Can I put up a shed?"
+    ],
+    [
+     "F1",
+     "Yes, but it mustn't be more than two metres high. The old rule said two and a half, but that changed last year after some complaints."
+    ],
+    [
+     "M1",
+     "Right. What about dogs? I've got a spaniel who'd love it there."
+    ],
+    [
+     "F1",
+     "Dogs are welcome, but they must be kept on a lead at all times. Some of our members are nervous of dogs, and we've had problems with digging."
+    ],
+    [
+     "M1",
+     "Understood."
+    ],
+    [
+     "F1",
+     "The most important rule is that the plot has to be kept in use. At least seventy-five per cent of it must be cultivated, so you can't just leave it to grass. We check twice a year. It used to be half, but too many plots were being neglected."
+    ],
+    [
+     "M1",
+     "OK. And what happens next?"
+    ],
+    [
+     "F1",
+     "When a plot becomes available, we'll invite you to an induction meeting. They're held on Tuesday evenings in the site office. We show you around and go through the rules."
+    ],
+    [
+     "M1",
+     "Tuesday is good for me."
+    ],
+    [
+     "F1",
+     "Can I take your details? Your name, first?"
+    ],
+    [
+     "M1",
+     "Peter Hollis. That's H, O, double L, I, S."
+    ],
+    [
+     "F1",
+     "H, O, double L, I, S. Thank you. When you come to the meeting, please bring proof of address, a bank statement or a utility bill, because the plots are only for people who live in the borough."
+    ],
+    [
+     "M1",
+     "No problem. Is there anything else I should know?"
+    ],
+    [
+     "F1",
+     "Just that we get a free delivery of manure every autumn. If you'd like some, put your name on the list in the site office."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "gap",
+     "label": "Form completion",
+     "head": "Questions 1–10",
+     "instr": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "html": "<h4>Allotment application</h4><p><i>Example: site: Mill Lane</i></p><p>Name: Peter {{1}}</p><p>Size of plot: {{2}}</p><p>Rent: £{{3}} per year</p><h4>Rules</h4><p>{{4}} are not allowed</p><p>Bonfires only from November to {{5}}</p><p>Sheds no higher than {{6}} metres</p><p>Dogs must be kept on a {{7}}</p><p>At least {{8}} per cent of the plot must be cultivated</p><h4>Next steps</h4><p>Induction meeting: {{9}} evening</p><p>Bring proof of {{10}}</p>",
+     "answers": {
+      "1": [
+       "Hollis"
+      ],
+      "2": [
+       "half"
+      ],
+      "3": [
+       "48",
+       "forty-eight"
+      ],
+      "4": [
+       "hosepipes",
+       "hosepipe",
+       "hoses"
+      ],
+      "5": [
+       "February"
+      ],
+      "6": [
+       "2",
+       "two"
+      ],
+      "7": [
+       "lead"
+      ],
+      "8": [
+       "75",
+       "seventy-five"
+      ],
+      "9": [
+       "Tuesday"
+      ],
+      "10": [
+       "address"
+      ]
+     }
+    }
+   ],
+   "audio": "../assets/audio/ielts-full-4/1.mp3"
+  },
+  {
+   "title": "Part 2",
+   "intro": "You will hear a council transport officer talking on local radio about a bike-share scheme.",
+   "names": {
+    "F2": "Transport officer"
+   },
+   "script": [
+    [
+     "F2",
+     "Thanks for having me. As many of your listeners will know, our bike-share scheme, CityCycle, has now been running for six months, so this seems a good moment to explain how it works and what we've learnt so far."
+    ],
+    [
+     "F2",
+     "People often assume the scheme was set up to reduce traffic jams, or to give tourists an easy way of getting around. Both of those are welcome side effects, but they weren't the main reason. Two years ago, air pollution on several of our main roads was found to be above the legal limit, and the council was required to take action. Getting people out of their cars for short journeys was one of the measures we chose."
+    ],
+    [
+     "F2",
+     "Another common question is who pays for it. We did apply for a government grant at the beginning, but our application was turned down. In the end, the scheme hasn't cost local taxpayers anything at all. It's run and paid for by a private operator, which makes its money from the hire charges and from advertising on the bikes."
+    ],
+    [
+     "F2",
+     "What makes our scheme different from those in most other cities is the bikes themselves. As anyone who's cycled up Castle Hill knows, this is not a flat city, so half of our bikes are electric. Those are by far the most popular, especially with people who haven't cycled for years."
+    ],
+    [
+     "F2",
+     "So how has it gone? On the whole, very well. More than twelve thousand people have registered, and there have been over two hundred thousand journeys. Before we started, we were worried about theft, but every bike has a GPS tracker, and in six months only three have gone missing. Damage has been rare as well. The biggest problem, to be honest, has been bikes left in the wrong places. When people finish a ride, they're supposed to leave the bike in a marked parking area, but some just abandon them wherever they stop, and that can block pavements for people with pushchairs or wheelchairs. From next month, anyone who does that will be fined."
+    ],
+    [
+     "F2",
+     "Membership costs fifteen pounds a month, which gives you unlimited rides of up to forty-five minutes. There are two groups who pay less. Students get a discount, and so does anyone who works at the city's two hospitals, because shift workers often need to travel when the buses aren't running. People sometimes ask why there's no discount for older residents. The answer is that they already have free bus travel, and the council felt the money was better spent elsewhere."
+    ],
+    [
+     "F2",
+     "Finally, a few words about the parking areas, because there have been some changes. The one at the railway station is by far the busiest, and at peak times it can run out of bikes completely, so we're adding thirty more spaces there in the spring. The parking area at the university used to be at the main gate, but the students told us it was in the wrong place, so it's been moved to outside the library, which is where most of them actually go. At the hospital, there was no parking area in our original plans at all. It was added after nurses and other staff signed a petition asking for one. And if you normally use the one in Market Square, please be aware that it's closed for the next few weeks because of roadworks. The nearest alternative is outside the cathedral."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "mc",
+     "label": "Multiple choice",
+     "head": "Questions 11–14",
+     "instr": "Choose the correct letter, A, B or C.",
+     "items": [
+      {
+       "n": 11,
+       "stem": "What was the main reason for setting up the scheme?",
+       "options": [
+        "to reduce traffic jams",
+        "to help tourists travel around",
+        "to reduce air pollution"
+       ],
+       "a": 2
+      },
+      {
+       "n": 12,
+       "stem": "How is the scheme paid for?",
+       "options": [
+        "by a private company",
+        "by a government grant",
+        "by local taxes"
+       ],
+       "a": 0
+      },
+      {
+       "n": 13,
+       "stem": "What is special about the scheme's bikes?",
+       "options": [
+        "They are lighter than usual.",
+        "Half of them are electric.",
+        "They have built-in lights."
+       ],
+       "a": 1
+      },
+      {
+       "n": 14,
+       "stem": "What has been the biggest problem so far?",
+       "options": [
+        "theft",
+        "damage to bikes",
+        "bikes left in unsuitable places"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "type": "pick2",
+     "label": "Multiple choice (two answers)",
+     "head": "Questions 15–16",
+     "instr": "Choose TWO letters, A–E.",
+     "n": [
+      15,
+      16
+     ],
+     "stem": "Which TWO groups can get cheaper membership?",
+     "options": [
+      "students",
+      "people over sixty-five",
+      "hospital workers",
+      "people with disabilities",
+      "tourists"
+     ],
+     "a": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "match",
+     "label": "Matching",
+     "head": "Questions 17–20",
+     "instr": "What does the speaker say about each parking area? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 17–20.",
+     "options": [
+      [
+       "A",
+       "It will get more spaces."
+      ],
+      [
+       "B",
+       "It has been moved."
+      ],
+      [
+       "C",
+       "It was added after a request from workers."
+      ],
+      [
+       "D",
+       "It is closed at the moment."
+      ],
+      [
+       "E",
+       "It is the least used."
+      ],
+      [
+       "F",
+       "It is next to the cathedral."
+      ]
+     ],
+     "items": [
+      {
+       "n": 17,
+       "stem": "the railway station",
+       "a": "A"
+      },
+      {
+       "n": 18,
+       "stem": "the university",
+       "a": "B"
+      },
+      {
+       "n": 19,
+       "stem": "the hospital",
+       "a": "C"
+      },
+      {
+       "n": 20,
+       "stem": "Market Square",
+       "a": "D"
+      }
+     ]
+    }
+   ],
+   "audio": "../assets/audio/ielts-full-4/2.mp3"
+  },
+  {
+   "title": "Part 3",
+   "intro": "You will hear two geography students, Nadia and Josh, discussing their report on a coastal field trip.",
+   "names": {
+    "F1": "Nadia",
+    "M1": "Josh"
+   },
+   "script": [
+    [
+     "M1",
+     "Hi, Nadia. Have you got a few minutes to talk about the field trip report? It's due in two weeks."
+    ],
+    [
+     "F1",
+     "Sure. I've started writing up the methods, but there are a few things we need to decide."
+    ],
+    [
+     "M1",
+     "OK. First, the beach profiles. I've been looking at the measurements, and they're not what I expected at all."
+    ],
+    [
+     "F1",
+     "In what way?"
+    ],
+    [
+     "M1",
+     "Well, we predicted the beach would be narrowest at the northern end, because that's where the cliffs are eroding fastest. But that was actually the widest point. I think it's because all the material from the cliffs lands on the beach there before it's carried south."
+    ],
+    [
+     "F1",
+     "That's interesting. We should definitely discuss that. What about the interviews with residents? It rained the whole afternoon, but I didn't mind."
+    ],
+    [
+     "M1",
+     "Neither did I. Honestly, it was the part I enjoyed most. The woman whose garden is now only ten metres from the cliff edge was amazing."
+    ],
+    [
+     "F1",
+     "She was. It's sad, though. The council says it won't protect that section, because the cost would be more than the houses are worth."
+    ],
+    [
+     "M1",
+     "That's the managed retreat policy we read about. Now, the sediment samples. I'm afraid there's a problem. When I got them back to the lab, two of the bags had split, and the labels had come off the others. We can't tell which sample came from where."
+    ],
+    [
+     "F1",
+     "Oh no. So we'll have to go back and collect them again?"
+    ],
+    [
+     "M1",
+     "I think so. The tide tables say next Saturday morning would work."
+    ],
+    [
+     "F1",
+     "OK. And the sea wall. I thought that visit was rushed. We only had twenty minutes because the coach was late."
+    ],
+    [
+     "M1",
+     "True, but we couldn't control that. The bigger issue is that we didn't check the tide times before we went, so half of the wall was under water when we arrived. We should have planned it properly."
+    ],
+    [
+     "F1",
+     "Fair point. And the cliff survey?"
+    ],
+    [
+     "M1",
+     "That took far longer than we'd allowed. Measuring the distance from each fence post to the cliff edge took almost the whole morning, so we had to skip the vegetation survey completely."
+    ],
+    [
+     "F1",
+     "So we should mention that as a limitation. Now, the bigger question for the discussion section. What do you think about the groynes?"
+    ],
+    [
+     "M1",
+     "The wooden barriers that run down the beach? Well, they're clearly trapping sand on their northern side, so in one sense they're working. The beach in front of the town is wider than it was."
+    ],
+    [
+     "F1",
+     "But the beach further south is much narrower than it used to be. The groynes stop the sand moving along the coast, so the areas further down are starved of material."
+    ],
+    [
+     "M1",
+     "Yes, that's the classic problem. Protecting one place can make things worse somewhere else."
+    ],
+    [
+     "F1",
+     "And the sea wall is similar. It protects the town, but because it reflects the waves instead of absorbing their energy, the beach in front of it is getting lower every year."
+    ],
+    [
+     "M1",
+     "So our conclusion is that hard defences just move the problem along the coast."
+    ],
+    [
+     "F1",
+     "I think that's fair, as long as we point out that all our data comes from a single day."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "match",
+     "label": "Matching",
+     "head": "Questions 21–25",
+     "instr": "What comment do the students make about each part of the field trip? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 21–25.",
+     "options": [
+      [
+       "A",
+       "It produced unexpected results."
+      ],
+      [
+       "B",
+       "It was the most enjoyable part."
+      ],
+      [
+       "C",
+       "It will have to be repeated."
+      ],
+      [
+       "D",
+       "It should have been planned better."
+      ],
+      [
+       "E",
+       "It took longer than expected."
+      ],
+      [
+       "F",
+       "It was cancelled."
+      ],
+      [
+       "G",
+       "It was spoiled by the weather."
+      ]
+     ],
+     "items": [
+      {
+       "n": 21,
+       "stem": "the beach profiles",
+       "a": "A"
+      },
+      {
+       "n": 22,
+       "stem": "the interviews with residents",
+       "a": "B"
+      },
+      {
+       "n": 23,
+       "stem": "the sediment samples",
+       "a": "C"
+      },
+      {
+       "n": 24,
+       "stem": "the visit to the sea wall",
+       "a": "D"
+      },
+      {
+       "n": 25,
+       "stem": "the cliff survey",
+       "a": "E"
+      }
+     ]
+    },
+    {
+     "type": "mc",
+     "label": "Multiple choice",
+     "head": "Questions 26–30",
+     "instr": "Choose the correct letter, A, B or C.",
+     "items": [
+      {
+       "n": 26,
+       "stem": "Why will the council not protect the cliffs near the woman's house?",
+       "options": [
+        "The cost would be greater than the value of the houses.",
+        "The residents have refused.",
+        "Earlier defences there failed."
+       ],
+       "a": 0
+      },
+      {
+       "n": 27,
+       "stem": "What do the students say about the groynes?",
+       "options": [
+        "They have failed to trap any sand.",
+        "They have made beaches further south narrower.",
+        "They will soon need to be replaced."
+       ],
+       "a": 1
+      },
+      {
+       "n": 28,
+       "stem": "According to Nadia, the sea wall",
+       "options": [
+        "has been damaged by storms.",
+        "absorbs the energy of the waves.",
+        "is making the beach in front of it lower."
+       ],
+       "a": 2
+      },
+      {
+       "n": 29,
+       "stem": "What does Josh say about protecting one place on the coast?",
+       "options": [
+        "It is usually too expensive.",
+        "It can create problems elsewhere.",
+        "It is the best choice for towns."
+       ],
+       "a": 1
+      },
+      {
+       "n": 30,
+       "stem": "Which limitation will they mention in their conclusion?",
+       "options": [
+        "Their data comes from only one day.",
+        "They interviewed too few residents.",
+        "Some of their equipment was faulty."
+       ],
+       "a": 0
+      }
+     ]
+    }
+   ],
+   "audio": "../assets/audio/ielts-full-4/3.mp3"
+  },
+  {
+   "title": "Part 4",
+   "intro": "You will hear part of a lecture about the history of tea.",
+   "names": {
+    "M2": "Lecturer"
+   },
+   "script": [
+    [
+     "M2",
+     "Good morning. Today's lecture is about tea, which after water is the most widely consumed drink in the world. I want to trace its history from its origins in China to its spread across the globe, and to show how a simple drink became tangled up with trade, politics and even a kind of botanical spying."
+    ],
+    [
+     "M2",
+     "According to Chinese legend, tea was discovered almost five thousand years ago by an emperor called Shennong, when some leaves blew into a pot of water he was boiling. That's a story, of course, not history. The oldest physical evidence we have is much more recent, but still impressive. In 2016, researchers reported that they had identified the remains of tea leaves in the tomb of a Chinese emperor who died in 141 BC."
+    ],
+    [
+     "M2",
+     "By the eighth century AD, tea had become so important in China that a scholar named Lu Yu wrote an entire book about it, describing how it should be grown, prepared and served. At that time, tea leaves were usually steamed and pressed into bricks, which were easy to store and transport. To make a drink, a piece was broken off, roasted and ground into a powder."
+    ],
+    [
+     "M2",
+     "A few centuries later, the fashion was for powdered tea whisked into hot water with a bamboo whisk. Japanese Buddhist monks who studied in China took powdered tea home with them, and it became the basis of the Japanese tea ceremony, which still uses this method today. In China itself, however, tastes changed. In 1391, the emperor ordered that tea sent to the court should be supplied as loose leaves, and steeping whole leaves in hot water gradually became the normal way of drinking it."
+    ],
+    [
+     "M2",
+     "Tea reached Europe at the beginning of the seventeenth century, brought by Dutch traders. In England, it was at first an expensive curiosity, sold in coffee houses. Its popularity at court is often credited to Catherine of Braganza, the Portuguese princess who became the wife of King Charles the Second in 1662, and who was already a keen tea drinker. Over the following century, tea spread to every level of society, but the government taxed it so heavily that a large proportion of the tea drunk in Britain was smuggled into the country. It was only when the tax was cut sharply in 1784 that legal tea became cheap enough to compete."
+    ],
+    [
+     "M2",
+     "For a long time, almost all of Europe's tea came from China, and Britain paid for it with silver. The East India Company was determined to find another source. In the 1820s, a tea plant was found growing wild in Assam, in north-east India, but the first attempts to produce tea from it were disappointing. So in 1848, the company sent a Scottish botanist named Robert Fortune into China, which at that time did not allow foreigners to travel inland. Fortune shaved his head and dressed as a Chinese official, and over three years he collected thousands of tea plants and seeds. Just as importantly, he persuaded experienced Chinese tea workers to travel to India and share their skills."
+    ],
+    [
+     "M2",
+     "To keep the plants alive on the long sea voyage, Fortune used sealed glass cases, a kind of miniature greenhouse that had been invented in London some years earlier. Within a few decades, India, and later Ceylon, now Sri Lanka, had overtaken China as the main suppliers of tea to Britain."
+    ],
+    [
+     "M2",
+     "Finally, the tea bag. According to a popular story, it was invented by accident in 1908, when a New York tea merchant named Thomas Sullivan sent his customers samples of tea in small silk bags. Some of them apparently assumed the bags were meant to go straight into the pot, and asked for more. Whether or not the story is true, tea bags spread quickly in the United States. In Britain they were slow to catch on, and as late as the 1960s, most British tea was still sold loose."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "gap",
+     "label": "Note completion",
+     "head": "Questions 31–40",
+     "instr": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "html": "<h4>The history of tea</h4><p><b>China and Japan</b></p><ul><li>the oldest remains of tea were found in an emperor's {{31}}</li><li>8th century: Lu Yu wrote a {{32}} about tea</li><li>leaves were steamed and pressed into {{33}}</li><li>Japanese monks took {{34}} tea back to Japan</li><li>from 1391, tea for the court was supplied as loose {{35}}</li></ul><p><b>Britain</b></p><ul><li>tea became fashionable at court thanks to the king's {{36}}</li><li>because of high taxes, much tea was {{37}} into the country</li></ul><p><b>India</b></p><ul><li>Fortune collected tea plants and {{38}} in China</li><li>plants were transported in sealed glass {{39}}</li></ul><p><b>The tea bag</b></p><ul><li>Sullivan sent customers tea {{40}} in silk bags</li></ul>",
+     "answers": {
+      "31": [
+       "tomb"
+      ],
+      "32": [
+       "book"
+      ],
+      "33": [
+       "bricks"
+      ],
+      "34": [
+       "powdered"
+      ],
+      "35": [
+       "leaves"
+      ],
+      "36": [
+       "wife"
+      ],
+      "37": [
+       "smuggled"
+      ],
+      "38": [
+       "seeds"
+      ],
+      "39": [
+       "cases"
+      ],
+      "40": [
+       "samples"
+      ]
+     }
+    }
+   ],
+   "audio": "../assets/audio/ielts-full-4/4.mp3"
+  }
+ ]
+}
